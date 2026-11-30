@@ -1,0 +1,664 @@
+dog,sex,status,exhibitor,judge,event
+D00001,D,class,,Mrs Nancy J Eilks,Retrievers (Chesapeake Bay)
+D00002,D,class,,Mrs Nancy J Eilks,Retrievers (Chesapeake Bay)
+D00003,B,class,,Mrs Nancy J Eilks,Retrievers (Chesapeake Bay)
+D00004,B,class,,Mrs Nancy J Eilks,Retrievers (Chesapeake Bay)
+D00005,B,class,,Mrs Nancy J Eilks,Retrievers (Chesapeake Bay)
+D00006,B,class,,Mrs Nancy J Eilks,Retrievers (Chesapeake Bay)
+D00007,B,class,,Mrs Nancy J Eilks,Retrievers (Chesapeake Bay)
+D00008,D,champion,,Mrs Nancy J Eilks,Retrievers (Chesapeake Bay)
+D00009,D,champion,,Mrs Nancy J Eilks,Retrievers (Chesapeake Bay)
+D00010,B,champion,,Mrs Nancy J Eilks,Retrievers (Chesapeake Bay)
+D00011,D,class,,Mrs Nancy J Eilks,Pembroke Welsh Corgis
+D00012,D,class,,Mrs Nancy J Eilks,Pembroke Welsh Corgis
+D00013,D,class,,Mrs Nancy J Eilks,Pembroke Welsh Corgis
+D00014,D,class,,Mrs Nancy J Eilks,Pembroke Welsh Corgis
+D00015,D,class,,Mrs Nancy J Eilks,Pembroke Welsh Corgis
+D00016,B,class,,Mrs Nancy J Eilks,Pembroke Welsh Corgis
+D00017,B,class,,Mrs Nancy J Eilks,Pembroke Welsh Corgis
+D00018,B,class,,Mrs Nancy J Eilks,Pembroke Welsh Corgis
+D00019,B,class,,Mrs Nancy J Eilks,Pembroke Welsh Corgis
+D00020,B,class,,Mrs Nancy J Eilks,Pembroke Welsh Corgis
+D00021,B,class,,Mrs Nancy J Eilks,Pembroke Welsh Corgis
+D00022,B,class,,Mrs Nancy J Eilks,Pembroke Welsh Corgis
+D00023,B,class,,Mrs Nancy J Eilks,Pembroke Welsh Corgis
+D00024,B,class,,Mrs Nancy J Eilks,Pembroke Welsh Corgis
+D00025,D,champion,,Mrs Nancy J Eilks,Pembroke Welsh Corgis
+D00026,D,champion,,Mrs Nancy J Eilks,Pembroke Welsh Corgis
+D00027,B,champion,,Mrs Nancy J Eilks,Pembroke Welsh Corgis
+D00028,B,class,,Mrs Nancy J Eilks,Spaniels (Cocker) Ascob
+D00029,B,class,,Mrs Nancy J Eilks,Spaniels (Cocker) Ascob
+D00030,B,champion,,Mrs Nancy J Eilks,Spaniels (Cocker) Ascob
+D00031,D,class,,Mrs Nancy J Eilks,Miniature American Shepherds
+D00032,D,class,,Mrs Nancy J Eilks,Miniature American Shepherds
+D00033,D,class,,Mrs Nancy J Eilks,Miniature American Shepherds
+D00034,D,class,,Mrs Nancy J Eilks,Miniature American Shepherds
+D00035,B,class,,Mrs Nancy J Eilks,Miniature American Shepherds
+D00036,B,class,,Mrs Nancy J Eilks,Miniature American Shepherds
+D00037,B,class,,Mrs Nancy J Eilks,Miniature American Shepherds
+D00038,B,class,,Mrs Nancy J Eilks,Miniature American Shepherds
+D00039,B,class,,Mrs Nancy J Eilks,Miniature American Shepherds
+D00040,B,class,,Mrs Nancy J Eilks,Miniature American Shepherds
+D00041,B,class,,Mrs Nancy J Eilks,Miniature American Shepherds
+D00042,D,champion,,Mrs Nancy J Eilks,Miniature American Shepherds
+D00043,D,champion,,Mrs Nancy J Eilks,Miniature American Shepherds
+D00044,D,champion,,Mrs Nancy J Eilks,Miniature American Shepherds
+D00045,D,class,,Mrs Nancy J Eilks,Spaniels (Cocker) Black
+D00046,B,class,,Mrs Nancy J Eilks,Spaniels (Cocker) Black
+D00047,B,class,,Mrs Nancy J Eilks,Spaniels (Cocker) Black
+D00048,B,class,,Mrs Nancy J Eilks,Spaniels (Cocker) Black
+D00049,D,champion,,Mrs Nancy J Eilks,Spaniels (Cocker) Black
+D00050,B,champion,,Mrs Nancy J Eilks,Spaniels (Cocker) Black
+D00051,D,class,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00052,D,class,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00053,D,class,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00054,D,class,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00055,D,class,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00056,D,class,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00057,D,class,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00058,D,class,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00059,D,class,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00060,B,class,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00061,B,class,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00062,B,class,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00063,B,class,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00064,B,class,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00065,B,class,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00066,B,class,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00067,B,class,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00068,B,class,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00069,B,class,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00070,B,class,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00071,B,class,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00072,D,champion,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00073,D,champion,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00074,D,champion,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00075,D,champion,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00076,D,champion,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00077,D,champion,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00078,B,champion,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00079,B,champion,,Mrs Nancy J Eilks,Retrievers (Golden)
+D00080,D,champion,,Mrs Nancy J Eilks,Brittanys
+D00081,D,class,,Mrs Nancy J Eilks,Spaniels (Cocker) Parti-Color
+D00082,B,class,,Mrs Nancy J Eilks,Spaniels (Cocker) Parti-Color
+D00083,B,class,,Mrs Nancy J Eilks,Spaniels (Cocker) Parti-Color
+D00084,B,champion,,Mrs Nancy J Eilks,Spaniels (Cocker) Parti-Color
+D00085,D,class,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00086,D,class,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00087,D,class,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00088,D,class,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00089,D,class,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00090,D,class,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00091,D,class,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00092,B,class,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00093,B,class,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00094,B,class,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00095,B,class,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00096,B,class,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00097,B,class,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00098,B,class,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00099,B,class,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00100,B,class,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00101,B,class,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00102,B,class,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00103,D,champion,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00104,D,champion,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00105,D,champion,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00106,D,champion,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00107,B,champion,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00108,B,champion,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00109,B,champion,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00110,B,champion,,Mrs Nancy J Eilks,Shetland Sheepdogs
+D00111,D,class,,Mr Bill Lee,Pugs
+D00112,D,champion,,Mr Bill Lee,Pugs
+D00113,B,class,,Mr Bill Lee,Chihuahuas (Smooth Coat)
+D00114,B,class,,Mr Bill Lee,Chihuahuas (Smooth Coat)
+D00115,B,class,,Mr Bill Lee,Chihuahuas (Smooth Coat)
+D00116,B,class,,Mr Bill Lee,Chihuahuas (Smooth Coat)
+D00117,D,champion,,Mr Bill Lee,Chihuahuas (Smooth Coat)
+D00118,D,champion,,Mr Bill Lee,Chihuahuas (Smooth Coat)
+D00119,B,champion,,Mr Bill Lee,Chihuahuas (Smooth Coat)
+D00120,B,champion,,Mr Bill Lee,Chihuahuas (Smooth Coat)
+D00121,B,champion,,Mr Bill Lee,Chihuahuas (Smooth Coat)
+D00122,B,champion,,Mr Bill Lee,Chihuahuas (Smooth Coat)
+D00123,B,champion,,Mr Bill Lee,Chihuahuas (Smooth Coat)
+D00124,B,champion,,Mr Bill Lee,Chihuahuas (Smooth Coat)
+D00125,B,champion,,Mr Bill Lee,Chihuahuas (Smooth Coat)
+D00126,D,class,,Mr Bill Lee,Toy Fox Terriers
+D00127,D,class,,Mr Bill Lee,Toy Fox Terriers
+D00128,D,class,,Mr Bill Lee,Toy Fox Terriers
+D00129,B,class,,Mr Bill Lee,Toy Fox Terriers
+D00130,B,class,,Mr Bill Lee,Toy Fox Terriers
+D00131,D,champion,,Mr Bill Lee,Toy Fox Terriers
+D00132,D,champion,,Mr Bill Lee,Toy Fox Terriers
+D00133,D,champion,,Mr Bill Lee,Toy Fox Terriers
+D00134,B,champion,,Mr Bill Lee,Toy Fox Terriers
+D00135,D,class,,Mr Bill Lee,Chihuahuas (Long Coat)
+D00136,D,class,,Mr Bill Lee,Chihuahuas (Long Coat)
+D00137,D,class,,Mr Bill Lee,Chihuahuas (Long Coat)
+D00138,D,class,,Mr Bill Lee,Chihuahuas (Long Coat)
+D00139,D,class,,Mr Bill Lee,Chihuahuas (Long Coat)
+D00140,B,class,,Mr Bill Lee,Chihuahuas (Long Coat)
+D00141,B,class,,Mr Bill Lee,Chihuahuas (Long Coat)
+D00142,B,class,,Mr Bill Lee,Chihuahuas (Long Coat)
+D00143,D,champion,,Mr Bill Lee,Chihuahuas (Long Coat)
+D00144,D,champion,,Mr Bill Lee,Chihuahuas (Long Coat)
+D00145,D,champion,,Mr Bill Lee,Chihuahuas (Long Coat)
+D00146,B,champion,,Mr Bill Lee,Chihuahuas (Long Coat)
+D00147,B,class,,Mr Bill Lee,Brussels Griffons
+D00148,D,champion,,Mr Bill Lee,Brussels Griffons
+D00149,B,class,,Mr Bill Lee,English Toy Spaniels (B & P C)
+D00150,D,champion,,Mr Bill Lee,English Toy Spaniels (B & P C)
+D00151,D,class,,Mr Bill Lee,Miniature Pinschers
+D00152,D,class,,Mr Bill Lee,Miniature Pinschers
+D00153,B,class,,Mr Bill Lee,Miniature Pinschers
+D00154,B,class,,Mr Bill Lee,Japanese Chin
+D00155,D,champion,,Mr Bill Lee,Japanese Chin
+D00156,D,champion,,Mr Bill Lee,Japanese Chin
+D00157,B,champion,,Mr Bill Lee,Japanese Chin
+D00158,D,class,,Mr Bill Lee,Cavalier King Charles Spaniels
+D00159,B,class,,Mr Bill Lee,Cavalier King Charles Spaniels
+D00160,B,class,,Mr Bill Lee,Cavalier King Charles Spaniels
+D00161,B,class,,Mr Bill Lee,Cavalier King Charles Spaniels
+D00162,D,class,,Mr Bill Lee,Chinese Cresteds
+D00163,B,class,,Mr Bill Lee,Chinese Cresteds
+D00164,B,class,,Mr Bill Lee,Chinese Cresteds
+D00165,B,class,,Mr Bill Lee,Chinese Cresteds
+D00166,B,class,,Mr Bill Lee,Chinese Cresteds
+D00167,B,class,,Mr Bill Lee,Chinese Cresteds
+D00168,B,class,,Mr Bill Lee,Chinese Cresteds
+D00169,B,class,,Mr Bill Lee,Chinese Cresteds
+D00170,D,champion,,Mr Bill Lee,Chinese Cresteds
+D00171,D,champion,,Mr Bill Lee,Chinese Cresteds
+D00172,D,champion,,Mr Bill Lee,Chinese Cresteds
+D00173,D,champion,,Mr Bill Lee,Russian Toys
+D00174,D,champion,,Mr Bill Lee,Russian Toys
+D00175,D,champion,,Mr Bill Lee,Russian Toys
+D00176,D,class,,Mr Bill Lee,Pomeranians
+D00177,D,class,,Mr Bill Lee,Pomeranians
+D00178,D,class,,Mr Bill Lee,Pomeranians
+D00179,D,class,,Mr Bill Lee,Pomeranians
+D00180,D,class,,Mr Bill Lee,Pomeranians
+D00181,D,class,,Mr Bill Lee,Pomeranians
+D00182,D,class,,Mr Bill Lee,Pomeranians
+D00183,B,class,,Mr Bill Lee,Pomeranians
+D00184,B,class,,Mr Bill Lee,Pomeranians
+D00185,B,class,,Mr Bill Lee,Pomeranians
+D00186,B,class,,Mr Bill Lee,Pomeranians
+D00187,D,champion,,Mr Bill Lee,Pomeranians
+D00188,D,champion,,Mr Bill Lee,Pomeranians
+D00189,D,champion,,Mr Bill Lee,Pomeranians
+D00190,D,champion,,Mr Bill Lee,Pomeranians
+D00191,D,champion,,Mr Bill Lee,English Toy Spaniels (K C & R)
+D00192,B,champion,,Mr Bill Lee,Affenpinschers
+D00193,B,class,,Mr Bill Lee,Yorkshire Terriers
+D00194,D,class,,Mr Bill Lee,Maltese
+D00195,D,champion,,Mr Bill Lee,Maltese
+D00196,B,class,,Mr Bill Lee,Havanese
+D00197,D,champion,,Mr Bill Lee,Havanese
+D00198,D,class,,Mr Bill Lee,Pekingese
+D00199,B,class,,Mr Bill Lee,Pekingese
+D00200,B,class,,Mr Bill Lee,Pekingese
+D00201,D,champion,,Mr Bill Lee,Pekingese
+D00202,D,champion,,Mr Bill Lee,Pekingese
+D00203,B,champion,,Mr Bill Lee,Pekingese
+D00204,B,class,,Mr Bill Lee,Biewer Terriers
+D00205,B,class,,Mr Bill Lee,Biewer Terriers
+D00206,B,class,,Mr Bill Lee,Biewer Terriers
+D00207,B,class,,Mr Bill Lee,Biewer Terriers
+D00208,D,champion,,Mr Bill Lee,Biewer Terriers
+D00209,D,champion,,Mr Bill Lee,Biewer Terriers
+D00210,B,champion,,Mr Bill Lee,Biewer Terriers
+D00211,B,champion,,Mr Bill Lee,Biewer Terriers
+D00212,D,class,,Mr Bill Lee,Papillons
+D00213,D,class,,Mr Bill Lee,Papillons
+D00214,D,class,,Mr Bill Lee,Papillons
+D00215,D,class,,Mr Bill Lee,Papillons
+D00216,D,class,,Mr Bill Lee,Papillons
+D00217,B,class,,Mr Bill Lee,Papillons
+D00218,B,class,,Mr Bill Lee,Papillons
+D00219,B,class,,Mr Bill Lee,Papillons
+D00220,B,class,,Mr Bill Lee,Papillons
+D00221,D,champion,,Mr Bill Lee,Papillons
+D00222,B,champion,,Mr Bill Lee,Papillons
+D00223,B,champion,,Mr Bill Lee,Papillons
+D00224,D,class,,Ms Christine Erickson,Irish Terriers
+D00225,B,class,,Ms Christine Erickson,Irish Terriers
+D00226,D,class,,Ms Christine Erickson,Black & Tan Coonhounds
+D00227,B,class,,Ms Christine Erickson,Black & Tan Coonhounds
+D00228,B,class,,Ms Christine Erickson,Black & Tan Coonhounds
+D00229,D,champion,,Ms Christine Erickson,Black & Tan Coonhounds
+D00230,B,champion,,Ms Christine Erickson,Black & Tan Coonhounds
+D00231,B,champion,,Ms Christine Erickson,Black & Tan Coonhounds
+D00232,D,class,,Ms Christine Erickson,Irish Wolfhounds
+D00233,D,class,,Ms Christine Erickson,Irish Wolfhounds
+D00234,D,class,,Ms Christine Erickson,Irish Wolfhounds
+D00235,B,class,,Ms Christine Erickson,Irish Wolfhounds
+D00236,B,class,,Ms Christine Erickson,Irish Wolfhounds
+D00237,B,class,,Ms Christine Erickson,Irish Wolfhounds
+D00238,D,champion,,Ms Christine Erickson,Irish Wolfhounds
+D00239,D,champion,,Ms Christine Erickson,Irish Wolfhounds
+D00240,D,champion,,Ms Christine Erickson,Irish Wolfhounds
+D00241,D,class,,Ms Christine Erickson,Rhodesian Ridgebacks
+D00242,D,class,,Ms Christine Erickson,Rhodesian Ridgebacks
+D00243,D,class,,Ms Christine Erickson,Rhodesian Ridgebacks
+D00244,B,class,,Ms Christine Erickson,Rhodesian Ridgebacks
+D00245,B,class,,Ms Christine Erickson,Rhodesian Ridgebacks
+D00246,B,class,,Ms Christine Erickson,Rhodesian Ridgebacks
+D00247,B,class,,Ms Christine Erickson,Rhodesian Ridgebacks
+D00248,B,class,,Ms Christine Erickson,Rhodesian Ridgebacks
+D00249,B,class,,Ms Christine Erickson,Rhodesian Ridgebacks
+D00250,B,class,,Ms Christine Erickson,Rhodesian Ridgebacks
+D00251,D,champion,,Ms Christine Erickson,Rhodesian Ridgebacks
+D00252,D,champion,,Ms Christine Erickson,Rhodesian Ridgebacks
+D00253,B,champion,,Ms Christine Erickson,Rhodesian Ridgebacks
+D00254,D,champion,,Ms Christine Erickson,Greyhounds
+D00255,D,champion,,Ms Christine Erickson,Greyhounds
+D00256,D,champion,,Ms Christine Erickson,Greyhounds
+D00257,D,class,,Ms Christine Erickson,Borzois
+D00258,D,class,,Ms Christine Erickson,Borzois
+D00259,D,class,,Ms Christine Erickson,Borzois
+D00260,D,class,,Ms Christine Erickson,Borzois
+D00261,B,class,,Ms Christine Erickson,Borzois
+D00262,D,champion,,Ms Christine Erickson,Borzois
+D00263,B,class,,Ms Christine Erickson,Dachshunds (Longhaired)
+D00264,D,champion,,Ms Christine Erickson,Dachshunds (Longhaired)
+D00265,D,champion,,Ms Christine Erickson,Dachshunds (Longhaired)
+D00266,D,champion,,Ms Christine Erickson,Dachshunds (Longhaired)
+D00267,B,class,,Ms Christine Erickson,Border Terriers
+D00268,B,class,,Ms Christine Erickson,Border Terriers
+D00269,B,champion,,Ms Christine Erickson,Border Terriers
+D00270,B,champion,,Ms Christine Erickson,Border Terriers
+D00271,B,class,,Ms Christine Erickson,Dachshunds (Wirehaired)
+D00272,B,champion,,Ms Christine Erickson,Dachshunds (Wirehaired)
+D00273,B,class,,Ms Christine Erickson,Poodles (Toy)
+D00274,B,class,,Ms Christine Erickson,Poodles (Toy)
+D00275,B,class,,Ms Christine Erickson,Poodles (Toy)
+D00276,B,class,,Ms Christine Erickson,Poodles (Toy)
+D00277,D,champion,,Ms Christine Erickson,Poodles (Toy)
+D00278,B,champion,,Ms Christine Erickson,Poodles (Toy)
+D00279,D,class,,Ms Christine Erickson,Dachshunds (Smooth)
+D00280,B,class,,Ms Christine Erickson,Dachshunds (Smooth)
+D00281,D,champion,,Ms Christine Erickson,Dachshunds (Smooth)
+D00282,B,champion,,Ms Christine Erickson,Dachshunds (Smooth)
+D00283,D,champion,,Ms Christine Erickson,Portuguese Podengo Pequenos
+D00284,D,champion,,Ms Christine Erickson,Portuguese Podengo Pequenos
+D00285,D,class,,Ms Christine Erickson,American Hairless Terriers
+D00286,B,class,,Ms Christine Erickson,American Hairless Terriers
+D00287,D,champion,,Ms Christine Erickson,American Hairless Terriers
+D00288,D,class,,Ms Christine Erickson,Poodles (Miniature)
+D00289,D,class,,Ms Christine Erickson,Poodles (Miniature)
+D00290,D,class,,Ms Christine Erickson,Poodles (Miniature)
+D00291,B,class,,Ms Christine Erickson,Poodles (Miniature)
+D00292,B,champion,,Ms Christine Erickson,Poodles (Miniature)
+D00293,B,champion,,Ms Christine Erickson,Poodles (Miniature)
+D00294,B,class,,Ms Christine Erickson,Kerry Blue Terriers
+D00295,D,champion,,Ms Christine Erickson,Kerry Blue Terriers
+D00296,D,champion,,Ms Christine Erickson,Basset Fauve de Bretagnes
+D00297,D,champion,,Ms Christine Erickson,Norwegian Elkhounds
+D00298,D,champion,,Ms Christine Erickson,Norwegian Elkhounds
+D00299,B,champion,,Ms Christine Erickson,Norwegian Elkhounds
+D00300,D,class,,Ms Christine Erickson,Poodles (Standard)
+D00301,D,class,,Ms Christine Erickson,Poodles (Standard)
+D00302,D,class,,Ms Christine Erickson,Poodles (Standard)
+D00303,D,class,,Ms Christine Erickson,Poodles (Standard)
+D00304,D,class,,Ms Christine Erickson,Poodles (Standard)
+D00305,D,class,,Ms Christine Erickson,Poodles (Standard)
+D00306,B,class,,Ms Christine Erickson,Poodles (Standard)
+D00307,B,class,,Ms Christine Erickson,Poodles (Standard)
+D00308,B,class,,Ms Christine Erickson,Poodles (Standard)
+D00309,B,class,,Ms Christine Erickson,Poodles (Standard)
+D00310,B,class,,Ms Christine Erickson,Poodles (Standard)
+D00311,D,champion,,Ms Christine Erickson,Poodles (Standard)
+D00312,D,champion,,Ms Christine Erickson,Poodles (Standard)
+D00313,D,champion,,Ms Christine Erickson,Poodles (Standard)
+D00314,B,champion,,Ms Christine Erickson,Poodles (Standard)
+D00315,D,class,,Ms Christine Erickson,Beagles (15 Inch)
+D00316,D,champion,,Ms Christine Erickson,Australian Terriers
+D00317,D,champion,,Ms Christine Erickson,Bedlington Terriers
+D00318,D,class,,Ms Christine Erickson,Glen of Imaal Terriers
+D00319,D,class,,Ms Christine Erickson,Bull Terriers (White)
+D00320,D,champion,,Ms Christine Erickson,American Foxhounds
+D00321,D,class,,Ms Christine Erickson,Bloodhounds
+D00322,D,champion,,Ms Christine Erickson,Scottish Deerhounds
+D00323,D,champion,,Ms Christine Erickson,Azawakhs
+D00324,B,class,,Ms Christine Erickson,Airedale Terriers
+D00325,B,class,,Ms Christine Erickson,Airedale Terriers
+D00326,B,class,,Ms Christine Erickson,Airedale Terriers
+D00327,B,class,,Ms Christine Erickson,Airedale Terriers
+D00328,D,champion,,Ms Christine Erickson,Airedale Terriers
+D00329,D,champion,,Ms Christine Erickson,Airedale Terriers
+D00330,B,champion,,Ms Christine Erickson,Airedale Terriers
+D00331,D,class,,Mr Fred Hyer,Boxers
+D00332,D,class,,Mr Fred Hyer,Boxers
+D00333,D,class,,Mr Fred Hyer,Boxers
+D00334,D,class,,Mr Fred Hyer,Boxers
+D00335,D,class,,Mr Fred Hyer,Boxers
+D00336,D,class,,Mr Fred Hyer,Boxers
+D00337,D,class,,Mr Fred Hyer,Boxers
+D00338,B,class,,Mr Fred Hyer,Boxers
+D00339,B,class,,Mr Fred Hyer,Boxers
+D00340,B,class,,Mr Fred Hyer,Boxers
+D00341,B,class,,Mr Fred Hyer,Boxers
+D00342,B,class,,Mr Fred Hyer,Boxers
+D00343,B,class,,Mr Fred Hyer,Boxers
+D00344,B,class,,Mr Fred Hyer,Boxers
+D00345,B,class,,Mr Fred Hyer,Boxers
+D00346,B,class,,Mr Fred Hyer,Boxers
+D00347,B,class,,Mr Fred Hyer,Boxers
+D00348,D,champion,,Mr Fred Hyer,Boxers
+D00349,D,champion,,Mr Fred Hyer,Boxers
+D00350,D,champion,,Mr Fred Hyer,Boxers
+D00351,D,champion,,Mr Fred Hyer,Boxers
+D00352,D,champion,,Mr Fred Hyer,Boxers
+D00353,B,champion,,Mr Fred Hyer,Boxers
+D00354,B,champion,,Mr Fred Hyer,Boxers
+D00355,B,champion,,Mr Fred Hyer,Boxers
+D00356,D,class,,Mr Fred Hyer,Great Danes
+D00357,D,class,,Mr Fred Hyer,Great Danes
+D00358,B,class,,Mr Fred Hyer,Great Danes
+D00359,D,class,,Mr Fred Hyer,Doberman Pinschers
+D00360,B,class,,Mr Fred Hyer,Doberman Pinschers
+D00361,B,class,,Mr Fred Hyer,Doberman Pinschers
+D00362,D,champion,,Mr Fred Hyer,Doberman Pinschers
+D00363,D,class,,Mr Fred Hyer,Cane Corso
+D00364,B,class,,Mr Fred Hyer,Cane Corso
+D00365,B,class,,Mr Fred Hyer,Cane Corso
+D00366,B,class,,Mr Fred Hyer,Cane Corso
+D00367,B,class,,Mr Fred Hyer,Cane Corso
+D00368,D,champion,,Mr Fred Hyer,Cane Corso
+D00369,D,champion,,Mr Fred Hyer,Cane Corso
+D00370,B,class,,Mr Fred Hyer,Rottweilers
+D00371,B,class,,Mr Fred Hyer,Rottweilers
+D00372,D,champion,,Mr Fred Hyer,Rottweilers
+D00373,D,champion,,Mr Fred Hyer,Rottweilers
+D00374,D,champion,,Mr Fred Hyer,Rottweilers
+D00375,B,champion,,Mr Fred Hyer,Rottweilers
+D00376,B,champion,,Mr Fred Hyer,Rottweilers
+D00377,D,class,,Mr Fred Hyer,Siberian Huskies
+D00378,D,class,,Mr Fred Hyer,Siberian Huskies
+D00379,D,class,,Mr Fred Hyer,Siberian Huskies
+D00380,B,class,,Mr Fred Hyer,Siberian Huskies
+D00381,B,class,,Mr Fred Hyer,Siberian Huskies
+D00382,B,class,,Mr Fred Hyer,Siberian Huskies
+D00383,B,class,,Mr Fred Hyer,Siberian Huskies
+D00384,B,class,,Mr Fred Hyer,Siberian Huskies
+D00385,D,champion,,Mr Fred Hyer,Siberian Huskies
+D00386,D,champion,,Mr Fred Hyer,Siberian Huskies
+D00387,D,champion,,Mr Fred Hyer,Bullmastiffs
+D00388,D,champion,,Mr Fred Hyer,Akitas
+D00389,B,champion,,Mr Fred Hyer,Saint Bernards
+D00390,D,champion,,Mr Fred Hyer,Dogues de Bordeaux
+D00391,B,class,,Mr Fred Hyer,Neapolitan Mastiffs
+D00392,B,class,,Mr Fred Hyer,Bernese Mountain Dogs
+D00393,D,champion,,Mr Fred Hyer,Bernese Mountain Dogs
+D00394,D,champion,,Mr Fred Hyer,Bernese Mountain Dogs
+D00395,B,champion,,Mr Fred Hyer,Bernese Mountain Dogs
+D00396,D,class,,Mr Fred Hyer,Whippets
+D00397,B,class,,Mr Fred Hyer,Whippets
+D00398,D,class,,Mr Fred Hyer,German Pinschers
+D00399,D,class,,Mr Fred Hyer,German Pinschers
+D00400,D,class,,Mr Fred Hyer,German Pinschers
+D00401,D,champion,,Mr Fred Hyer,German Pinschers
+D00402,D,class,,Mr Fred Hyer,Portuguese Water Dogs
+D00403,D,class,,Mr Fred Hyer,Portuguese Water Dogs
+D00404,D,class,,Mr Fred Hyer,Portuguese Water Dogs
+D00405,D,class,,Mr Fred Hyer,Portuguese Water Dogs
+D00406,D,class,,Mr Fred Hyer,Portuguese Water Dogs
+D00407,B,class,,Mr Fred Hyer,Portuguese Water Dogs
+D00408,D,champion,,Mr Fred Hyer,Portuguese Water Dogs
+D00409,D,champion,,Mr Fred Hyer,Portuguese Water Dogs
+D00410,D,champion,,Mr Fred Hyer,Portuguese Water Dogs
+D00411,D,champion,,Mr Fred Hyer,Portuguese Water Dogs
+D00412,B,champion,,Mr Fred Hyer,Portuguese Water Dogs
+D00413,B,champion,,Mr Fred Hyer,Portuguese Water Dogs
+D00414,D,class,,Mr Fred Hyer,Basset Hounds
+D00415,D,class,,Mr Fred Hyer,Basset Hounds
+D00416,B,class,,Mr Fred Hyer,Basset Hounds
+D00417,B,class,,Mr Fred Hyer,Basset Hounds
+D00418,B,class,,Mr Fred Hyer,Basset Hounds
+D00419,B,class,,Mr Fred Hyer,Basset Hounds
+D00420,B,class,,Mr Fred Hyer,Basset Hounds
+D00421,B,class,,Mr Fred Hyer,Basset Hounds
+D00422,D,champion,,Mr Fred Hyer,Basset Hounds
+D00423,D,champion,,Mr Fred Hyer,Basset Hounds
+D00424,B,champion,,Mr Fred Hyer,Basset Hounds
+D00425,B,champion,,Mr Fred Hyer,Danish-Swedish Farmdogs
+D00426,B,class,,Mr Robert J Shreve,Pointers
+D00427,B,champion,,Mr Robert J Shreve,Pointers
+D00428,D,class,,Mr Robert J Shreve,Bracchi Italiani
+D00429,D,champion,,Mr Robert J Shreve,Bracchi Italiani
+D00430,D,class,,Mr Robert J Shreve,Retrievers (Labrador)
+D00431,D,class,,Mr Robert J Shreve,Retrievers (Labrador)
+D00432,D,class,,Mr Robert J Shreve,Retrievers (Labrador)
+D00433,B,class,,Mr Robert J Shreve,Retrievers (Labrador)
+D00434,B,class,,Mr Robert J Shreve,Retrievers (Labrador)
+D00435,B,class,,Mr Robert J Shreve,Retrievers (Labrador)
+D00436,B,class,,Mr Robert J Shreve,Retrievers (Labrador)
+D00437,B,class,,Mr Robert J Shreve,Retrievers (Labrador)
+D00438,D,champion,,Mr Robert J Shreve,Retrievers (Labrador)
+D00439,D,champion,,Mr Robert J Shreve,Retrievers (Labrador)
+D00440,D,champion,,Mr Robert J Shreve,Retrievers (Labrador)
+D00441,B,champion,,Mr Robert J Shreve,Retrievers (Labrador)
+D00442,D,class,,Mr Robert J Shreve,German Shepherd Dogs
+D00443,D,class,,Mr Robert J Shreve,German Shepherd Dogs
+D00444,B,class,,Mr Robert J Shreve,German Shepherd Dogs
+D00445,B,class,,Mr Robert J Shreve,German Shepherd Dogs
+D00446,B,class,,Mr Robert J Shreve,German Shepherd Dogs
+D00447,B,class,,Mr Robert J Shreve,German Shepherd Dogs
+D00448,B,class,,Mr Robert J Shreve,German Shepherd Dogs
+D00449,B,class,,Mr Robert J Shreve,German Shepherd Dogs
+D00450,B,class,,Mr Robert J Shreve,German Shepherd Dogs
+D00451,B,class,,Mr Robert J Shreve,German Shepherd Dogs
+D00452,B,class,,Mr Robert J Shreve,German Shepherd Dogs
+D00453,D,champion,,Mr Robert J Shreve,German Shepherd Dogs
+D00454,D,champion,,Mr Robert J Shreve,German Shepherd Dogs
+D00455,D,champion,,Mr Robert J Shreve,German Shepherd Dogs
+D00456,D,champion,,Mr Robert J Shreve,German Shepherd Dogs
+D00457,D,champion,,Mr Robert J Shreve,German Shepherd Dogs
+D00458,B,champion,,Mr Robert J Shreve,German Shepherd Dogs
+D00459,B,champion,,Mr Robert J Shreve,German Shepherd Dogs
+D00460,B,class,,Mr Robert J Shreve,Collies (Smooth)
+D00461,B,class,,Mr Robert J Shreve,Collies (Smooth)
+D00462,D,class,,Mr Robert J Shreve,Vizslas
+D00463,B,class,,Mr Robert J Shreve,Vizslas
+D00464,B,class,,Mr Robert J Shreve,Vizslas
+D00465,D,champion,,Mr Robert J Shreve,Vizslas
+D00466,D,class,,Mr Robert J Shreve,Wirehaired Pointing Griffons
+D00467,D,champion,,Mr Robert J Shreve,Wirehaired Pointing Griffons
+D00468,D,champion,,Mr Robert J Shreve,Wirehaired Pointing Griffons
+D00469,B,champion,,Mr Robert J Shreve,Wirehaired Pointing Griffons
+D00470,B,champion,,Mr Robert J Shreve,Wirehaired Pointing Griffons
+D00471,D,class,,Mr Robert J Shreve,Pointers (German Shorthaired)
+D00472,D,class,,Mr Robert J Shreve,Pointers (German Shorthaired)
+D00473,D,class,,Mr Robert J Shreve,Pointers (German Shorthaired)
+D00474,B,class,,Mr Robert J Shreve,Pointers (German Shorthaired)
+D00475,B,class,,Mr Robert J Shreve,Pointers (German Shorthaired)
+D00476,B,class,,Mr Robert J Shreve,Pointers (German Shorthaired)
+D00477,B,class,,Mr Robert J Shreve,Pointers (German Shorthaired)
+D00478,B,class,,Mr Robert J Shreve,Pointers (German Shorthaired)
+D00479,B,class,,Mr Robert J Shreve,Pointers (German Shorthaired)
+D00480,B,class,,Mr Robert J Shreve,Pointers (German Shorthaired)
+D00481,D,champion,,Mr Robert J Shreve,Pointers (German Shorthaired)
+D00482,D,champion,,Mr Robert J Shreve,Pointers (German Shorthaired)
+D00483,D,champion,,Mr Robert J Shreve,Pointers (German Shorthaired)
+D00484,B,champion,,Mr Robert J Shreve,Pointers (German Shorthaired)
+D00485,B,champion,,Mr Robert J Shreve,Pointers (German Shorthaired)
+D00486,B,champion,,Mr Robert J Shreve,Setters (English)
+D00487,D,champion,,Mr Robert J Shreve,Weimaraners
+D00488,D,champion,,Mr Robert J Shreve,Berger Picards
+D00489,B,champion,,Mr Robert J Shreve,Berger Picards
+D00490,B,champion,,Mr Robert J Shreve,Berger Picards
+D00491,D,class,,Mr Robert J Shreve,Setters (Irish)
+D00492,B,class,,Mr Robert J Shreve,Setters (Irish)
+D00493,D,champion,,Mr Robert J Shreve,Setters (Irish)
+D00494,D,champion,,Mr Robert J Shreve,Setters (Irish)
+D00495,D,champion,,Mr Robert J Shreve,Spaniels (Field)
+D00496,B,class,,Mr Robert J Shreve,Australian Cattle Dogs
+D00497,D,champion,,Mr Robert J Shreve,Retrievers (Nova Scotia Duck Tolling)
+D00498,D,champion,,Mr Robert J Shreve,Spaniels (Clumber)
+D00499,D,class,,Mr Robert J Shreve,Spaniels (Sussex)
+D00500,B,class,,Mr Robert J Shreve,Spaniels (Sussex)
+D00501,D,class,,Mr Robert J Shreve,Spaniels (English Springer)
+D00502,D,class,,Mr Robert J Shreve,Spaniels (English Springer)
+D00503,B,class,,Mr Robert J Shreve,Spaniels (English Springer)
+D00504,B,champion,,Mr Robert J Shreve,Spaniels (English Springer)
+D00505,B,champion,,Mr Robert J Shreve,Spaniels (English Springer)
+D00506,D,champion,,Mr Robert J Shreve,Spaniels (English Cocker)
+D00507,D,class,,Mr Robert J Shreve,Lancashire Heelers
+D00508,D,class,,Mr Robert J Shreve,Lancashire Heelers
+D00509,D,class,,Mr Robert J Shreve,Lancashire Heelers
+D00510,D,class,,Mr Robert J Shreve,Lancashire Heelers
+D00511,B,class,,Mr Robert J Shreve,Lancashire Heelers
+D00512,B,champion,,Mr Robert J Shreve,Lancashire Heelers
+D00513,D,class,,Mr Robert J Shreve,Cardigan Welsh Corgis
+D00514,D,class,,Mr Robert J Shreve,Cardigan Welsh Corgis
+D00515,D,class,,Mr Robert J Shreve,Cardigan Welsh Corgis
+D00516,D,class,,Mr Robert J Shreve,Cardigan Welsh Corgis
+D00517,B,class,,Mr Robert J Shreve,Cardigan Welsh Corgis
+D00518,B,class,,Mr Robert J Shreve,Cardigan Welsh Corgis
+D00519,B,class,,Mr Robert J Shreve,Cardigan Welsh Corgis
+D00520,D,champion,,Mr Robert J Shreve,Cardigan Welsh Corgis
+D00521,D,champion,,Mr Robert J Shreve,Cardigan Welsh Corgis
+D00522,B,champion,,Mr Robert J Shreve,Cardigan Welsh Corgis
+D00523,D,class,,Mr Robert J Shreve,Bouviers des Flandres
+D00524,B,class,,Mr Robert J Shreve,Bouviers des Flandres
+D00525,B,class,,Mr Robert J Shreve,Bouviers des Flandres
+D00526,D,champion,,Mr Robert J Shreve,Bouviers des Flandres
+D00527,D,champion,,Mr Robert J Shreve,Bouviers des Flandres
+D00528,D,champion,,Mr Robert J Shreve,Bouviers des Flandres
+D00529,B,champion,,Mr Robert J Shreve,Bouviers des Flandres
+D00530,D,champion,,Mr Robert J Shreve,Belgian Sheepdogs
+D00531,D,class,,Mr Robert J Shreve,Border Collies
+D00532,D,class,,Mr Robert J Shreve,Border Collies
+D00533,D,class,,Mr Robert J Shreve,Border Collies
+D00534,B,class,,Mr Robert J Shreve,Border Collies
+D00535,B,class,,Mr Robert J Shreve,Border Collies
+D00536,B,class,,Mr Robert J Shreve,Border Collies
+D00537,D,champion,,Mr Robert J Shreve,Border Collies
+D00538,B,champion,,Mr Robert J Shreve,Border Collies
+D00539,B,champion,,Mr Robert J Shreve,Border Collies
+D00540,D,class,,Mr Robert J Shreve,Collies (Rough)
+D00541,D,class,,Mr Robert J Shreve,Collies (Rough)
+D00542,D,class,,Mr Robert J Shreve,Collies (Rough)
+D00543,B,class,,Mr Robert J Shreve,Collies (Rough)
+D00544,B,class,,Mr Robert J Shreve,Collies (Rough)
+D00545,B,class,,Mr Robert J Shreve,Collies (Rough)
+D00546,D,champion,,Mr Robert J Shreve,Collies (Rough)
+D00547,D,champion,,Mr Robert J Shreve,Collies (Rough)
+D00548,D,champion,,Mr Robert J Shreve,Collies (Rough)
+D00549,D,class,,Mr Robert J Shreve,Australian Shepherds
+D00550,D,class,,Mr Robert J Shreve,Australian Shepherds
+D00551,D,class,,Mr Robert J Shreve,Australian Shepherds
+D00552,B,class,,Mr Robert J Shreve,Australian Shepherds
+D00553,B,class,,Mr Robert J Shreve,Australian Shepherds
+D00554,B,class,,Mr Robert J Shreve,Australian Shepherds
+D00555,B,class,,Mr Robert J Shreve,Australian Shepherds
+D00556,B,class,,Mr Robert J Shreve,Australian Shepherds
+D00557,B,class,,Mr Robert J Shreve,Australian Shepherds
+D00558,B,class,,Mr Robert J Shreve,Australian Shepherds
+D00559,B,class,,Mr Robert J Shreve,Australian Shepherds
+D00560,B,class,,Mr Robert J Shreve,Australian Shepherds
+D00561,B,class,,Mr Robert J Shreve,Australian Shepherds
+D00562,B,class,,Mr Robert J Shreve,Australian Shepherds
+D00563,D,champion,,Mr Robert J Shreve,Australian Shepherds
+D00564,D,champion,,Mr Robert J Shreve,Australian Shepherds
+D00565,D,champion,,Mr Robert J Shreve,Australian Shepherds
+D00566,B,champion,,Mr Robert J Shreve,Australian Shepherds
+D00567,B,champion,,Mr Robert J Shreve,Australian Shepherds
+D00568,B,class,,Ms Lee Whittier,Russell Terriers
+D00569,D,champion,,Ms Lee Whittier,Russell Terriers
+D00570,D,class,,Ms Lee Whittier,Rat Terriers
+D00571,D,class,,Ms Lee Whittier,Rat Terriers
+D00572,D,class,,Ms Lee Whittier,Rat Terriers
+D00573,B,class,,Ms Lee Whittier,Rat Terriers
+D00574,B,class,,Ms Lee Whittier,Rat Terriers
+D00575,D,champion,,Ms Lee Whittier,Parson Russell Terriers
+D00576,B,champion,,Ms Lee Whittier,Parson Russell Terriers
+D00577,D,class,,Ms Lee Whittier,Manchester Terriers (Standard)
+D00578,D,champion,,Ms Lee Whittier,Manchester Terriers (Standard)
+D00579,B,champion,,Ms Lee Whittier,Manchester Terriers (Standard)
+D00580,D,class,,Ms Lee Whittier,French Bulldogs
+D00581,D,class,,Ms Lee Whittier,French Bulldogs
+D00582,D,class,,Ms Lee Whittier,French Bulldogs
+D00583,D,class,,Ms Lee Whittier,French Bulldogs
+D00584,B,class,,Ms Lee Whittier,French Bulldogs
+D00585,B,class,,Ms Lee Whittier,French Bulldogs
+D00586,D,champion,,Ms Lee Whittier,French Bulldogs
+D00587,D,champion,,Ms Lee Whittier,French Bulldogs
+D00588,B,champion,,Ms Lee Whittier,French Bulldogs
+D00589,D,class,,Ms Lee Whittier,Boston Terriers
+D00590,B,class,,Ms Lee Whittier,Boston Terriers
+D00591,B,class,,Ms Lee Whittier,Boston Terriers
+D00592,B,class,,Ms Lee Whittier,Boston Terriers
+D00593,B,class,,Ms Lee Whittier,Boston Terriers
+D00594,B,class,,Ms Lee Whittier,Boston Terriers
+D00595,B,class,,Ms Lee Whittier,Boston Terriers
+D00596,D,champion,,Ms Lee Whittier,Boston Terriers
+D00597,D,champion,,Ms Lee Whittier,Boston Terriers
+D00598,D,champion,,Ms Lee Whittier,Boston Terriers
+D00599,D,champion,,Ms Lee Whittier,Boston Terriers
+D00600,B,champion,,Ms Lee Whittier,Boston Terriers
+D00601,B,champion,,Ms Lee Whittier,Boston Terriers
+D00602,B,class,,Ms Lee Whittier,Shiba Inu
+D00603,B,class,,Ms Lee Whittier,Shiba Inu
+D00604,B,class,,Ms Lee Whittier,Shiba Inu
+D00605,B,class,,Ms Lee Whittier,Shiba Inu
+D00606,D,champion,,Ms Lee Whittier,Shiba Inu
+D00607,B,champion,,Ms Lee Whittier,Shiba Inu
+D00608,D,champion,,Ms Lee Whittier,Miniature Bull Terriers
+D00609,D,class,,Ms Lee Whittier,Chinese Shar-Pei
+D00610,D,class,,Ms Lee Whittier,Keeshonden
+D00611,D,class,,Ms Lee Whittier,Chow Chows
+D00612,B,champion,,Ms Lee Whittier,Chow Chows
+D00613,D,class,,Ms Lee Whittier,Bulldogs
+D00614,D,class,,Ms Lee Whittier,Bulldogs
+D00615,B,class,,Ms Lee Whittier,Bulldogs
+D00616,B,class,,Ms Lee Whittier,Bulldogs
+D00617,B,champion,,Ms Lee Whittier,Bulldogs
+D00618,D,class,,Ms Lee Whittier,Soft Coated Wheaten Terriers
+D00619,D,class,,Ms Lee Whittier,Soft Coated Wheaten Terriers
+D00620,B,class,,Ms Lee Whittier,Soft Coated Wheaten Terriers
+D00621,B,class,,Ms Lee Whittier,Soft Coated Wheaten Terriers
+D00622,B,class,,Ms Lee Whittier,Soft Coated Wheaten Terriers
+D00623,B,class,,Ms Lee Whittier,Soft Coated Wheaten Terriers
+D00624,D,champion,,Ms Lee Whittier,Soft Coated Wheaten Terriers
+D00625,D,class,,Ms Lee Whittier,Tibetan Spaniels
+D00626,B,class,,Ms Lee Whittier,Tibetan Spaniels
+D00627,D,champion,,Ms Lee Whittier,Tibetan Spaniels
+D00628,D,champion,,Ms Lee Whittier,Tibetan Spaniels
+D00629,D,champion,,Ms Lee Whittier,Teddy Roosevelt Terriers
+D00630,D,champion,,Ms Lee Whittier,Norwich Terriers
+D00631,D,champion,,Ms Lee Whittier,Norwich Terriers
+D00632,B,class,,Ms Lee Whittier,Scottish Terriers
+D00633,B,class,,Ms Lee Whittier,Scottish Terriers
+D00634,B,class,,Ms Lee Whittier,Lhasa Apsos
+D00635,B,champion,,Ms Lee Whittier,Lhasa Apsos
+D00636,D,class,,Ms Lee Whittier,Tibetan Terriers
+D00637,D,champion,,Ms Lee Whittier,Tibetan Terriers
+D00638,B,champion,,Ms Lee Whittier,Tibetan Terriers
+D00639,D,champion,,Ms Lee Whittier,Dalmatians
+D00640,B,class,,Ms Lee Whittier,Salukis
+D00641,D,champion,,Ms Lee Whittier,Salukis
+D00642,B,champion,,Ms Lee Whittier,Salukis
+D00643,D,class,,Ms Lee Whittier,Afghan Hounds
+D00644,D,class,,Ms Lee Whittier,Afghan Hounds
+D00645,D,class,,Ms Lee Whittier,Afghan Hounds
+D00646,D,class,,Ms Lee Whittier,Afghan Hounds
+D00647,D,class,,Ms Lee Whittier,Afghan Hounds
+D00648,B,class,,Ms Lee Whittier,Afghan Hounds
+D00649,B,class,,Ms Lee Whittier,Afghan Hounds
+D00650,B,class,,Ms Lee Whittier,Afghan Hounds
+D00651,B,class,,Ms Lee Whittier,Afghan Hounds
+D00652,B,class,,Ms Lee Whittier,Afghan Hounds
+D00653,B,class,,Ms Lee Whittier,Afghan Hounds
+D00654,B,class,,Ms Lee Whittier,Afghan Hounds
+D00655,D,champion,,Ms Lee Whittier,Afghan Hounds
+D00656,D,champion,,Ms Lee Whittier,Afghan Hounds
+D00657,D,champion,,Ms Lee Whittier,Afghan Hounds
+D00658,D,champion,,Ms Lee Whittier,Afghan Hounds
+D00659,D,champion,,Ms Lee Whittier,Afghan Hounds
+D00660,B,champion,,Ms Lee Whittier,Afghan Hounds
+D00661,B,champion,,Ms Lee Whittier,Afghan Hounds
+D00662,B,champion,,Ms Lee Whittier,Afghan Hounds
+D00663,B,champion,,Ms Lee Whittier,Afghan Hounds

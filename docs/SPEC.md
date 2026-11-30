@@ -20,8 +20,9 @@ soft costs are low.
 **Scope: regular breed events only** (U 2026-11-13). No other events exist for the model:
 sweepstakes, Junior Showmanship, Beginner Puppy, FSS open shows, concurrent specialties,
 obedience and rally are read when published programs are parsed, for the parser's checks
-against printed totals, but not kept (`ingest/bradshaw.py`, `ingest/rau.py`, `ingest/mbf.py`; each `report.md` counts them). Neither
-the domain model nor the program and problem formats can represent them.
+against printed totals, but not kept (`ingest/bradshaw.py`, `ingest/rau.py`, `ingest/mbf.py`,
+`ingest/onofrio.py`; each `report.md` counts them). Neither the domain model nor the program and
+problem formats can represent them.
 
 This is a constraint-programming / optimization problem: a scheduling problem with
 parallel machines (rings), a resource per judge, precedence (breeds before their group),
@@ -30,6 +31,7 @@ and a partitioning sub-problem (forming blocks).
 ## 2. Inputs
 
 ### 2.1 Time
+
 | Symbol | Meaning |
 |---|---|
 | `T0` | official judging start (e.g. 8:00) — Show Manual §6 says on or before 9:00 |
@@ -40,6 +42,7 @@ and a partitioning sub-problem (forming blocks).
 | `m_J` | judge travel margin between rings, in minutes. Parameter, default **2** (U) |
 
 ### 2.2 Rings
+
 | Symbol | Meaning |
 |---|---|
 | `R` | conformation rings available for the day |
@@ -48,6 +51,7 @@ and a partitioning sub-problem (forming blocks).
 | `ring size` | S, M, L or XL per ring (`Ring.size`), a show input; unlisted rings are XL. See H16, H17 |
 
 ### 2.3 Judges
+
 | Symbol | Meaning |
 |---|---|
 | `J` | judges |
@@ -55,6 +59,7 @@ and a partitioning sub-problem (forming blocks).
 | `fixed_j` | optional fixed commitments: pinned blocks (H11) |
 
 ### 2.4 Judging units
+
 A **unit** is the smallest thing judged without interruption: a breed or variety.
 
 | Symbol | Meaning |
@@ -69,6 +74,7 @@ A **unit** is the smallest thing judged without interruption: a breed or variety
 | `pred(u,v)` | optional precedence |
 
 ### 2.5 Groups and BIS
+
 | Symbol | Meaning |
 |---|---|
 | `G` | the 7 groups |
@@ -78,6 +84,7 @@ A **unit** is the smallest thing judged without interruption: a breed or variety
 | | Both use the judge's time per dog in breed judging (U). Not every breed winner competes in group, so `D_g` and `D_BIS` are conservative upper bounds; on the 11 parsed shows they sum to 5–7½ h, so modeled group/BIS end times run well past real show close and are not a calibration target (U) |
 
 ### 2.6 Exhibitors (U)
+
 | Symbol | Meaning |
 |---|---|
 | `X` | exhibitors: whoever takes the dog into the ring. Each dog entry has one exhibitor. A professional handler is a *team*: if the handler needs help, the assistant who takes the dog in is the exhibitor on that dog, and assistants may register like anyone else (U) |
@@ -89,6 +96,7 @@ exhibitor/handler data for now (U). Generating it realistically is its own task:
 a few professional handlers show many dogs across breeds, and many owner-handlers show one or two.
 
 ### 2.7 Busy windows within a unit (U)
+
 Inside a breed unit, judging runs: regular class dogs → regular class bitches →
 non-regular classes → Best of Breed (champions + WD/WB). If `p_u` is the planned
 start of unit `u` (block start + durations of the units ahead of it in the block):
@@ -176,24 +184,29 @@ to a weighted sum, and what the default weights should be.
 
 ## 7. Open questions
 
-1. Objective form: weighted sum decided (U), but the solver is lexicographic (§6). **OPEN**: which stays, and the default weights.
+1. Objective form: weighted sum decided (U), but the solver is lexicographic (§6). **OPEN**: which stays,
+   and the default weights.
 2. ~~Conflict definition~~ → busy windows by class vs. champion (§2.7), cost =
    overlap minutes, with a parameterized travel margin `m_X` between rings (U).
 3. ~~Exhibitor vs. handler~~ → synthetic exhibitor/handler data for now (U).
    The generation model is still **OPEN**.
 4. **Group ring(s)**: an input today. **OPEN**: should the program choose them?
-5. ~~Group / BIS durations~~ → proportional to the number of breeds/varieties entered (group) and groups entered (BIS), at the judge's time per dog (U).
+5. ~~Group / BIS durations~~ → proportional to the number of breeds/varieties entered (group) and groups
+   entered (BIS), at the judge's time per dog (U).
 6. ~~Block tolerance ε and lunch window~~ → ε = 15 min (E); lunch window hard, 11:00–12:30 by default (U, E).
-7. ~~Ring capacity / size classes~~ → S, M, L and XL (H16, H17, U). The Show Manual's size rule for the class with the most entries is **OPEN**.
-8. ~~Solver approach~~ → CP-SAT, with block formation inside the same model; breeds within a run are packed first (step 3c, §9).
+7. ~~Ring capacity / size classes~~ → S, M, L and XL (H16, H17, U). The Show Manual's size rule for the
+   class with the most entries is **OPEN**.
+8. ~~Solver approach~~ → CP-SAT, with block formation inside the same model; breeds within a run are
+   packed first (step 3c, §9).
 
 ## 8. Evidence from real programs (E)
 
 From `docs/calibration.md`: the validator (`src/optdog/validate.py`) run on 11 parsed
 all-breed show days, 653–2,137 breed entries each. Timings assume 25 dogs/hr. The figures in this
 section and in §9 are from those 11 Bradshaw days (2022–2026). Three Rau days (2024, 399–759 breed
-entries) were added on 2026-11-20, and two MB-F days (2026, 687 and 1,032) on 2026-11-21;
-`calibration.md` now covers all 16, and where a claim below was rechecked on them it says so.
+entries) were added on 2026-11-20, two MB-F days (2026, 687 and 1,032) on 2026-11-21, and five
+Onofrio days (2026, 663–1,139) on 2026-11-29; `calibration.md` now covers all 21, and where a claim
+below was rechecked on them it says so.
 
 - **Rate.** Superintendents schedule at 25 dogs/hr: the median published gap is exactly
   2.40 min/dog. Times are rounded to 5-minute marks, so a block is often 1–2 dogs over the hour.
@@ -231,8 +244,9 @@ entries) were added on 2026-11-20, and two MB-F days (2026, 687 and 1,032) on 20
   groups at 11:10 AM–2:55 PM (median about noon); humans publish 1:15–2:30 PM. Best Practices
   asks for "the earliest possible opportunity". Whatever else holds humans back is not yet modeled.
   Candidates: exhibitors handling group dogs while breed judging continues, and convention.
-- **H14 holds.** On every parsed day (rechecked on all 16) the first group starts after the last published lunch ends
-  (last lunch ends 12:15–1:15 PM). Made a hard rule (U). With it, the greedy's groups start
+- **H14 holds.** On every parsed day (rechecked on all 21; Council Bluffs 11/21 prints no lunch
+  times) the first group starts after the last published lunch ends (last lunch ends 12:15–1:15 PM).
+  Made a hard rule (U). With it, the greedy's groups start
   12:40–2:55 PM, still 15–75 min ahead of the humans on most days.
 
 ## 9. Validation plan and results
@@ -310,7 +324,8 @@ Those before the "Group judges" entry predate the parser fix, and judge idle fig
   move breeds inside a run.
 - **CP-SAT step 3c** (`solve_packing`): as 3b, with the breeds inside each (group, equipment)
   run ordered first, by a small bin-packing solve per run (`solve/packing.py`): fewest short
-  bins under the block cap, then fewest bins. The varieties of one breed stay together (§8: 82% in published programs). Giving each breed its
+  bins under the block cap, then fewest bins. The varieties of one breed stay together (§8: 82% in
+  published programs). Giving each breed its
   own node in the circuit would cost 2,000–4,800 arcs per day, each with a constraint per ring,
   so the order is fixed before the model runs, and 3c is optimal only for that order.
   Results: short blocks 64 published → 50 (3b) → 22 (3c), 11 of them the whole assignment of a

@@ -1,0 +1,151 @@
+ring,judge,block_start,position,event,breed,group
+1,Mrs Pamela B Peat,08:30,0,Biewer Terriers,Biewer Terrier,Toy
+1,Mrs Pamela B Peat,08:30,1,Brussels Griffons,Brussels Griffon,Toy
+1,Mrs Pamela B Peat,08:30,2,Chihuahuas (Long Coat),Chihuahua (Long Coat),Toy
+1,Mrs Pamela B Peat,09:30,0,Chihuahuas (Smooth Coat),Chihuahua (Smooth Coat),Toy
+1,Mrs Pamela B Peat,09:30,1,Chinese Cresteds,Chinese Crested,Toy
+1,Mrs Pamela B Peat,09:30,2,English Toy Spaniels (K C & R),English Toy Spaniel (KC&R),Toy
+1,Mrs Pamela B Peat,09:30,3,Havanese,Havanese,Toy
+1,Mrs Pamela B Peat,10:35,0,Italian Greyhounds,Italian Greyhound,Toy
+1,Mrs Pamela B Peat,10:35,1,Japanese Chin,Japanese Chin,Toy
+1,Mrs Pamela B Peat,10:35,2,Sloughis,Sloughi,Hound
+1,Mrs Pamela B Peat,11:20,0,Whippets,Whippet,Hound
+2,Marlene Groves,08:30,0,Bouviers des Flandres,Bouvier des Flandres,Herding
+2,Marlene Groves,08:30,1,Petits Bassets Griffons Vendeens,Petit Basset Griffon Vendeen,Hound
+2,Dana P Cline,09:15,0,Shiba Inu,Shiba Inu,Non-Sporting
+2,Dana P Cline,09:15,1,Tibetan Spaniels,Tibetan Spaniel,Non-Sporting
+2,Dana P Cline,09:15,2,Poodles (Toy),Poodle (Toy),Toy
+2,Dana P Cline,10:15,0,Pugs,Pug,Toy
+2,Dana P Cline,10:15,1,Yorkshire Terriers,Yorkshire Terrier,Toy
+2,Dana P Cline,10:15,2,Danish-Swedish Farmdogs,Danish-Swedish Farmdog,Working
+2,Dana P Cline,11:00,0,Greater Swiss Mountain Dogs,Greater Swiss Mountain Dog,Working
+2,Dana P Cline,11:00,1,Tibetan Mastiffs,Tibetan Mastiff,Working
+2,Dana P Cline,11:00,2,Basenjis,Basenji,Hound
+2,Dana P Cline,11:00,3,Basset Fauve de Bretagnes,Basset Fauve de Bretagne,Hound
+2,Dana P Cline,11:00,4,Bloodhounds,Bloodhound,Hound
+2,Dana P Cline,11:00,5,English Foxhounds,English Foxhound,Hound
+2,Dana P Cline,11:00,6,Greyhounds,Greyhound,Hound
+2,Dana P Cline,11:00,7,Harriers,Harrier,Hound
+2,Dana P Cline,11:00,8,Irish Wolfhounds,Irish Wolfhound,Hound
+2,Dana P Cline,12:00,0,Norwegian Elkhounds,Norwegian Elkhound,Hound
+2,Dana P Cline,12:00,1,Setters (English),English Setter,Sporting
+2,Dana P Cline,12:00,2,Setters (Irish),Irish Setter,Sporting
+2,Dana P Cline,12:45,0,Australian Shepherds,Australian Shepherd,Herding
+2,Dana P Cline,13:45,0,Beaucerons,Beauceron,Herding
+3,Ms Pamela Bruce,09:50,0,Chinese Shar-Pei,Chinese Shar-Pei,Non-Sporting
+3,Ms Pamela Bruce,09:50,1,Basset Hounds,Basset Hound,Hound
+3,Ms Pamela Bruce,10:35,0,Borzois,Borzoi,Hound
+3,Ms Pamela Bruce,10:35,1,American Staffordshire Terriers,American Staffordshire Terrier,Terrier
+3,Ms Pamela Bruce,10:35,2,Bull Terriers (White),Bull Terrier (White),Terrier
+3,Ms Pamela Bruce,10:35,3,Border Terriers,Border Terrier,Terrier
+3,Ms Pamela Bruce,10:35,4,Cardigan Welsh Corgis,Cardigan Welsh Corgi,Herding
+3,Ms Pamela Bruce,11:40,0,Pembroke Welsh Corgis,Pembroke Welsh Corgi,Herding
+3,Ms Pamela Bruce,11:40,1,Swedish Vallhunds,Swedish Vallhund,Herding
+3,Ms Pamela Bruce,12:40,0,Belgian Sheepdogs,Belgian Sheepdog,Herding
+3,Ms Pamela Bruce,12:40,1,Belgian Tervuren,Belgian Tervuren,Herding
+3,Ms Pamela Bruce,12:40,2,Collies (Rough),Collie (Rough),Herding
+3,Ms Pamela Bruce,13:20,0,Collies (Smooth),Collie (Smooth),Herding
+3,Ms Pamela Bruce,13:20,1,German Shepherd Dogs,German Shepherd Dog,Herding
+4,Mrs Patricia V Trotter,08:45,0,Cirnechi dell’Etna,Cirneco dell'Etna,Hound
+4,Mrs Patricia V Trotter,08:45,1,Kerry Blue Terriers,Kerry Blue Terrier,Terrier
+4,Mrs Patricia V Trotter,08:45,2,Soft Coated Wheaten Terriers,Soft Coated Wheaten Terrier,Terrier
+4,Mrs Patricia V Trotter,08:45,3,Lakeland Terriers,Lakeland Terrier,Terrier
+4,Mrs Patricia V Trotter,08:45,4,Manchester Terriers (Standard),Manchester Terrier (Standard),Terrier
+4,Mrs Patricia V Trotter,08:45,5,Miniature Schnauzers,Miniature Schnauzer,Terrier
+4,Mrs Patricia V Trotter,08:45,6,Rat Terriers,Rat Terrier,Terrier
+4,Mrs Patricia V Trotter,08:45,7,Russell Terriers,Russell Terrier,Terrier
+4,Mrs Patricia V Trotter,08:45,8,Scottish Terriers,Scottish Terrier,Terrier
+4,Mrs Patricia V Trotter,08:45,9,Teddy Roosevelt Terriers,Teddy Roosevelt Terrier,Terrier
+4,Mrs Patricia V Trotter,08:45,10,Welsh Terriers,Welsh Terrier,Terrier
+4,Mrs Patricia V Trotter,09:45,0,West Highland White Terriers,West Highland White Terrier,Terrier
+4,Mrs Patricia V Trotter,09:45,1,Miniature Bull Terriers,Miniature Bull Terrier,Terrier
+4,Mrs Patricia V Trotter,09:45,2,Staffordshire Bull Terriers,Staffordshire Bull Terrier,Terrier
+4,Mrs Patricia V Trotter,09:45,3,Dalmatians,Dalmatian,Non-Sporting
+4,Mrs Patricia V Trotter,09:45,4,Tibetan Terriers,Tibetan Terrier,Non-Sporting
+4,Mrs Patricia V Trotter,10:50,0,Shetland Sheepdogs,Shetland Sheepdog,Herding
+5,Ms Pamela S Lambie,08:30,0,Retrievers (Golden),Golden Retriever,Sporting
+5,Ms Pamela S Lambie,10:10,0,Retrievers (Labrador),Labrador Retriever,Sporting
+5,Ms Pamela S Lambie,11:25,0,Weimaraners,Weimaraner,Sporting
+5,Ms Pamela S Lambie,11:25,1,Wirehaired Pointing Griffons,Wirehaired Pointing Griffon,Sporting
+5,Ms Pamela S Lambie,11:25,2,Rottweilers,Rottweiler,Working
+6,Mr David J Peat,08:30,0,Retrievers (Flat-Coated),Flat-Coated Retriever,Sporting
+6,Mr David J Peat,08:30,1,Pointers (German Shorthaired),German Shorthaired Pointer,Sporting
+6,Mr David J Peat,09:25,0,Pointers (German Wirehaired),German Wirehaired Pointer,Sporting
+6,Mr David J Peat,09:25,1,Retrievers (Nova Scotia Duck Tolling),Nova Scotia Duck Tolling Retriever,Sporting
+6,Mr David J Peat,09:25,2,Pointers,Pointer,Sporting
+6,Mr David J Peat,09:25,3,Nederlandse Kooikerhondjes,Nederlandse Kooikerhondje,Sporting
+6,Mr David J Peat,09:25,4,Anatolian Shepherd Dogs,Anatolian Shepherd Dog,Working
+6,Mr David J Peat,10:20,0,Great Danes,Great Dane,Working
+6,Mr David J Peat,11:55,0,Mastiffs,Mastiff,Working
+6,Mr David J Peat,11:55,1,Beagles (13 Inch),Beagle (13 Inch),Hound
+6,Mr David J Peat,11:55,2,Beagles (15 Inch),Beagle (15 Inch),Hound
+6,Mr David J Peat,11:55,3,Pharaoh Hounds,Pharaoh Hound,Hound
+6,Mr David J Peat,13:00,0,Rhodesian Ridgebacks,Rhodesian Ridgeback,Hound
+7,Mrs Jennifer Bell,08:40,0,Akitas,Akita,Working
+7,Mrs Jennifer Bell,08:40,1,Alaskan Malamutes,Alaskan Malamute,Working
+7,Mrs Jennifer Bell,08:40,2,Boerboels,Boerboel,Working
+7,Mrs Jennifer Bell,09:25,0,Boxers,Boxer,Working
+7,Mrs Jennifer Bell,09:25,1,Bullmastiffs,Bullmastiff,Working
+7,Mrs Jennifer Bell,10:30,0,Cane Corso,Cane Corso,Working
+7,Mrs Jennifer Bell,10:30,1,Dogo Argentinos,Dogo Argentino,Working
+7,Mrs Jennifer Bell,10:30,2,German Pinschers,German Pinscher,Working
+7,Mrs Jennifer Bell,10:30,3,Giant Schnauzers,Giant Schnauzer,Working
+7,Mrs Jennifer Bell,10:30,4,Leonbergers,Leonberger,Working
+7,Mrs Jennifer Bell,10:30,5,Newfoundlands,Newfoundland,Working
+7,Mrs Jennifer Bell,10:30,6,Portuguese Water Dogs,Portuguese Water Dog,Working
+7,Mrs Jennifer Bell,11:50,0,Samoyeds,Samoyed,Working
+7,Mrs Jennifer Bell,11:50,1,Siberian Huskies,Siberian Husky,Working
+7,Mrs Jennifer Bell,11:50,2,Standard Schnauzers,Standard Schnauzer,Working
+7,Mrs Jennifer Bell,11:50,3,Black & Tan Coonhounds,Black and Tan Coonhound,Hound
+8,Mr Jon R Cole,09:35,0,American Hairless Terriers,American Hairless Terrier,Terrier
+8,Mr Jon R Cole,09:35,1,Bedlington Terriers,Bedlington Terrier,Terrier
+8,Mr Jon R Cole,09:35,2,Cairn Terriers,Cairn Terrier,Terrier
+8,Mr Jon R Cole,10:20,0,Dandie Dinmont Terriers,Dandie Dinmont Terrier,Terrier
+8,Mr Jon R Cole,10:20,1,Norfolk Terriers,Norfolk Terrier,Terrier
+8,Mr Jon R Cole,10:20,2,Norwich Terriers,Norwich Terrier,Terrier
+8,Mr Jon R Cole,10:20,3,Fox Terriers (Smooth),Smooth Fox Terrier,Terrier
+8,Mr Jon R Cole,10:20,4,Fox Terriers (Wire),Wire Fox Terrier,Terrier
+8,Mr Jon R Cole,11:50,0,Airedale Terriers,Airedale Terrier,Terrier
+8,Mr Jon R Cole,11:50,1,Doberman Pinschers,Doberman Pinscher,Working
+8,Mr Jon R Cole,12:55,0,Border Collies,Border Collie,Herding
+8,Mr Jon R Cole,12:55,1,Afghan Hounds,Afghan Hound,Hound
+8,Mr Jon R Cole,14:10,0,Redbone Coonhounds,Redbone Coonhound,Hound
+8,Mr Jon R Cole,14:10,1,Salukis,Saluki,Hound
+8,Mr Jon R Cole,14:55,0,Dachshunds (Longhaired),Dachshund (Longhaired),Hound
+8,Mr Jon R Cole,15:55,0,Dachshunds (Smooth),Dachshund (Smooth),Hound
+8,Mr Jon R Cole,15:55,1,Dachshunds (Wirehaired),Dachshund (Wirehaired),Hound
+9,Ms Pamela Wilson,08:30,0,Bulldogs,Bulldog,Non-Sporting
+9,Ms Pamela Wilson,08:30,1,American Eskimo Dogs,American Eskimo Dog,Non-Sporting
+9,Ms Pamela Wilson,08:30,2,Bichons Frises,Bichon Frise,Non-Sporting
+9,Ms Pamela Wilson,08:30,3,Xoloitzcuintli,Xoloitzcuintli,Non-Sporting
+9,Ms Pamela Wilson,09:25,0,Affenpinschers,Affenpinscher,Toy
+9,Ms Pamela Wilson,09:25,1,Cavalier King Charles Spaniels,Cavalier King Charles Spaniel,Toy
+9,Ms Pamela Wilson,09:25,2,English Toy Spaniels (B & P C),English Toy Spaniel (B&PC),Toy
+9,Ms Pamela Wilson,10:25,0,Maltese,Maltese,Toy
+9,Ms Pamela Wilson,10:25,1,Miniature Pinschers,Miniature Pinscher,Toy
+9,Ms Pamela Wilson,10:25,2,Papillons,Papillon,Toy
+9,Ms Pamela Wilson,11:25,0,Pekingese,Pekingese,Toy
+9,Ms Pamela Wilson,11:25,1,Pomeranians,Pomeranian,Toy
+9,Ms Pamela Wilson,12:00,0,Russian Toys,Russian Toy,Toy
+9,Ms Pamela Wilson,12:00,1,Shih Tzu,Shih Tzu,Toy
+10,Ms Britt E Jung,10:55,0,Spaniels (Boykin),Boykin Spaniel,Sporting
+10,Ms Britt E Jung,10:55,1,Spaniels (Field),Field Spaniel,Sporting
+10,Ms Britt E Jung,10:55,2,Setters (Irish Red And White),Irish Red and White Setter,Sporting
+10,Ms Britt E Jung,10:55,3,Spinoni Italiani,Spinone Italiano,Sporting
+10,Ms Britt E Jung,10:55,4,Vizslas,Vizsla,Sporting
+10,Ms Britt E Jung,10:55,5,Spaniels (Welsh Springer),Welsh Springer Spaniel,Sporting
+10,Ms Britt E Jung,11:55,0,Spaniels (English Cocker),English Cocker Spaniel,Sporting
+10,Ms Britt E Jung,11:55,1,Spaniels (Clumber),Clumber Spaniel,Sporting
+10,Ms Britt E Jung,11:55,2,Spaniels (English Springer),English Springer Spaniel,Sporting
+11,Mrs Nancy D Simmons,08:35,0,Keeshonden,Keeshond,Non-Sporting
+11,Mrs Nancy D Simmons,08:35,1,Boston Terriers,Boston Terrier,Non-Sporting
+11,Mrs Nancy D Simmons,09:25,0,French Bulldogs,French Bulldog,Non-Sporting
+11,Mrs Nancy D Simmons,09:25,1,Lhasa Apsos,Lhasa Apso,Non-Sporting
+11,Mrs Nancy D Simmons,10:30,0,Poodles (Miniature),Poodle (Miniature),Non-Sporting
+11,Mrs Nancy D Simmons,11:10,0,Poodles (Standard),Poodle (Standard),Non-Sporting
+11,Mrs Nancy D Simmons,11:10,1,Bracchi Italiani,Bracco Italiano,Sporting
+11,Mrs Nancy D Simmons,12:10,0,Brittanys,Brittany,Sporting
+11,Mrs Nancy D Simmons,12:10,1,Australian Cattle Dogs,Australian Cattle Dog,Herding
+11,Mrs Nancy D Simmons,12:10,2,Finnish Lapphunds,Finnish Lapphund,Herding
+11,Mrs Nancy D Simmons,12:50,0,Icelandic Sheepdogs,Icelandic Sheepdog,Herding
+11,Mrs Nancy D Simmons,12:50,1,Miniature American Shepherds,Miniature American Shepherd,Herding

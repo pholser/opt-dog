@@ -1,0 +1,59 @@
+{
+ "finish": 1077.0,
+ "bound": 1077.0,
+ "costs": {
+  "ring_changes": 0.0,
+  "ring_changes_off_lunch": 0.0,
+  "short_block_dogs": 0.0,
+  "short_blocks": 0.0,
+  "lunch_splits": 4.0,
+  "blocks": 42.0,
+  "equipment_switches": 16.0,
+  "judge_idle_units": 1906.0,
+  "conflict_units": 2262.0
+ },
+ "phases": [
+  {
+   "name": "finish",
+   "status": "OPTIMAL",
+   "objective": 1077.0,
+   "bound": 1077.0,
+   "seconds": 4.062077042000055
+  },
+  {
+   "name": "trade",
+   "status": "OPTIMAL",
+   "objective": 1077.0,
+   "bound": 1077.0,
+   "seconds": 5.908703289999721
+  },
+  {
+   "name": "structure",
+   "status": "OPTIMAL",
+   "objective": 109.0,
+   "bound": 109.0,
+   "seconds": 16.253939396000533
+  },
+  {
+   "name": "idle",
+   "status": "FEASIBLE",
+   "objective": 99928.0,
+   "bound": 94258.4,
+   "seconds": 180.06852324599913
+  },
+  {
+   "name": "conflicts",
+   "status": "FEASIBLE",
+   "objective": 226.2,
+   "bound": 0.0,
+   "seconds": 180.07608152099965
+  },
+  {
+   "name": "times",
+   "status": "FEASIBLE",
+   "objective": 103903.4,
+   "bound": 89512.8,
+   "seconds": 60.06145788200047
+  }
+ ]
+}

@@ -1,0 +1,1125 @@
+dog,sex,status,exhibitor,judge,event
+D00001,D,class,O0001,Mrs Pamela B Peat,Whippets
+D00002,D,class,O0002,Mrs Pamela B Peat,Whippets
+D00005,B,class,O0002,Mrs Pamela B Peat,Whippets
+D00006,B,class,O0004,Mrs Pamela B Peat,Whippets
+D00007,B,class,O0004,Mrs Pamela B Peat,Whippets
+D00011,D,champion,O0006,Mrs Pamela B Peat,Whippets
+D00012,D,champion,O0006,Mrs Pamela B Peat,Whippets
+D00013,D,champion,O0006,Mrs Pamela B Peat,Whippets
+D00015,B,champion,O0009,Mrs Pamela B Peat,Whippets
+D00016,B,champion,O0010,Mrs Pamela B Peat,Whippets
+D00019,D,class,O0011,Mrs Pamela B Peat,Chihuahuas (Smooth Coat)
+D00020,D,class,O0012,Mrs Pamela B Peat,Chihuahuas (Smooth Coat)
+D00021,D,class,O0013,Mrs Pamela B Peat,Chihuahuas (Smooth Coat)
+D00023,B,class,O0014,Mrs Pamela B Peat,Chihuahuas (Smooth Coat)
+D00026,B,class,O0014,Mrs Pamela B Peat,Chihuahuas (Smooth Coat)
+D00030,D,champion,O0016,Mrs Pamela B Peat,Chihuahuas (Smooth Coat)
+D00031,D,champion,O0017,Mrs Pamela B Peat,Chihuahuas (Smooth Coat)
+D00033,D,class,O0018,Mrs Pamela B Peat,Italian Greyhounds
+D00036,D,class,O0019,Mrs Pamela B Peat,Italian Greyhounds
+D00037,B,class,O0019,Mrs Pamela B Peat,Italian Greyhounds
+D00038,B,class,O0021,Mrs Pamela B Peat,Italian Greyhounds
+D00039,B,class,O0022,Mrs Pamela B Peat,Italian Greyhounds
+D00040,B,class,O0023,Mrs Pamela B Peat,Italian Greyhounds
+D00043,B,champion,O0012,Mrs Pamela B Peat,Italian Greyhounds
+D00044,B,champion,O0025,Mrs Pamela B Peat,Italian Greyhounds
+D00046,D,class,O0026,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00047,D,class,O0016,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00049,D,class,O0028,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00050,D,class,O0029,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00052,B,class,O0030,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00053,B,class,O0030,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00056,B,class,O0032,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00057,B,class,O0032,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00059,B,class,O0032,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00060,B,class,O0032,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00061,B,class,O0021,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00064,B,champion,O0021,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00065,B,champion,O0038,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00066,B,champion,O0039,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00069,D,class,O0040,Mrs Pamela B Peat,Havanese
+D00070,B,class,O0041,Mrs Pamela B Peat,Havanese
+D00072,D,champion,O0042,Mrs Pamela B Peat,Biewer Terriers
+D00075,D,champion,O0043,Mrs Pamela B Peat,Japanese Chin
+D00076,D,champion,O0043,Mrs Pamela B Peat,Japanese Chin
+D00078,B,class,O0045,Mrs Pamela B Peat,Chinese Cresteds
+D00080,B,class,O0046,Mrs Pamela B Peat,Chinese Cresteds
+D00081,B,class,O0046,Mrs Pamela B Peat,Chinese Cresteds
+D00086,D,class,O0048,Mrs Pamela B Peat,Sloughis
+D00087,B,class,O0049,Mrs Patricia V Trotter,Dalmatians
+D00091,D,champion,O0050,Mrs Patricia V Trotter,Dalmatians
+D00095,D,class,O0051,Mrs Patricia V Trotter,Staffordshire Bull Terriers
+D00097,D,class,O0052,Mrs Patricia V Trotter,Miniature Bull Terriers
+D00098,D,class,O0052,Mrs Patricia V Trotter,Miniature Bull Terriers
+D00099,B,class,O0054,Mrs Patricia V Trotter,Miniature Bull Terriers
+D00101,D,class,O0055,Mrs Patricia V Trotter,Russell Terriers
+D00103,D,champion,O0056,Mrs Patricia V Trotter,Rat Terriers
+D00104,B,champion,O0057,Mrs Patricia V Trotter,Rat Terriers
+D00105,D,class,O0058,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00106,D,class,O0059,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00108,D,class,O0006,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00109,D,class,O0009,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00111,D,class,O0062,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00112,B,class,O0063,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00114,B,class,O0064,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00115,B,class,O0064,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00116,B,class,O0066,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00117,B,class,O0067,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00118,B,class,O0012,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00119,B,class,O0069,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00120,B,class,O0070,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00121,B,class,O0070,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00122,B,class,O0070,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00123,B,class,O0073,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00125,B,class,O0074,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00131,B,champion,O0075,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00132,B,champion,O0076,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00133,B,champion,O0077,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00134,B,champion,O0078,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00135,B,champion,O0079,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00136,D,class,O0052,Mrs Patricia V Trotter,Manchester Terriers (Standard)
+D00137,D,champion,O0081,Mrs Patricia V Trotter,Teddy Roosevelt Terriers
+D00140,B,champion,O0082,Mrs Patricia V Trotter,Welsh Terriers
+D00142,B,champion,O0083,Mrs Patricia V Trotter,Tibetan Terriers
+D00143,D,class,O0084,Mrs Patricia V Trotter,Scottish Terriers
+D00144,B,class,O0085,Mrs Patricia V Trotter,Scottish Terriers
+D00146,B,class,O0086,Mrs Patricia V Trotter,Scottish Terriers
+D00147,D,champion,O0087,Mrs Patricia V Trotter,Scottish Terriers
+D00149,D,class,O0046,Mrs Patricia V Trotter,Miniature Schnauzers
+D00152,D,champion,O0046,Mrs Patricia V Trotter,Miniature Schnauzers
+D00153,D,class,O0090,Mrs Patricia V Trotter,West Highland White Terriers
+D00155,B,class,O0091,Mrs Patricia V Trotter,West Highland White Terriers
+D00156,B,class,O0092,Mrs Patricia V Trotter,West Highland White Terriers
+D00157,B,class,O0093,Mrs Patricia V Trotter,West Highland White Terriers
+D00159,B,class,O0093,Mrs Patricia V Trotter,West Highland White Terriers
+D00163,B,champion,O0095,Mrs Patricia V Trotter,West Highland White Terriers
+D00167,D,class,O0096,Mrs Nancy D Simmons,Boston Terriers
+D00169,D,class,O0097,Mrs Nancy D Simmons,Boston Terriers
+D00171,B,class,O0098,Mrs Nancy D Simmons,Boston Terriers
+D00172,B,class,O0099,Mrs Nancy D Simmons,Boston Terriers
+D00173,B,class,O0100,Mrs Nancy D Simmons,Boston Terriers
+D00174,B,class,O0101,Mrs Nancy D Simmons,Boston Terriers
+D00175,B,class,O0083,Mrs Nancy D Simmons,Boston Terriers
+D00177,D,champion,O0103,Mrs Nancy D Simmons,Boston Terriers
+D00179,D,champion,O0103,Mrs Nancy D Simmons,Boston Terriers
+D00182,B,champion,O0105,Mrs Nancy D Simmons,Boston Terriers
+D00183,B,champion,O0106,Mrs Nancy D Simmons,Boston Terriers
+D00186,D,class,O0107,Mrs Nancy D Simmons,French Bulldogs
+D00187,D,class,O0107,Mrs Nancy D Simmons,French Bulldogs
+D00189,D,class,O0109,Mrs Nancy D Simmons,French Bulldogs
+D00190,D,class,O0110,Mrs Nancy D Simmons,French Bulldogs
+D00191,D,class,O0110,Mrs Nancy D Simmons,French Bulldogs
+D00192,D,class,O0112,Mrs Nancy D Simmons,French Bulldogs
+D00193,D,class,O0113,Mrs Nancy D Simmons,French Bulldogs
+D00194,B,class,O0114,Mrs Nancy D Simmons,French Bulldogs
+D00196,B,class,O0115,Mrs Nancy D Simmons,French Bulldogs
+D00197,B,class,O0116,Mrs Nancy D Simmons,French Bulldogs
+D00198,B,class,O0116,Mrs Nancy D Simmons,French Bulldogs
+D00199,B,class,O0118,Mrs Nancy D Simmons,French Bulldogs
+D00201,D,champion,O0119,Mrs Nancy D Simmons,French Bulldogs
+D00202,D,champion,O0119,Mrs Nancy D Simmons,French Bulldogs
+D00205,D,champion,O0121,Mrs Nancy D Simmons,French Bulldogs
+D00210,D,class,O0100,Mrs Nancy D Simmons,Poodles (Miniature)
+D00211,D,class,O0123,Mrs Nancy D Simmons,Poodles (Miniature)
+D00212,D,class,O0123,Mrs Nancy D Simmons,Poodles (Miniature)
+D00213,D,class,O0123,Mrs Nancy D Simmons,Poodles (Miniature)
+D00214,B,class,O0126,Mrs Nancy D Simmons,Poodles (Miniature)
+D00215,B,class,O0126,Mrs Nancy D Simmons,Poodles (Miniature)
+D00216,B,class,O0128,Mrs Nancy D Simmons,Poodles (Miniature)
+D00217,B,class,O0129,Mrs Nancy D Simmons,Poodles (Miniature)
+D00218,B,class,O0103,Mrs Nancy D Simmons,Poodles (Miniature)
+D00221,D,champion,O0131,Mrs Nancy D Simmons,Poodles (Miniature)
+D00223,D,champion,O0132,Mrs Nancy D Simmons,Poodles (Miniature)
+D00227,D,class,O0133,Mrs Nancy D Simmons,Miniature American Shepherds
+D00228,D,class,O0134,Mrs Nancy D Simmons,Miniature American Shepherds
+D00229,D,class,O0070,Mrs Nancy D Simmons,Miniature American Shepherds
+D00231,B,class,O0070,Mrs Nancy D Simmons,Miniature American Shepherds
+D00234,B,class,O0070,Mrs Nancy D Simmons,Miniature American Shepherds
+D00241,B,champion,O0138,Mrs Nancy D Simmons,Lhasa Apsos
+D00242,D,class,O0139,Mrs Nancy D Simmons,Poodles (Standard)
+D00243,D,class,O0140,Mrs Nancy D Simmons,Poodles (Standard)
+D00246,B,class,O0140,Mrs Nancy D Simmons,Poodles (Standard)
+D00247,B,class,O0140,Mrs Nancy D Simmons,Poodles (Standard)
+D00248,B,class,O0143,Mrs Nancy D Simmons,Poodles (Standard)
+D00249,B,class,O0143,Mrs Nancy D Simmons,Poodles (Standard)
+D00250,B,class,O0143,Mrs Nancy D Simmons,Poodles (Standard)
+D00251,B,class,O0146,Mrs Nancy D Simmons,Poodles (Standard)
+D00252,B,class,O0146,Mrs Nancy D Simmons,Poodles (Standard)
+D00253,B,class,O0148,Mrs Nancy D Simmons,Poodles (Standard)
+D00259,D,champion,O0149,Mrs Nancy D Simmons,Poodles (Standard)
+D00260,B,champion,O0149,Mrs Nancy D Simmons,Poodles (Standard)
+D00261,B,champion,O0151,Mrs Nancy D Simmons,Poodles (Standard)
+D00264,D,champion,O0152,Mrs Nancy D Simmons,Bracchi Italiani
+D00265,B,champion,O0152,Mrs Nancy D Simmons,Bracchi Italiani
+D00266,D,champion,O0154,Mrs Nancy D Simmons,Brittanys
+D00267,D,champion,O0152,Mrs Nancy D Simmons,Brittanys
+D00269,D,champion,O0152,Mrs Nancy D Simmons,Brittanys
+D00272,D,class,O0157,Mrs Nancy D Simmons,Finnish Lapphunds
+D00275,D,champion,O0158,Mrs Nancy D Simmons,Finnish Lapphunds
+D00276,D,champion,O0159,Mrs Nancy D Simmons,Finnish Lapphunds
+D00277,D,class,O0160,Mrs Nancy D Simmons,Icelandic Sheepdogs
+D00278,B,class,O0160,Mrs Nancy D Simmons,Icelandic Sheepdogs
+D00279,B,class,O0162,Mrs Nancy D Simmons,Icelandic Sheepdogs
+D00280,D,champion,O0163,Mrs Nancy D Simmons,Icelandic Sheepdogs
+D00281,D,class,O0164,Mrs Nancy D Simmons,Australian Cattle Dogs
+D00282,B,class,O0165,Mrs Nancy D Simmons,Australian Cattle Dogs
+D00284,D,champion,O0165,Mrs Nancy D Simmons,Australian Cattle Dogs
+D00286,B,class,O0167,Ms Britt E Jung,Spaniels (English Cocker)
+D00287,D,champion,O0168,Ms Britt E Jung,Spaniels (English Cocker)
+D00288,B,champion,O0169,Ms Britt E Jung,Spaniels (English Cocker)
+D00294,D,class,O0170,Ms Britt E Jung,Vizslas
+D00295,D,class,O0171,Ms Britt E Jung,Vizslas
+D00296,D,class,O0172,Ms Britt E Jung,Vizslas
+D00297,B,class,O0173,Ms Britt E Jung,Vizslas
+D00299,B,class,O0174,Ms Britt E Jung,Vizslas
+D00300,B,class,O0175,Ms Britt E Jung,Vizslas
+D00303,D,champion,O0176,Ms Britt E Jung,Vizslas
+D00305,B,champion,O0177,Ms Britt E Jung,Vizslas
+D00308,B,class,O0178,Ms Britt E Jung,Spaniels (Boykin)
+D00309,D,champion,O0152,Ms Britt E Jung,Spaniels (Boykin)
+D00311,D,champion,O0180,Ms Britt E Jung,Spaniels (Boykin)
+D00312,B,champion,O0181,Ms Britt E Jung,Spaniels (Boykin)
+D00314,D,class,O0180,Ms Britt E Jung,Spaniels (Welsh Springer)
+D00318,B,champion,O0183,Ms Britt E Jung,Spaniels (Clumber)
+D00319,D,class,O0184,Ms Britt E Jung,Spaniels (English Springer)
+D00320,B,class,O0185,Ms Britt E Jung,Spaniels (English Springer)
+D00322,B,class,O0186,Ms Britt E Jung,Spaniels (English Springer)
+D00323,B,class,O0187,Ms Britt E Jung,Spaniels (English Springer)
+D00324,B,class,O0187,Ms Britt E Jung,Spaniels (English Springer)
+D00326,B,champion,O0189,Ms Britt E Jung,Spaniels (English Springer)
+D00327,B,champion,O0189,Ms Britt E Jung,Spaniels (English Springer)
+D00328,B,champion,O0189,Ms Britt E Jung,Spaniels (English Springer)
+D00329,D,class,O0192,Marlene Groves,Petits Bassets Griffons Vendeens
+D00330,B,class,O0193,Marlene Groves,Petits Bassets Griffons Vendeens
+D00331,B,champion,O0194,Marlene Groves,Petits Bassets Griffons Vendeens
+D00332,D,class,O0195,Marlene Groves,Bouviers des Flandres
+D00333,D,champion,O0195,Marlene Groves,Bouviers des Flandres
+D00334,B,champion,O0197,Marlene Groves,Bouviers des Flandres
+D00337,D,class,O0198,Ms Pamela Wilson,Bulldogs
+D00338,B,class,O0198,Ms Pamela Wilson,Bulldogs
+D00339,B,class,O0200,Ms Pamela Wilson,Bulldogs
+D00340,B,class,O0200,Ms Pamela Wilson,Bulldogs
+D00341,B,class,O0115,Ms Pamela Wilson,Bulldogs
+D00342,B,class,O0115,Ms Pamela Wilson,Bulldogs
+D00343,B,class,O0204,Ms Pamela Wilson,Bulldogs
+D00344,B,champion,O0101,Ms Pamela Wilson,Bulldogs
+D00345,B,class,O0206,Ms Pamela Wilson,Miniature Pinschers
+D00346,D,champion,O0207,Ms Pamela Wilson,Miniature Pinschers
+D00348,D,class,O0208,Ms Pamela Wilson,Russian Toys
+D00349,D,class,O0209,Ms Pamela Wilson,Russian Toys
+D00350,B,class,O0210,Ms Pamela Wilson,Russian Toys
+D00351,D,champion,O0016,Ms Pamela Wilson,Russian Toys
+D00353,D,champion,O0212,Ms Pamela Wilson,Russian Toys
+D00354,D,champion,O0213,Ms Pamela Wilson,Russian Toys
+D00356,B,champion,O0213,Ms Pamela Wilson,Russian Toys
+D00357,B,champion,O0215,Ms Pamela Wilson,Russian Toys
+D00360,D,class,O0216,Ms Pamela Wilson,Cavalier King Charles Spaniels
+D00361,D,class,O0216,Ms Pamela Wilson,Cavalier King Charles Spaniels
+D00362,D,class,O0218,Ms Pamela Wilson,Cavalier King Charles Spaniels
+D00363,D,class,O0219,Ms Pamela Wilson,Cavalier King Charles Spaniels
+D00364,D,class,O0219,Ms Pamela Wilson,Cavalier King Charles Spaniels
+D00365,B,class,O0219,Ms Pamela Wilson,Cavalier King Charles Spaniels
+D00366,B,class,O0219,Ms Pamela Wilson,Cavalier King Charles Spaniels
+D00367,B,class,O0219,Ms Pamela Wilson,Cavalier King Charles Spaniels
+D00368,B,class,O0183,Ms Pamela Wilson,Cavalier King Charles Spaniels
+D00370,B,class,O0225,Ms Pamela Wilson,Cavalier King Charles Spaniels
+D00371,B,class,O0226,Ms Pamela Wilson,Cavalier King Charles Spaniels
+D00376,B,class,O0227,Ms Pamela Wilson,Cavalier King Charles Spaniels
+D00377,B,class,O0228,Ms Pamela Wilson,Cavalier King Charles Spaniels
+D00380,D,class,O0229,Ms Pamela Wilson,Affenpinschers
+D00382,B,class,O0230,Ms Pamela Wilson,Bichons Frises
+D00383,B,class,O0231,Ms Pamela Wilson,Bichons Frises
+D00384,B,class,O0231,Ms Pamela Wilson,Bichons Frises
+D00385,B,class,O0233,Ms Pamela Wilson,Bichons Frises
+D00387,D,class,O0129,Ms Pamela Wilson,American Eskimo Dogs
+D00388,B,class,O0235,Ms Pamela Wilson,American Eskimo Dogs
+D00389,B,class,O0236,Ms Pamela Wilson,American Eskimo Dogs
+D00390,B,class,O0236,Ms Pamela Wilson,American Eskimo Dogs
+D00392,B,champion,O0131,Ms Pamela Wilson,American Eskimo Dogs
+D00394,D,class,O0239,Ms Pamela Wilson,Pomeranians
+D00395,D,class,O0240,Ms Pamela Wilson,Pomeranians
+D00396,D,class,O0241,Ms Pamela Wilson,Pomeranians
+D00400,D,class,O0242,Ms Pamela Wilson,Papillons
+D00401,D,class,O0046,Ms Pamela Wilson,Papillons
+D00402,D,class,O0229,Ms Pamela Wilson,Papillons
+D00403,D,class,O0229,Ms Pamela Wilson,Papillons
+D00404,D,class,O0246,Ms Pamela Wilson,Papillons
+D00405,D,class,O0247,Ms Pamela Wilson,Papillons
+D00406,D,class,O0248,Ms Pamela Wilson,Papillons
+D00410,B,class,O0249,Ms Pamela Wilson,Papillons
+D00411,B,class,O0250,Ms Pamela Wilson,Papillons
+D00413,D,champion,O0251,Ms Pamela Wilson,Papillons
+D00414,B,class,O0146,Ms Pamela Wilson,Xoloitzcuintli
+D00415,D,class,O0253,Ms Pamela Wilson,English Toy Spaniels (B & P C)
+D00416,D,class,O0254,Ms Pamela Wilson,Pekingese
+D00417,D,class,O0254,Ms Pamela Wilson,Pekingese
+D00418,D,class,O0256,Ms Pamela Wilson,Pekingese
+D00419,B,class,O0256,Ms Pamela Wilson,Pekingese
+D00422,B,champion,O0258,Ms Pamela Wilson,Pekingese
+D00423,D,class,O0259,Ms Pamela Wilson,Maltese
+D00424,B,class,O0260,Ms Pamela Wilson,Maltese
+D00425,B,class,O0261,Ms Pamela Wilson,Maltese
+D00426,B,class,O0262,Ms Pamela Wilson,Maltese
+D00427,B,class,O0263,Ms Pamela Wilson,Maltese
+D00428,B,class,O0264,Ms Pamela Wilson,Maltese
+D00431,D,class,O0265,Ms Pamela Wilson,Shih Tzu
+D00432,D,class,O0266,Ms Pamela Wilson,Shih Tzu
+D00434,B,class,O0267,Ms Pamela Wilson,Shih Tzu
+D00435,B,class,O0267,Ms Pamela Wilson,Shih Tzu
+D00436,B,class,O0269,Ms Pamela Wilson,Shih Tzu
+D00437,B,class,O0269,Ms Pamela Wilson,Shih Tzu
+D00438,D,champion,O0271,Ms Pamela Wilson,Shih Tzu
+D00439,B,champion,O0272,Ms Pamela Wilson,Shih Tzu
+D00441,B,class,O0273,Mrs Jennifer Bell,Bullmastiffs
+D00443,D,champion,O0208,Mrs Jennifer Bell,Bullmastiffs
+D00446,D,class,O0275,Mrs Jennifer Bell,Boxers
+D00447,D,class,O0275,Mrs Jennifer Bell,Boxers
+D00448,D,class,O0275,Mrs Jennifer Bell,Boxers
+D00449,D,class,O0278,Mrs Jennifer Bell,Boxers
+D00451,B,class,O0278,Mrs Jennifer Bell,Boxers
+D00453,B,class,O0278,Mrs Jennifer Bell,Boxers
+D00454,B,class,O0278,Mrs Jennifer Bell,Boxers
+D00455,B,class,O0282,Mrs Jennifer Bell,Boxers
+D00456,B,class,O0283,Mrs Jennifer Bell,Boxers
+D00458,B,class,O0273,Mrs Jennifer Bell,Boxers
+D00459,B,class,O0285,Mrs Jennifer Bell,Boxers
+D00460,B,class,O0286,Mrs Jennifer Bell,Boxers
+D00461,B,class,O0287,Mrs Jennifer Bell,Boxers
+D00462,D,champion,O0287,Mrs Jennifer Bell,Boxers
+D00464,D,champion,O0289,Mrs Jennifer Bell,Boxers
+D00465,D,champion,O0289,Mrs Jennifer Bell,Boxers
+D00467,D,class,O0291,Mrs Jennifer Bell,Dogo Argentinos
+D00468,B,class,O0292,Mrs Jennifer Bell,Dogo Argentinos
+D00469,D,champion,O0293,Mrs Jennifer Bell,Dogo Argentinos
+D00471,B,champion,O0294,Mrs Jennifer Bell,Boerboels
+D00473,B,class,O0295,Mrs Jennifer Bell,Black & Tan Coonhounds
+D00474,D,champion,O0296,Mrs Jennifer Bell,Black & Tan Coonhounds
+D00476,B,champion,O0296,Mrs Jennifer Bell,Black & Tan Coonhounds
+D00478,D,class,O0298,Mrs Jennifer Bell,Cane Corso
+D00479,D,class,O0299,Mrs Jennifer Bell,Cane Corso
+D00483,D,champion,O0300,Mrs Jennifer Bell,Cane Corso
+D00485,D,class,O0301,Mrs Jennifer Bell,Leonbergers
+D00487,B,class,O0302,Mrs Jennifer Bell,Leonbergers
+D00488,B,class,O0303,Mrs Jennifer Bell,Leonbergers
+D00489,B,class,O0304,Mrs Jennifer Bell,Leonbergers
+D00491,B,champion,O0304,Mrs Jennifer Bell,Leonbergers
+D00492,B,champion,O0306,Mrs Jennifer Bell,Leonbergers
+D00493,B,class,O0307,Mrs Jennifer Bell,Newfoundlands
+D00495,B,champion,O0308,Mrs Jennifer Bell,Samoyeds
+D00496,D,class,O0309,Mrs Jennifer Bell,Siberian Huskies
+D00499,D,class,O0310,Mrs Jennifer Bell,Giant Schnauzers
+D00500,B,class,O0311,Mrs Jennifer Bell,Giant Schnauzers
+D00501,B,class,O0312,Mrs Jennifer Bell,Giant Schnauzers
+D00504,D,class,O0313,Mrs Jennifer Bell,Akitas
+D00505,D,class,O0313,Mrs Jennifer Bell,Akitas
+D00506,B,class,O0315,Mrs Jennifer Bell,Akitas
+D00507,B,class,O0316,Mrs Jennifer Bell,Akitas
+D00508,B,class,O0317,Mrs Jennifer Bell,Akitas
+D00510,B,champion,O0318,Mrs Jennifer Bell,Akitas
+D00512,D,class,O0319,Mrs Jennifer Bell,Alaskan Malamutes
+D00513,B,class,O0320,Mrs Jennifer Bell,Alaskan Malamutes
+D00515,D,champion,O0321,Mrs Jennifer Bell,Alaskan Malamutes
+D00517,D,champion,O0322,Mrs Jennifer Bell,Alaskan Malamutes
+D00518,D,champion,O0323,Mrs Jennifer Bell,Alaskan Malamutes
+D00520,D,champion,O0324,Mrs Jennifer Bell,German Pinschers
+D00521,B,class,O0325,Mrs Jennifer Bell,Standard Schnauzers
+D00522,B,class,O0326,Mrs Jennifer Bell,Standard Schnauzers
+D00523,B,class,O0327,Mrs Jennifer Bell,Standard Schnauzers
+D00524,B,class,O0328,Mrs Jennifer Bell,Standard Schnauzers
+D00530,D,champion,O0329,Mrs Jennifer Bell,Standard Schnauzers
+D00531,B,champion,O0287,Mrs Jennifer Bell,Standard Schnauzers
+D00532,B,champion,O0331,Mrs Jennifer Bell,Standard Schnauzers
+D00539,D,class,O0332,Ms Pamela Bruce,Basset Hounds
+D00541,B,class,O0333,Ms Pamela Bruce,Basset Hounds
+D00544,B,class,O0333,Ms Pamela Bruce,Basset Hounds
+D00545,B,class,O0335,Ms Pamela Bruce,Basset Hounds
+D00547,D,champion,O0335,Ms Pamela Bruce,Basset Hounds
+D00549,D,champion,O0337,Ms Pamela Bruce,Basset Hounds
+D00552,D,class,O0338,Ms Pamela Bruce,American Staffordshire Terriers
+D00553,D,champion,O0339,Ms Pamela Bruce,American Staffordshire Terriers
+D00554,D,class,O0340,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00555,D,class,O0341,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00556,D,class,O0341,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00557,D,class,O0343,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00558,D,class,O0343,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00559,B,class,O0345,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00561,B,class,O0345,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00562,B,class,O0345,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00563,B,class,O0070,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00565,B,class,O0070,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00567,B,class,O0070,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00569,B,class,O0351,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00570,D,champion,O0351,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00571,D,champion,O0353,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00574,D,champion,O0354,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00578,B,class,O0355,Ms Pamela Bruce,Border Terriers
+D00580,D,class,O0356,Ms Pamela Bruce,Cardigan Welsh Corgis
+D00581,D,class,O0357,Ms Pamela Bruce,Cardigan Welsh Corgis
+D00583,D,class,O0357,Ms Pamela Bruce,Cardigan Welsh Corgis
+D00587,B,class,O0359,Ms Pamela Bruce,Cardigan Welsh Corgis
+D00588,D,champion,O0359,Ms Pamela Bruce,Cardigan Welsh Corgis
+D00589,D,champion,O0361,Ms Pamela Bruce,Cardigan Welsh Corgis
+D00590,D,champion,O0362,Ms Pamela Bruce,Cardigan Welsh Corgis
+D00596,D,class,O0123,Ms Pamela Bruce,Collies (Rough)
+D00597,D,class,O0364,Ms Pamela Bruce,Collies (Rough)
+D00598,D,class,O0365,Ms Pamela Bruce,Collies (Rough)
+D00600,D,class,O0355,Ms Pamela Bruce,Collies (Rough)
+D00601,B,class,O0367,Ms Pamela Bruce,Collies (Rough)
+D00603,B,class,O0368,Ms Pamela Bruce,Collies (Rough)
+D00604,D,champion,O0368,Ms Pamela Bruce,Collies (Rough)
+D00605,B,champion,O0370,Ms Pamela Bruce,Belgian Sheepdogs
+D00606,B,champion,O0371,Ms Pamela Bruce,Belgian Sheepdogs
+D00608,D,class,O0372,Ms Pamela Bruce,Borzois
+D00609,B,class,O0373,Ms Pamela Bruce,Borzois
+D00612,B,champion,O0373,Ms Pamela Bruce,Borzois
+D00615,B,champion,O0375,Ms Pamela Bruce,Borzois
+D00616,D,class,O0376,Ms Pamela Bruce,Collies (Smooth)
+D00617,B,class,O0376,Ms Pamela Bruce,Collies (Smooth)
+D00618,B,class,O0378,Ms Pamela Bruce,Collies (Smooth)
+D00620,B,class,O0379,Ms Pamela Bruce,Collies (Smooth)
+D00621,D,champion,O0380,Ms Pamela Bruce,Collies (Smooth)
+D00622,B,champion,O0380,Ms Pamela Bruce,Collies (Smooth)
+D00623,B,champion,O0086,Ms Pamela Bruce,Collies (Smooth)
+D00624,B,champion,O0383,Ms Pamela Bruce,Collies (Smooth)
+D00625,B,class,O0384,Mr David J Peat,Beagles (13 Inch)
+D00626,B,class,O0385,Mr David J Peat,Beagles (13 Inch)
+D00628,B,champion,O0386,Mr David J Peat,Beagles (13 Inch)
+D00629,B,class,O0387,Mr David J Peat,Beagles (15 Inch)
+D00631,D,champion,O0387,Mr David J Peat,Beagles (15 Inch)
+D00632,D,champion,O0278,Mr David J Peat,Anatolian Shepherd Dogs
+D00634,D,class,O0390,Mr David J Peat,Pointers (German Shorthaired)
+D00636,D,class,O0391,Mr David J Peat,Pointers (German Shorthaired)
+D00637,D,class,O0392,Mr David J Peat,Pointers (German Shorthaired)
+D00638,B,class,O0393,Mr David J Peat,Pointers (German Shorthaired)
+D00639,B,class,O0394,Mr David J Peat,Pointers (German Shorthaired)
+D00640,B,class,O0395,Mr David J Peat,Pointers (German Shorthaired)
+D00641,B,class,O0396,Mr David J Peat,Pointers (German Shorthaired)
+D00643,B,class,O0396,Mr David J Peat,Pointers (German Shorthaired)
+D00644,D,champion,O0396,Mr David J Peat,Pointers (German Shorthaired)
+D00645,D,champion,O0399,Mr David J Peat,Pointers (German Shorthaired)
+D00647,D,champion,O0400,Mr David J Peat,Pointers (German Shorthaired)
+D00648,D,champion,O0152,Mr David J Peat,Pointers (German Shorthaired)
+D00650,D,champion,O0152,Mr David J Peat,Pointers (German Shorthaired)
+D00653,D,class,O0403,Ms Pamela S Lambie,Retrievers (Labrador)
+D00654,D,class,O0404,Ms Pamela S Lambie,Retrievers (Labrador)
+D00655,D,class,O0405,Ms Pamela S Lambie,Retrievers (Labrador)
+D00657,D,class,O0406,Ms Pamela S Lambie,Retrievers (Labrador)
+D00658,D,class,O0406,Ms Pamela S Lambie,Retrievers (Labrador)
+D00659,D,class,O0406,Ms Pamela S Lambie,Retrievers (Labrador)
+D00660,D,class,O0406,Ms Pamela S Lambie,Retrievers (Labrador)
+D00663,D,class,O0406,Ms Pamela S Lambie,Retrievers (Labrador)
+D00664,B,class,O0411,Ms Pamela S Lambie,Retrievers (Labrador)
+D00665,B,class,O0411,Ms Pamela S Lambie,Retrievers (Labrador)
+D00666,B,class,O0411,Ms Pamela S Lambie,Retrievers (Labrador)
+D00667,B,class,O0414,Ms Pamela S Lambie,Retrievers (Labrador)
+D00668,B,class,O0415,Ms Pamela S Lambie,Retrievers (Labrador)
+D00669,B,class,O0415,Ms Pamela S Lambie,Retrievers (Labrador)
+D00671,B,class,O0417,Ms Pamela S Lambie,Retrievers (Labrador)
+D00673,B,class,O0418,Ms Pamela S Lambie,Retrievers (Labrador)
+D00674,B,class,O0419,Ms Pamela S Lambie,Retrievers (Labrador)
+D00675,B,class,O0420,Ms Pamela S Lambie,Retrievers (Labrador)
+D00676,,nonregular,O0420,Ms Pamela S Lambie,Retrievers (Labrador)
+D00678,D,champion,O0420,Ms Pamela S Lambie,Retrievers (Labrador)
+D00684,D,class,O0423,Ms Pamela S Lambie,Weimaraners
+D00685,D,class,O0424,Ms Pamela S Lambie,Weimaraners
+D00686,B,class,O0425,Ms Pamela S Lambie,Weimaraners
+D00687,B,class,O0426,Ms Pamela S Lambie,Weimaraners
+D00688,D,champion,O0427,Ms Pamela S Lambie,Weimaraners
+D00689,D,class,O0428,Ms Pamela S Lambie,Wirehaired Pointing Griffons
+D00692,D,champion,O0429,Ms Pamela S Lambie,Wirehaired Pointing Griffons
+D00693,B,champion,O0430,Ms Pamela S Lambie,Wirehaired Pointing Griffons
+D00696,D,class,O0431,Ms Pamela S Lambie,Rottweilers
+D00697,D,class,O0432,Ms Pamela S Lambie,Rottweilers
+D00699,B,class,O0433,Ms Pamela S Lambie,Rottweilers
+D00700,B,class,O0434,Ms Pamela S Lambie,Rottweilers
+D00701,B,class,O0286,Ms Pamela S Lambie,Rottweilers
+D00702,B,class,O0286,Ms Pamela S Lambie,Rottweilers
+D00704,D,champion,O0286,Ms Pamela S Lambie,Rottweilers
+D00705,D,champion,O0438,Ms Pamela S Lambie,Rottweilers
+D00709,D,class,O0439,Ms Pamela S Lambie,Retrievers (Golden)
+D00710,D,class,O0440,Ms Pamela S Lambie,Retrievers (Golden)
+D00711,D,class,O0441,Ms Pamela S Lambie,Retrievers (Golden)
+D00714,D,class,O0442,Ms Pamela S Lambie,Retrievers (Golden)
+D00715,D,class,O0443,Ms Pamela S Lambie,Retrievers (Golden)
+D00718,D,class,O0444,Ms Pamela S Lambie,Retrievers (Golden)
+D00719,B,class,O0445,Ms Pamela S Lambie,Retrievers (Golden)
+D00722,B,class,O0446,Ms Pamela S Lambie,Retrievers (Golden)
+D00724,B,class,O0447,Ms Pamela S Lambie,Retrievers (Golden)
+D00725,B,class,O0448,Ms Pamela S Lambie,Retrievers (Golden)
+D00726,B,class,O0448,Ms Pamela S Lambie,Retrievers (Golden)
+D00727,B,class,O0450,Ms Pamela S Lambie,Retrievers (Golden)
+D00728,B,class,O0450,Ms Pamela S Lambie,Retrievers (Golden)
+D00729,B,class,O0452,Ms Pamela S Lambie,Retrievers (Golden)
+D00730,B,class,O0452,Ms Pamela S Lambie,Retrievers (Golden)
+D00731,B,class,O0454,Ms Pamela S Lambie,Retrievers (Golden)
+D00732,B,class,O0455,Ms Pamela S Lambie,Retrievers (Golden)
+D00733,B,class,O0455,Ms Pamela S Lambie,Retrievers (Golden)
+D00734,B,class,O0455,Ms Pamela S Lambie,Retrievers (Golden)
+D00735,B,class,O0458,Ms Pamela S Lambie,Retrievers (Golden)
+D00736,B,class,O0459,Ms Pamela S Lambie,Retrievers (Golden)
+D00738,D,champion,O0460,Ms Pamela S Lambie,Retrievers (Golden)
+D00743,D,champion,O0461,Ms Pamela S Lambie,Retrievers (Golden)
+D00744,D,champion,O0462,Ms Pamela S Lambie,Retrievers (Golden)
+D00745,D,champion,O0463,Ms Pamela S Lambie,Retrievers (Golden)
+D00748,B,champion,O0464,Ms Pamela S Lambie,Retrievers (Golden)
+D00751,D,class,O0465,Mr Jon R Cole,Doberman Pinschers
+D00752,D,class,O0465,Mr Jon R Cole,Doberman Pinschers
+D00754,B,class,O0467,Mr Jon R Cole,Doberman Pinschers
+D00755,B,class,O0468,Mr Jon R Cole,Doberman Pinschers
+D00756,B,class,O0469,Mr Jon R Cole,Doberman Pinschers
+D00757,B,class,O0469,Mr Jon R Cole,Doberman Pinschers
+D00759,B,class,O0469,Mr Jon R Cole,Doberman Pinschers
+D00760,B,class,O0469,Mr Jon R Cole,Doberman Pinschers
+D00761,B,class,O0473,Mr Jon R Cole,Doberman Pinschers
+D00762,B,class,O0474,Mr Jon R Cole,Doberman Pinschers
+D00763,B,class,O0475,Mr Jon R Cole,Doberman Pinschers
+D00765,B,class,O0475,Mr Jon R Cole,Doberman Pinschers
+D00767,D,champion,O0477,Mr Jon R Cole,Doberman Pinschers
+D00771,B,champion,O0478,Mr Jon R Cole,Doberman Pinschers
+D00776,B,champion,O0479,Mr Jon R Cole,Redbone Coonhounds
+D00777,D,class,O0480,Mr Jon R Cole,Border Collies
+D00778,D,class,O0070,Mr Jon R Cole,Border Collies
+D00781,B,class,O0482,Mr Jon R Cole,Border Collies
+D00782,B,class,O0483,Mr Jon R Cole,Border Collies
+D00783,D,champion,O0484,Mr Jon R Cole,Border Collies
+D00784,D,champion,O0485,Mr Jon R Cole,Border Collies
+D00786,B,champion,O0486,Mr Jon R Cole,Border Collies
+D00787,D,class,O0487,Mr Jon R Cole,Salukis
+D00794,D,champion,O0487,Mr Jon R Cole,Salukis
+D00796,B,champion,O0487,Mr Jon R Cole,Salukis
+D00799,B,champion,O0490,Mr Jon R Cole,Salukis
+D00800,B,champion,O0491,Mr Jon R Cole,Salukis
+D00801,D,class,O0492,Mr Jon R Cole,Norwich Terriers
+D00802,D,champion,O0493,Mr Jon R Cole,Norwich Terriers
+D00803,D,class,O0494,Mr Jon R Cole,Fox Terriers (Smooth)
+D00804,B,class,O0494,Mr Jon R Cole,Fox Terriers (Smooth)
+D00805,D,champion,O0496,Mr Jon R Cole,Fox Terriers (Smooth)
+D00806,D,class,O0497,Mr Jon R Cole,Cairn Terriers
+D00809,B,class,O0498,Mr Jon R Cole,Norfolk Terriers
+D00810,B,class,O0498,Mr Jon R Cole,Norfolk Terriers
+D00812,D,class,O0500,Mr Jon R Cole,American Hairless Terriers
+D00813,D,class,O0500,Mr Jon R Cole,American Hairless Terriers
+D00814,B,class,O0502,Mr Jon R Cole,American Hairless Terriers
+D00818,D,class,O0503,Mr Jon R Cole,Dandie Dinmont Terriers
+D00819,D,class,O0503,Mr Jon R Cole,Dandie Dinmont Terriers
+D00820,D,class,O0505,Mr Jon R Cole,Dandie Dinmont Terriers
+D00822,B,class,O0506,Mr Jon R Cole,Dandie Dinmont Terriers
+D00823,B,class,O0506,Mr Jon R Cole,Dandie Dinmont Terriers
+D00824,B,class,O0508,Mr Jon R Cole,Dandie Dinmont Terriers
+D00825,D,class,O0509,Mr Jon R Cole,Bedlington Terriers
+D00834,D,class,O0510,Mr Jon R Cole,Afghan Hounds
+D00835,B,class,O0511,Mr Jon R Cole,Afghan Hounds
+D00839,B,champion,O0511,Mr Jon R Cole,Afghan Hounds
+D00840,B,champion,O0511,Mr Jon R Cole,Afghan Hounds
+D00843,B,champion,O0514,Mr Jon R Cole,Fox Terriers (Wire)
+D00844,D,class,O0515,Mr Jon R Cole,Dachshunds (Longhaired)
+D00845,D,class,O0515,Mr Jon R Cole,Dachshunds (Longhaired)
+D00847,B,class,O0517,Mr Jon R Cole,Dachshunds (Longhaired)
+D00849,B,class,O0518,Mr Jon R Cole,Dachshunds (Longhaired)
+D00850,B,class,O0519,Mr Jon R Cole,Dachshunds (Longhaired)
+D00851,B,class,O0520,Mr Jon R Cole,Dachshunds (Longhaired)
+D00853,B,class,O0520,Mr Jon R Cole,Dachshunds (Longhaired)
+D00855,B,class,O0520,Mr Jon R Cole,Dachshunds (Longhaired)
+D00857,B,class,O0523,Mr Jon R Cole,Dachshunds (Longhaired)
+D00858,B,class,O0524,Mr Jon R Cole,Dachshunds (Longhaired)
+D00859,B,class,O0525,Mr Jon R Cole,Dachshunds (Longhaired)
+D00864,D,champion,O0525,Mr Jon R Cole,Dachshunds (Longhaired)
+D00865,D,champion,O0527,Mr Jon R Cole,Dachshunds (Longhaired)
+D00866,D,champion,O0528,Mr Jon R Cole,Dachshunds (Longhaired)
+D00867,B,champion,O0529,Mr Jon R Cole,Dachshunds (Longhaired)
+D00868,B,champion,O0530,Mr Jon R Cole,Dachshunds (Longhaired)
+D00869,D,class,O0531,Mr Jon R Cole,Dachshunds (Smooth)
+D00872,D,class,O0510,Mr Jon R Cole,Dachshunds (Smooth)
+D00875,B,class,O0510,Mr Jon R Cole,Dachshunds (Smooth)
+D00876,B,class,O0534,Mr Jon R Cole,Dachshunds (Smooth)
+D00879,,nonregular,O0535,Mr Jon R Cole,Dachshunds (Smooth)
+D00884,D,champion,O0378,Mr Jon R Cole,Dachshunds (Smooth)
+D00887,B,champion,O0520,Mr Jon R Cole,Dachshunds (Smooth)
+D00888,D,class,O0538,Mr Jon R Cole,Dachshunds (Wirehaired)
+D00891,B,class,O0538,Mr Jon R Cole,Dachshunds (Wirehaired)
+D00892,D,champion,O0540,Mr Jon R Cole,Dachshunds (Wirehaired)
+D00894,B,champion,O0541,Mr Jon R Cole,Dachshunds (Wirehaired)
+D00895,B,class,O0542,Dana P Cline,Pugs
+D00897,B,class,O0543,Dana P Cline,Pugs
+D00901,B,champion,O0544,Dana P Cline,Pugs
+D00903,B,class,O0545,Dana P Cline,Greater Swiss Mountain Dogs
+D00904,B,class,O0546,Dana P Cline,Greater Swiss Mountain Dogs
+D00905,B,champion,O0547,Dana P Cline,Greater Swiss Mountain Dogs
+D00906,D,class,O0548,Dana P Cline,Beaucerons
+D00908,D,class,O0549,Dana P Cline,Beaucerons
+D00909,D,class,O0550,Dana P Cline,Beaucerons
+D00910,B,class,O0551,Dana P Cline,Beaucerons
+D00911,B,class,O0551,Dana P Cline,Beaucerons
+D00913,B,class,O0553,Dana P Cline,Beaucerons
+D00914,D,champion,O0554,Dana P Cline,Beaucerons
+D00916,D,champion,O0555,Dana P Cline,Beaucerons
+D00921,B,class,O0556,Dana P Cline,Greyhounds
+D00922,B,champion,O0557,Dana P Cline,Greyhounds
+D00923,D,class,O0558,Dana P Cline,Australian Shepherds
+D00924,D,class,O0559,Dana P Cline,Australian Shepherds
+D00925,B,class,O0560,Dana P Cline,Australian Shepherds
+D00926,B,class,O0561,Dana P Cline,Australian Shepherds
+D00927,B,class,O0562,Dana P Cline,Australian Shepherds
+D00928,B,class,O0563,Dana P Cline,Australian Shepherds
+D00929,B,class,O0564,Dana P Cline,Australian Shepherds
+D00930,B,class,O0564,Dana P Cline,Australian Shepherds
+D00931,B,class,O0566,Dana P Cline,Australian Shepherds
+D00932,B,class,O0567,Dana P Cline,Australian Shepherds
+D00933,B,class,O0567,Dana P Cline,Australian Shepherds
+D00942,D,champion,O0569,Dana P Cline,Australian Shepherds
+D00943,D,champion,O0570,Dana P Cline,Australian Shepherds
+D00947,D,class,O0571,Dana P Cline,Setters (English)
+D00948,B,class,O0572,Dana P Cline,Setters (English)
+D00952,B,champion,O0573,Dana P Cline,Setters (English)
+D00953,B,champion,O0574,Dana P Cline,Setters (English)
+D00954,D,class,O0575,Dana P Cline,Tibetan Mastiffs
+D00955,B,class,O0575,Dana P Cline,Tibetan Mastiffs
+D00962,D,champion,O0577,Dana P Cline,Setters (Irish)
+D00964,D,champion,O0174,Dana P Cline,Setters (Irish)
+D00965,B,champion,O0174,Dana P Cline,Setters (Irish)
+D00966,B,champion,O0580,Dana P Cline,Setters (Irish)
+D00967,B,champion,O0581,Dana P Cline,Norwegian Elkhounds
+D00969,B,class,O0582,Dana P Cline,Basset Fauve de Bretagnes
+D00970,B,class,O0583,Dana P Cline,Basset Fauve de Bretagnes
+D00971,B,champion,O0583,Dana P Cline,Basset Fauve de Bretagnes
+D00972,D,class,O0585,Dana P Cline,Basenjis
+D00973,D,class,O0586,Dana P Cline,Basenjis
+D00975,B,class,O0586,Dana P Cline,Basenjis
+D00982,D,class,O0588,Dana P Cline,Yorkshire Terriers
+D00983,D,class,O0588,Dana P Cline,Yorkshire Terriers
+D00984,D,class,O0590,Dana P Cline,Yorkshire Terriers
+D00985,D,class,O0590,Dana P Cline,Yorkshire Terriers
+D00986,B,class,O0592,Dana P Cline,Yorkshire Terriers
+D00988,B,class,O0592,Dana P Cline,Yorkshire Terriers
+D00990,B,champion,O0594,Dana P Cline,Bloodhounds
+D00991,D,class,O0595,Dana P Cline,English Foxhounds
+D00993,D,champion,O0596,Dana P Cline,Irish Wolfhounds
+D00996,D,class,O0597,Dana P Cline,Poodles (Toy)
+D00997,D,class,O0598,Dana P Cline,Poodles (Toy)
+D00998,D,class,O0599,Dana P Cline,Poodles (Toy)
+D01000,D,class,O0123,Dana P Cline,Poodles (Toy)
+D01001,D,class,O0123,Dana P Cline,Poodles (Toy)
+D01002,B,class,O0602,Dana P Cline,Poodles (Toy)
+D01003,B,class,O0603,Dana P Cline,Poodles (Toy)
+D01004,B,class,O0032,Dana P Cline,Poodles (Toy)
+D01005,B,class,O0605,Dana P Cline,Poodles (Toy)
+D01006,B,class,O0605,Dana P Cline,Poodles (Toy)
+D01007,B,class,O0607,Dana P Cline,Poodles (Toy)
+D01008,B,class,O0608,Dana P Cline,Poodles (Toy)
+D01009,B,class,O0609,Dana P Cline,Poodles (Toy)
+D01010,B,class,O0610,Dana P Cline,Poodles (Toy)
+D01012,D,champion,O0611,Dana P Cline,Poodles (Toy)
+D01014,D,champion,O0612,Dana P Cline,Poodles (Toy)
+D01016,B,champion,O0613,Dana P Cline,Poodles (Toy)
+D01018,D,class,O0614,Mr David J Peat,Rhodesian Ridgebacks
+D01019,D,class,O0615,Mr David J Peat,Rhodesian Ridgebacks
+D01020,D,class,O0616,Mr David J Peat,Rhodesian Ridgebacks
+D01021,B,class,O0616,Mr David J Peat,Rhodesian Ridgebacks
+D01022,B,class,O0618,Mr David J Peat,Rhodesian Ridgebacks
+D01023,B,class,O0619,Mr David J Peat,Rhodesian Ridgebacks
+D01024,B,class,O0620,Mr David J Peat,Rhodesian Ridgebacks
+D01025,B,class,O0621,Mr David J Peat,Rhodesian Ridgebacks
+D01026,B,class,O0621,Mr David J Peat,Rhodesian Ridgebacks
+D01027,B,class,O0623,Mr David J Peat,Rhodesian Ridgebacks
+D01030,B,class,O0623,Mr David J Peat,Rhodesian Ridgebacks
+D01031,B,class,O0623,Mr David J Peat,Rhodesian Ridgebacks
+D01032,D,champion,O0623,Mr David J Peat,Rhodesian Ridgebacks
+D01033,D,champion,O0627,Mr David J Peat,Rhodesian Ridgebacks
+D01036,D,champion,O0628,Mr David J Peat,Rhodesian Ridgebacks
+D01043,B,champion,O0628,Mr David J Peat,Rhodesian Ridgebacks
+D01044,B,champion,O0628,Mr David J Peat,Rhodesian Ridgebacks
+D01045,D,class,O0631,Mr David J Peat,Great Danes
+D01047,D,class,O0632,Mr David J Peat,Great Danes
+D01048,D,class,O0633,Mr David J Peat,Great Danes
+D01049,D,class,O0634,Mr David J Peat,Great Danes
+D01051,D,class,O0634,Mr David J Peat,Great Danes
+D01055,B,class,O0636,Mr David J Peat,Great Danes
+D01056,B,class,O0637,Mr David J Peat,Great Danes
+D01057,B,class,O0114,Mr David J Peat,Great Danes
+D01059,B,class,O0114,Mr David J Peat,Great Danes
+D01060,B,class,O0114,Mr David J Peat,Great Danes
+D01061,B,class,O0114,Mr David J Peat,Great Danes
+D01062,B,class,O0114,Mr David J Peat,Great Danes
+D01065,B,class,O0643,Mr David J Peat,Great Danes
+D01068,B,class,O0643,Mr David J Peat,Great Danes
+D01070,B,class,O0645,Mr David J Peat,Great Danes
+D01072,B,class,O0646,Mr David J Peat,Great Danes
+D01073,D,champion,O0647,Mr David J Peat,Great Danes
+D01074,D,champion,O0647,Mr David J Peat,Great Danes
+D01075,D,champion,O0406,Mr David J Peat,Great Danes
+D01076,D,champion,O0650,Mr David J Peat,Great Danes
+D01077,D,champion,O0651,Mr David J Peat,Great Danes
+D01078,B,champion,O0651,Mr David J Peat,Great Danes
+D01079,B,champion,O0651,Mr David J Peat,Great Danes
+D01080,B,champion,O0651,Mr David J Peat,Great Danes
+D01081,B,champion,O0655,Mr David J Peat,Great Danes
+D01083,D,champion,O0656,Mr David J Peat,Retrievers (Flat-Coated)
+D01086,B,champion,O0657,Mr David J Peat,Pointers (German Wirehaired)
+D01087,D,class,O0658,Mr David J Peat,Pointers
+D01088,D,class,O0659,Mr David J Peat,Pointers
+D01089,B,class,O0660,Mr David J Peat,Mastiffs
+D01092,D,class,O0661,Mr David J Peat,Retrievers (Nova Scotia Duck Tolling)
+D01094,B,class,O0661,Mr David J Peat,Retrievers (Nova Scotia Duck Tolling)
+D01095,B,class,O0663,Mr David J Peat,Retrievers (Nova Scotia Duck Tolling)
+D01097,B,class,O0663,Mr David J Peat,Retrievers (Nova Scotia Duck Tolling)
+D01098,B,class,O0665,Mr David J Peat,Retrievers (Nova Scotia Duck Tolling)
+D01101,B,class,O0666,Mr David J Peat,Nederlandse Kooikerhondjes
+D01102,B,class,O0666,Mr David J Peat,Nederlandse Kooikerhondjes
+D01104,B,class,O0173,Mr David J Peat,Nederlandse Kooikerhondjes
+D01106,B,champion,O0669,Mr David J Peat,Nederlandse Kooikerhondjes
+D01108,B,champion,O0669,Mr David J Peat,Nederlandse Kooikerhondjes
+D01110,D,champion,O0671,Ms Pamela Bruce,Belgian Tervuren
+D01111,B,champion,O0672,Ms Pamela Bruce,Belgian Tervuren
+D01112,D,class,O0673,Ms Pamela Bruce,German Shepherd Dogs
+D01115,D,class,O0674,Ms Pamela Bruce,German Shepherd Dogs
+D01116,D,class,O0674,Ms Pamela Bruce,German Shepherd Dogs
+D01117,B,class,O0676,Ms Pamela Bruce,German Shepherd Dogs
+D01118,B,class,O0677,Ms Pamela Bruce,German Shepherd Dogs
+D01119,B,class,O0678,Ms Pamela Bruce,German Shepherd Dogs
+D01120,B,class,O0679,Ms Pamela Bruce,German Shepherd Dogs
+D01121,B,class,O0679,Ms Pamela Bruce,German Shepherd Dogs
+D00651,B,champion,P001,Mr David J Peat,Pointers (German Shorthaired)
+D00481,D,champion,P001,Mrs Jennifer Bell,Cane Corso
+D00831,B,champion,P001,Mr Jon R Cole,Bedlington Terriers
+D00138,B,class,P001,Mrs Patricia V Trotter,Lakeland Terriers
+D00145,B,class,P001,Mrs Patricia V Trotter,Scottish Terriers
+D00945,B,champion,P001,Dana P Cline,Australian Shepherds
+D00779,D,class,P001,Mr Jon R Cole,Border Collies
+D00273,D,class,P001,Mrs Nancy D Simmons,Finnish Lapphunds
+D00274,D,class,P001,Mrs Nancy D Simmons,Finnish Lapphunds
+D01113,D,class,P001,Ms Pamela Bruce,German Shepherd Dogs
+D00575,D,champion,P001,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00577,D,champion,P001,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00290,D,class,P002,Ms Britt E Jung,Setters (Irish Red And White)
+D00791,D,champion,P002,Mr Jon R Cole,Salukis
+D01050,D,class,P002,Mr David J Peat,Great Danes
+D00708,B,champion,P002,Ms Pamela S Lambie,Rottweilers
+D00828,D,champion,P002,Mr Jon R Cole,Bedlington Terriers
+D00830,B,champion,P002,Mr Jon R Cole,Bedlington Terriers
+D00821,D,class,P002,Mr Jon R Cole,Dandie Dinmont Terriers
+D00151,D,champion,P002,Mrs Patricia V Trotter,Miniature Schnauzers
+D00811,B,champion,P002,Mr Jon R Cole,Norfolk Terriers
+D00067,B,champion,P002-A1,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00907,D,class,P002-A1,Dana P Cline,Beaucerons
+D00915,D,champion,P002-A1,Dana P Cline,Beaucerons
+D00607,B,champion,P002-A1,Ms Pamela Bruce,Belgian Sheepdogs
+D00584,D,class,P002-A1,Ms Pamela Bruce,Cardigan Welsh Corgis
+D00599,D,class,P002-A1,Ms Pamela Bruce,Collies (Rough)
+D01123,D,champion,P002-A1,Ms Pamela Bruce,German Shepherd Dogs
+D01124,B,champion,P002-A1,Ms Pamela Bruce,German Shepherd Dogs
+D00270,B,champion,P003,Mrs Nancy D Simmons,Brittanys
+D00646,D,champion,P003,Mr David J Peat,Pointers (German Shorthaired)
+D00746,D,champion,P003,Ms Pamela S Lambie,Retrievers (Golden)
+D00672,B,class,P003,Ms Pamela S Lambie,Retrievers (Labrador)
+D00681,B,champion,P003,Ms Pamela S Lambie,Retrievers (Labrador)
+D00310,D,champion,P003,Ms Britt E Jung,Spaniels (Boykin)
+D00298,B,class,P003,Ms Britt E Jung,Vizslas
+D00442,D,champion,P003,Mrs Jennifer Bell,Bullmastiffs
+D00369,B,class,P003,Ms Pamela Wilson,Cavalier King Charles Spaniels
+D00568,B,class,P003,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00548,D,champion,P004,Ms Pamela Bruce,Basset Hounds
+D01042,B,champion,P004,Mr David J Peat,Rhodesian Ridgebacks
+D00158,B,class,P004,Mrs Patricia V Trotter,West Highland White Terriers
+D00162,D,champion,P004,Mrs Patricia V Trotter,West Highland White Terriers
+D00164,B,champion,P004,Mrs Patricia V Trotter,West Highland White Terriers
+D00359,D,class,P004,Ms Pamela Wilson,Cavalier King Charles Spaniels
+D00374,B,class,P004,Ms Pamela Wilson,Cavalier King Charles Spaniels
+D00079,B,class,P004,Mrs Pamela B Peat,Chinese Cresteds
+D00073,D,class,P004,Mrs Pamela B Peat,English Toy Spaniels (K C & R)
+D01011,D,champion,P004,Dana P Cline,Poodles (Toy)
+D00482,D,champion,P005,Mrs Jennifer Bell,Cane Corso
+D00768,D,champion,P005,Mr Jon R Cole,Doberman Pinschers
+D01082,B,champion,P005,Mr David J Peat,Great Danes
+D00490,D,champion,P005,Mrs Jennifer Bell,Leonbergers
+D00494,D,champion,P005,Mrs Jennifer Bell,Samoyeds
+D00497,D,champion,P005,Mrs Jennifer Bell,Siberian Huskies
+D00529,D,champion,P005,Mrs Jennifer Bell,Standard Schnauzers
+D00533,B,champion,P005,Mrs Jennifer Bell,Standard Schnauzers
+D01109,D,champion,P005,Ms Pamela Bruce,Bull Terriers (White)
+D00096,D,class,P005,Mrs Patricia V Trotter,Staffordshire Bull Terriers
+D01107,B,champion,P006,Mr David J Peat,Nederlandse Kooikerhondjes
+D00313,D,champion,P006,Ms Britt E Jung,Spaniels (Field)
+D00304,D,champion,P006,Ms Britt E Jung,Vizslas
+D00691,D,champion,P006,Ms Pamela S Lambie,Wirehaired Pointing Griffons
+D00452,B,class,P006,Mrs Jennifer Bell,Boxers
+D00772,B,champion,P006,Mr Jon R Cole,Doberman Pinschers
+D01063,B,class,P006,Mr David J Peat,Great Danes
+D00527,D,champion,P006,Mrs Jennifer Bell,Standard Schnauzers
+D00807,D,class,P006,Mr Jon R Cole,Cairn Terriers
+D00161,D,champion,P006,Mrs Patricia V Trotter,West Highland White Terriers
+D00412,D,champion,P006,Ms Pamela Wilson,Papillons
+D00285,D,champion,P006,Mrs Nancy D Simmons,Australian Cattle Dogs
+D00978,B,champion,P007,Dana P Cline,Basenjis
+D00546,D,champion,P007,Ms Pamela Bruce,Basset Hounds
+D00094,B,champion,P007,Mrs Patricia V Trotter,Cirnechi dell’Etna
+D00846,D,class,P007,Mr Jon R Cole,Dachshunds (Longhaired)
+D00852,B,class,P007,Mr Jon R Cole,Dachshunds (Longhaired)
+D00880,D,champion,P007,Mr Jon R Cole,Dachshunds (Smooth)
+D00885,B,champion,P007,Mr Jon R Cole,Dachshunds (Smooth)
+D00889,D,class,P007,Mr Jon R Cole,Dachshunds (Wirehaired)
+D00775,B,champion,P007,Mr Jon R Cole,Redbone Coonhounds
+D01034,D,champion,P007,Mr David J Peat,Rhodesian Ridgebacks
+D01035,D,champion,P007,Mr David J Peat,Rhodesian Ridgebacks
+D01041,B,champion,P007,Mr David J Peat,Rhodesian Ridgebacks
+D00790,D,champion,P007-A1,Mr Jon R Cole,Salukis
+D00750,D,class,P007-A1,Mr Jon R Cole,Doberman Pinschers
+D00769,B,champion,P007-A1,Mr Jon R Cole,Doberman Pinschers
+D00150,B,class,P007-A1,Mrs Patricia V Trotter,Miniature Schnauzers
+D00379,D,champion,P007-A1,Ms Pamela Wilson,Cavalier King Charles Spaniels
+D00022,B,class,P007-A1,Mrs Pamela B Peat,Chihuahuas (Smooth Coat)
+D00028,B,class,P007-A1,Mrs Pamela B Peat,Chihuahuas (Smooth Coat)
+D00393,D,class,P007-A1,Ms Pamela Wilson,Pomeranians
+D00398,D,champion,P007-A1,Ms Pamela Wilson,Pomeranians
+D01013,D,champion,P007-A1,Dana P Cline,Poodles (Toy)
+D00233,B,class,P007-A1,Mrs Nancy D Simmons,Miniature American Shepherds
+D00837,D,champion,P008,Mr Jon R Cole,Afghan Hounds
+D00974,B,class,P008,Dana P Cline,Basenjis
+D00977,D,champion,P008,Dana P Cline,Basenjis
+D00540,D,class,P008,Ms Pamela Bruce,Basset Hounds
+D00551,D,champion,P008,Ms Pamela Bruce,Basset Hounds
+D00630,D,champion,P008,Mr David J Peat,Beagles (15 Inch)
+D00477,B,champion,P008,Mrs Jennifer Bell,Black & Tan Coonhounds
+D00093,D,champion,P008,Mrs Patricia V Trotter,Cirnechi dell’Etna
+D00861,D,champion,P008,Mr Jon R Cole,Dachshunds (Longhaired)
+D00871,D,class,P008,Mr Jon R Cole,Dachshunds (Smooth)
+D00873,D,class,P008,Mr Jon R Cole,Dachshunds (Smooth)
+D00992,B,champion,P008,Dana P Cline,Harriers
+D00795,B,champion,P008-A1,Mr Jon R Cole,Salukis
+D00003,D,class,P008-A1,Mrs Pamela B Peat,Whippets
+D00014,D,champion,P008-A1,Mrs Pamela B Peat,Whippets
+D00466,B,champion,P008-A1,Mrs Jennifer Bell,Boxers
+D00841,D,champion,P008-A1,Mr Jon R Cole,Fox Terriers (Wire)
+D00062,B,class,P008-A1,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00029,D,champion,P008-A1,Mrs Pamela B Peat,Chihuahuas (Smooth Coat)
+D00397,B,class,P008-A1,Ms Pamela Wilson,Pomeranians
+D00999,D,class,P008-A1,Dana P Cline,Poodles (Toy)
+D00898,D,champion,P008-A1,Dana P Cline,Pugs
+D00347,D,class,P008-A1,Ms Pamela Wilson,Russian Toys
+D00236,D,champion,P008-A1,Mrs Nancy D Simmons,Miniature American Shepherds
+D00721,B,class,P009,Ms Pamela S Lambie,Retrievers (Golden)
+D00301,D,champion,P009,Ms Britt E Jung,Vizslas
+D00976,D,champion,P009,Dana P Cline,Basenjis
+D00968,D,class,P009,Dana P Cline,Basset Fauve de Bretagnes
+D00627,B,class,P009,Mr David J Peat,Beagles (13 Inch)
+D00863,D,champion,P009,Mr Jon R Cole,Dachshunds (Longhaired)
+D00881,D,champion,P009,Mr Jon R Cole,Dachshunds (Smooth)
+D00893,D,champion,P009,Mr Jon R Cole,Dachshunds (Wirehaired)
+D00633,D,champion,P009,Mr David J Peat,Pharaoh Hounds
+D01037,D,champion,P009,Mr David J Peat,Rhodesian Ridgebacks
+D00793,D,champion,P009,Mr Jon R Cole,Salukis
+D00470,D,champion,P009,Mrs Jennifer Bell,Boerboels
+D00758,B,class,P009-A1,Mr Jon R Cole,Doberman Pinschers
+D01069,B,class,P009-A1,Mr David J Peat,Great Danes
+D00902,B,class,P009-A1,Dana P Cline,Greater Swiss Mountain Dogs
+D01090,D,champion,P009-A1,Mr David J Peat,Mastiffs
+D01091,B,champion,P009-A1,Mr David J Peat,Mastiffs
+D00698,B,class,P009-A1,Ms Pamela S Lambie,Rottweilers
+D00498,B,champion,P009-A1,Mrs Jennifer Bell,Siberian Huskies
+D00956,B,champion,P009-A1,Dana P Cline,Tibetan Mastiffs
+D00808,B,class,P009-A1,Mr Jon R Cole,Cairn Terriers
+D00041,D,champion,P009-A1,Mrs Pamela B Peat,Italian Greyhounds
+D00936,B,class,P009-A1,Dana P Cline,Australian Shepherds
+D01105,D,champion,P010,Mr David J Peat,Nederlandse Kooikerhondjes
+D00635,D,class,P010,Mr David J Peat,Pointers (German Shorthaired)
+D00642,B,class,P010,Mr David J Peat,Pointers (German Shorthaired)
+D00652,B,champion,P010,Mr David J Peat,Pointers (German Shorthaired)
+D00716,D,class,P010,Ms Pamela S Lambie,Retrievers (Golden)
+D00720,B,class,P010,Ms Pamela S Lambie,Retrievers (Golden)
+D00656,D,class,P010,Ms Pamela S Lambie,Retrievers (Labrador)
+D00662,D,class,P010,Ms Pamela S Lambie,Retrievers (Labrador)
+D00950,B,champion,P010,Dana P Cline,Setters (English)
+D00961,D,champion,P010,Dana P Cline,Setters (Irish)
+D00963,D,champion,P010,Dana P Cline,Setters (Irish)
+D00325,D,champion,P010-A1,Ms Britt E Jung,Spaniels (English Springer)
+D00694,B,champion,P010-A1,Ms Pamela S Lambie,Wirehaired Pointing Griffons
+D00878,B,class,P010-A1,Mr Jon R Cole,Dachshunds (Smooth)
+D00528,D,champion,P010-A1,Mrs Jennifer Bell,Standard Schnauzers
+D00077,B,champion,P010-A1,Mrs Pamela B Peat,Japanese Chin
+D00940,D,champion,P010-A1,Dana P Cline,Australian Shepherds
+D00619,B,class,P010-A1,Ms Pamela Bruce,Collies (Smooth)
+D01114,D,class,P010-A1,Ms Pamela Bruce,German Shepherd Dogs
+D00560,B,class,P010-A1,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00573,D,champion,P010-A1,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00107,D,class,P010-A1,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00677,D,champion,P011,Ms Pamela S Lambie,Retrievers (Labrador)
+D00445,D,class,P011,Mrs Jennifer Bell,Boxers
+D01046,D,class,P011,Mr David J Peat,Great Danes
+D01058,B,class,P011,Mr David J Peat,Great Danes
+D00703,D,champion,P011,Ms Pamela S Lambie,Rottweilers
+D00102,D,champion,P011,Mrs Patricia V Trotter,Russell Terriers
+D00024,B,class,P011,Mrs Pamela B Peat,Chihuahuas (Smooth Coat)
+D00430,D,class,P011,Ms Pamela Wilson,Shih Tzu
+D00989,B,champion,P011,Dana P Cline,Yorkshire Terriers
+D00168,D,class,P011,Mrs Nancy D Simmons,Boston Terriers
+D01067,B,class,P012,Mr David J Peat,Great Danes
+D00372,B,class,P012,Ms Pamela Wilson,Cavalier King Charles Spaniels
+D00378,D,champion,P012,Ms Pamela Wilson,Cavalier King Charles Spaniels
+D00051,D,class,P012,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00032,B,champion,P012,Mrs Pamela B Peat,Chihuahuas (Smooth Coat)
+D00352,D,champion,P012,Ms Pamela Wilson,Russian Toys
+D00981,D,class,P012,Dana P Cline,Yorkshire Terriers
+D00170,B,class,P012-A1,Mrs Nancy D Simmons,Boston Terriers
+D00180,B,champion,P012-A1,Mrs Nancy D Simmons,Boston Terriers
+D00536,B,champion,P012-A1,Ms Pamela Bruce,Chinese Shar-Pei
+D00089,B,class,P012-A1,Mrs Patricia V Trotter,Dalmatians
+D00222,D,champion,P012-A1,Mrs Nancy D Simmons,Poodles (Miniature)
+D00225,B,champion,P012-A1,Mrs Nancy D Simmons,Poodles (Miniature)
+D00255,B,class,P012-A1,Mrs Nancy D Simmons,Poodles (Standard)
+D00883,D,champion,P013,Mr Jon R Cole,Dachshunds (Smooth)
+D00373,B,class,P013,Ms Pamela Wilson,Cavalier King Charles Spaniels
+D00063,D,champion,P013,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00074,D,champion,P013,Mrs Pamela B Peat,English Toy Spaniels (K C & R)
+D00900,D,champion,P013,Dana P Cline,Pugs
+D00355,B,champion,P013,Ms Pamela Wilson,Russian Toys
+D00433,B,class,P013,Ms Pamela Wilson,Shih Tzu
+D00938,D,champion,P013,Dana P Cline,Australian Shepherds
+D00941,D,champion,P013,Dana P Cline,Australian Shepherds
+D00918,D,champion,P013-A1,Dana P Cline,Beaucerons
+D00592,B,champion,P013-A1,Ms Pamela Bruce,Cardigan Welsh Corgis
+D00238,B,champion,P013-A1,Mrs Nancy D Simmons,Miniature American Shepherds
+D00564,B,class,P013-A1,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00572,D,champion,P013-A1,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00576,D,champion,P013-A1,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00126,D,champion,P013-A1,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00130,B,champion,P013-A1,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00836,D,champion,P014,Mr Jon R Cole,Afghan Hounds
+D00542,B,class,P014,Ms Pamela Bruce,Basset Hounds
+D00856,B,class,P014,Mr Jon R Cole,Dachshunds (Longhaired)
+D00860,D,champion,P014,Mr Jon R Cole,Dachshunds (Longhaired)
+D00870,D,class,P014,Mr Jon R Cole,Dachshunds (Smooth)
+D00874,B,class,P014,Mr Jon R Cole,Dachshunds (Smooth)
+D00890,D,class,P014,Mr Jon R Cole,Dachshunds (Wirehaired)
+D01038,D,champion,P014,Mr David J Peat,Rhodesian Ridgebacks
+D00792,D,champion,P014,Mr Jon R Cole,Salukis
+D00018,B,champion,P014-A1,Mrs Pamela B Peat,Whippets
+D00509,D,champion,P014-A1,Mrs Jennifer Bell,Akitas
+D00457,B,class,P014-A1,Mrs Jennifer Bell,Boxers
+D00480,D,champion,P014-A1,Mrs Jennifer Bell,Cane Corso
+D00995,D,class,P014-A1,Dana P Cline,Danish-Swedish Farmdogs
+D00764,B,class,P014-A1,Mr Jon R Cole,Doberman Pinschers
+D01066,B,class,P014-A1,Mr David J Peat,Great Danes
+D00526,D,champion,P014-A1,Mrs Jennifer Bell,Standard Schnauzers
+D00058,B,class,P014-A1,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00741,D,champion,P015,Ms Pamela S Lambie,Retrievers (Golden)
+D00679,B,champion,P015,Ms Pamela S Lambie,Retrievers (Labrador)
+D00682,B,champion,P015,Ms Pamela S Lambie,Retrievers (Labrador)
+D00949,D,champion,P015,Dana P Cline,Setters (English)
+D00959,B,class,P015,Dana P Cline,Setters (Irish)
+D00292,D,champion,P015,Ms Britt E Jung,Spinoni Italiani
+D00293,D,class,P015,Ms Britt E Jung,Vizslas
+D00302,D,champion,P015,Ms Britt E Jung,Vizslas
+D00307,B,champion,P015,Ms Britt E Jung,Vizslas
+D00848,B,class,P015,Mr Jon R Cole,Dachshunds (Longhaired)
+D00185,B,champion,P015-A1,Mrs Nancy D Simmons,Boston Terriers
+D00534,D,champion,P015-A1,Ms Pamela Bruce,Chinese Shar-Pei
+D00188,D,class,P015-A1,Mrs Nancy D Simmons,French Bulldogs
+D00206,B,champion,P015-A1,Mrs Nancy D Simmons,French Bulldogs
+D00209,B,champion,P015-A1,Mrs Nancy D Simmons,French Bulldogs
+D00219,B,class,P015-A1,Mrs Nancy D Simmons,Poodles (Miniature)
+D00220,B,class,P015-A1,Mrs Nancy D Simmons,Poodles (Miniature)
+D00257,D,champion,P015-A1,Mrs Nancy D Simmons,Poodles (Standard)
+D00258,D,champion,P015-A1,Mrs Nancy D Simmons,Poodles (Standard)
+D01103,B,class,P016,Mr David J Peat,Nederlandse Kooikerhondjes
+D01085,B,class,P016,Mr David J Peat,Pointers (German Wirehaired)
+D00717,D,class,P016,Ms Pamela S Lambie,Retrievers (Golden)
+D00683,B,champion,P016,Ms Pamela S Lambie,Retrievers (Labrador)
+D00951,B,champion,P016,Dana P Cline,Setters (English)
+D00960,D,champion,P016,Dana P Cline,Setters (Irish)
+D00316,B,champion,P016,Ms Britt E Jung,Spaniels (Clumber)
+D00317,B,champion,P016,Ms Britt E Jung,Spaniels (Clumber)
+D00289,B,champion,P016,Ms Britt E Jung,Spaniels (English Cocker)
+D01028,B,class,P016,Mr David J Peat,Rhodesian Ridgebacks
+D00773,B,champion,P016,Mr Jon R Cole,Doberman Pinschers
+D00178,D,champion,P016-A1,Mrs Nancy D Simmons,Boston Terriers
+D00335,D,class,P016-A1,Ms Pamela Wilson,Bulldogs
+D00535,B,champion,P016-A1,Ms Pamela Bruce,Chinese Shar-Pei
+D00092,B,champion,P016-A1,Mrs Patricia V Trotter,Dalmatians
+D00200,B,class,P016-A1,Mrs Nancy D Simmons,French Bulldogs
+D00203,D,champion,P016-A1,Mrs Nancy D Simmons,French Bulldogs
+D00240,D,champion,P016-A1,Mrs Nancy D Simmons,Lhasa Apsos
+D00224,B,champion,P016-A1,Mrs Nancy D Simmons,Poodles (Miniature)
+D00979,D,champion,P016-A1,Dana P Cline,Tibetan Spaniels
+D00230,D,class,P016-A1,Mrs Nancy D Simmons,Miniature American Shepherds
+D00958,B,class,P017,Dana P Cline,Setters (Irish)
+D00472,B,champion,P017,Mrs Jennifer Bell,Boerboels
+D00450,D,class,P017,Mrs Jennifer Bell,Boxers
+D00440,D,class,P017,Mrs Jennifer Bell,Bullmastiffs
+D00484,B,champion,P017,Mrs Jennifer Bell,Cane Corso
+D00749,D,class,P017,Mr Jon R Cole,Doberman Pinschers
+D00770,B,champion,P017,Mr Jon R Cole,Doberman Pinschers
+D01064,B,class,P017,Mr David J Peat,Great Danes
+D01071,B,class,P017,Mr David J Peat,Great Danes
+D00486,B,class,P017,Mrs Jennifer Bell,Leonbergers
+D00707,B,champion,P017-A1,Ms Pamela S Lambie,Rottweilers
+D00525,B,class,P017-A1,Mrs Jennifer Bell,Standard Schnauzers
+D00816,D,champion,P017-A1,Mr Jon R Cole,American Hairless Terriers
+D00817,B,champion,P017-A1,Mr Jon R Cole,American Hairless Terriers
+D00166,B,champion,P017-A1,Mrs Patricia V Trotter,Kerry Blue Terriers
+D00148,D,champion,P017-A1,Mrs Patricia V Trotter,Scottish Terriers
+D00165,D,champion,P017-A1,Mrs Patricia V Trotter,Soft Coated Wheaten Terriers
+D00139,D,champion,P017-A1,Mrs Patricia V Trotter,Welsh Terriers
+D00582,D,class,P017-A1,Ms Pamela Bruce,Cardigan Welsh Corgis
+D00649,D,champion,P018,Mr David J Peat,Pointers (German Shorthaired)
+D01084,D,champion,P018,Mr David J Peat,Retrievers (Flat-Coated)
+D00737,D,champion,P018,Ms Pamela S Lambie,Retrievers (Golden)
+D00739,D,champion,P018,Ms Pamela S Lambie,Retrievers (Golden)
+D00747,B,champion,P018,Ms Pamela S Lambie,Retrievers (Golden)
+D00680,B,champion,P018,Ms Pamela S Lambie,Retrievers (Labrador)
+D01093,D,class,P018,Mr David J Peat,Retrievers (Nova Scotia Duck Tolling)
+D01096,B,class,P018,Mr David J Peat,Retrievers (Nova Scotia Duck Tolling)
+D00690,D,class,P018,Ms Pamela S Lambie,Wirehaired Pointing Griffons
+D00862,D,champion,P018-A1,Mr Jon R Cole,Dachshunds (Longhaired)
+D00695,D,class,P018-A1,Ms Pamela S Lambie,Rottweilers
+D00034,D,class,P018-A1,Mrs Pamela B Peat,Italian Greyhounds
+D00408,D,class,P018-A1,Ms Pamela Wilson,Papillons
+D00896,B,class,P018-A1,Dana P Cline,Pugs
+D00987,B,class,P018-A1,Dana P Cline,Yorkshire Terriers
+D00946,B,champion,P018-A1,Dana P Cline,Australian Shepherds
+D00585,B,class,P018-A1,Ms Pamela Bruce,Cardigan Welsh Corgis
+D00306,B,champion,P019,Ms Britt E Jung,Vizslas
+D00611,D,champion,P019,Ms Pamela Bruce,Borzois
+D00514,D,champion,P019,Mrs Jennifer Bell,Alaskan Malamutes
+D00516,D,champion,P019,Mrs Jennifer Bell,Alaskan Malamutes
+D00463,D,champion,P019,Mrs Jennifer Bell,Boxers
+D00444,D,champion,P019,Mrs Jennifer Bell,Bullmastiffs
+D00502,B,champion,P019,Mrs Jennifer Bell,Giant Schnauzers
+D01052,D,class,P019,Mr David J Peat,Great Danes
+D00519,D,champion,P019,Mrs Jennifer Bell,Portuguese Water Dogs
+D00706,B,champion,P019,Ms Pamela S Lambie,Rottweilers
+D00826,B,class,P019,Mr Jon R Cole,Bedlington Terriers
+D00934,B,class,P019,Dana P Cline,Australian Shepherds
+D01029,B,class,P020,Mr David J Peat,Rhodesian Ridgebacks
+D00766,B,class,P020,Mr Jon R Cole,Doberman Pinschers
+D01054,B,class,P020,Mr David J Peat,Great Danes
+D00071,D,champion,P020,Mrs Pamela B Peat,Biewer Terriers
+D00048,D,class,P020,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00054,B,class,P020,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00082,D,champion,P020,Mrs Pamela B Peat,Chinese Cresteds
+D00084,B,champion,P020,Mrs Pamela B Peat,Chinese Cresteds
+D00035,D,class,P020-A1,Mrs Pamela B Peat,Italian Greyhounds
+D00042,B,champion,P020-A1,Mrs Pamela B Peat,Italian Greyhounds
+D00407,D,class,P020-A1,Ms Pamela Wilson,Papillons
+D00399,D,champion,P020-A1,Ms Pamela Wilson,Pomeranians
+D00239,D,class,P020-A1,Mrs Nancy D Simmons,Lhasa Apsos
+D00124,B,class,P020-A1,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00712,D,class,P021,Ms Pamela S Lambie,Retrievers (Golden)
+D00838,D,champion,P021,Mr Jon R Cole,Afghan Hounds
+D00543,B,class,P021,Ms Pamela Bruce,Basset Hounds
+D00550,D,champion,P021,Ms Pamela Bruce,Basset Hounds
+D00475,B,champion,P021,Mrs Jennifer Bell,Black & Tan Coonhounds
+D00610,D,champion,P021,Ms Pamela Bruce,Borzois
+D00613,B,champion,P021,Ms Pamela Bruce,Borzois
+D00614,B,champion,P021,Ms Pamela Bruce,Borzois
+D00854,B,class,P021,Mr Jon R Cole,Dachshunds (Longhaired)
+D00882,D,champion,P021,Mr Jon R Cole,Dachshunds (Smooth)
+D00886,B,champion,P021,Mr Jon R Cole,Dachshunds (Smooth)
+D00774,D,champion,P021-A1,Mr Jon R Cole,Redbone Coonhounds
+D01017,D,class,P021-A1,Mr David J Peat,Rhodesian Ridgebacks
+D01039,B,champion,P021-A1,Mr David J Peat,Rhodesian Ridgebacks
+D01040,B,champion,P021-A1,Mr David J Peat,Rhodesian Ridgebacks
+D00788,D,class,P021-A1,Mr Jon R Cole,Salukis
+D00789,D,champion,P021-A1,Mr Jon R Cole,Salukis
+D00798,B,champion,P021-A1,Mr Jon R Cole,Salukis
+D00008,D,champion,P021-A1,Mrs Pamela B Peat,Whippets
+D00009,D,champion,P021-A1,Mrs Pamela B Peat,Whippets
+D00010,D,champion,P021-A1,Mrs Pamela B Peat,Whippets
+D01053,D,class,P021-A1,Mr David J Peat,Great Danes
+D00381,B,champion,P021-A2,Ms Pamela Wilson,Affenpinschers
+D00386,B,champion,P021-A2,Ms Pamela Wilson,Bichons Frises
+D00176,D,champion,P021-A2,Mrs Nancy D Simmons,Boston Terriers
+D00336,D,class,P021-A2,Ms Pamela Wilson,Bulldogs
+D00090,D,champion,P021-A2,Mrs Patricia V Trotter,Dalmatians
+D00207,B,champion,P021-A2,Mrs Nancy D Simmons,French Bulldogs
+D00245,D,class,P021-A2,Mrs Nancy D Simmons,Poodles (Standard)
+D00254,B,class,P021-A2,Mrs Nancy D Simmons,Poodles (Standard)
+D00256,B,class,P021-A2,Mrs Nancy D Simmons,Poodles (Standard)
+D00141,B,class,P021-A2,Mrs Patricia V Trotter,Tibetan Terriers
+D00723,B,class,P022,Ms Pamela S Lambie,Retrievers (Golden)
+D00877,B,class,P022,Mr Jon R Cole,Dachshunds (Smooth)
+D00833,B,class,P022,Mr Jon R Cole,Airedale Terriers
+D00815,D,champion,P022,Mr Jon R Cole,American Hairless Terriers
+D00827,D,champion,P022,Mr Jon R Cole,Bedlington Terriers
+D00832,B,champion,P022,Mr Jon R Cole,Bedlington Terriers
+D00842,D,champion,P022,Mr Jon R Cole,Fox Terriers (Wire)
+D00154,B,class,P022-A1,Mrs Patricia V Trotter,West Highland White Terriers
+D00068,D,champion,P022-A1,Mrs Pamela B Peat,Brussels Griffons
+D00025,B,class,P022-A1,Mrs Pamela B Peat,Chihuahuas (Smooth Coat)
+D00429,D,champion,P022-A1,Ms Pamela Wilson,Maltese
+D00420,D,champion,P022-A1,Ms Pamela Wilson,Pekingese
+D00244,D,class,P022-A1,Mrs Nancy D Simmons,Poodles (Standard)
+D00511,B,champion,P023,Mrs Jennifer Bell,Akitas
+D00829,D,champion,P023,Mr Jon R Cole,Bedlington Terriers
+D00160,D,champion,P023,Mrs Patricia V Trotter,West Highland White Terriers
+D00027,B,class,P023,Mrs Pamela B Peat,Chihuahuas (Smooth Coat)
+D00421,D,champion,P023,Ms Pamela Wilson,Pekingese
+D00899,D,champion,P023,Dana P Cline,Pugs
+D00268,D,champion,P024,Mrs Nancy D Simmons,Brittanys
+D00740,D,champion,P024,Ms Pamela S Lambie,Retrievers (Golden)
+D01099,D,champion,P024,Mr David J Peat,Retrievers (Nova Scotia Duck Tolling)
+D00291,D,champion,P024,Ms Britt E Jung,Spinoni Italiani
+D00753,B,class,P024,Mr Jon R Cole,Doberman Pinschers
+D00503,B,champion,P024,Mrs Jennifer Bell,Giant Schnauzers
+D00957,B,champion,P024,Dana P Cline,Tibetan Mastiffs
+D00935,B,class,P024,Dana P Cline,Australian Shepherds
+D00797,B,champion,P025,Mr Jon R Cole,Salukis
+D00375,B,class,P025,Ms Pamela Wilson,Cavalier King Charles Spaniels
+D00085,B,champion,P025,Mrs Pamela B Peat,Chinese Cresteds
+D01015,B,champion,P025,Dana P Cline,Poodles (Toy)
+D00358,B,champion,P025,Ms Pamela Wilson,Russian Toys
+D00939,D,champion,P025,Dana P Cline,Australian Shepherds
+D00912,B,class,P025,Dana P Cline,Beaucerons
+D00919,B,champion,P025,Dana P Cline,Beaucerons
+D00593,B,champion,P025,Ms Pamela Bruce,Cardigan Welsh Corgis
+D00602,B,class,P025,Ms Pamela Bruce,Collies (Rough)
+D00128,D,champion,P025,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00579,D,champion,P025,Ms Pamela Bruce,Swedish Vallhunds
+D01100,D,class,P026,Mr David J Peat,Nederlandse Kooikerhondjes
+D00742,D,champion,P026,Ms Pamela S Lambie,Retrievers (Golden)
+D00661,D,class,P026,Ms Pamela S Lambie,Retrievers (Labrador)
+D00670,B,class,P026,Ms Pamela S Lambie,Retrievers (Labrador)
+D00315,D,class,P026,Ms Britt E Jung,Spaniels (Clumber)
+D00321,B,class,P026,Ms Britt E Jung,Spaniels (English Springer)
+D00004,D,class,P026,Mrs Pamela B Peat,Whippets
+D00055,B,class,P026,Mrs Pamela B Peat,Chihuahuas (Long Coat)
+D00083,B,champion,P026-A1,Mrs Pamela B Peat,Chinese Cresteds
+D00263,B,champion,P026-A1,Mrs Nancy D Simmons,Poodles (Standard)
+D00937,B,class,P026-A1,Dana P Cline,Australian Shepherds
+D00920,B,champion,P026-A1,Dana P Cline,Beaucerons
+D01122,D,champion,P026-A1,Ms Pamela Bruce,German Shepherd Dogs
+D00226,D,class,P026-A1,Mrs Nancy D Simmons,Miniature American Shepherds
+D00566,B,class,P026-A1,Ms Pamela Bruce,Pembroke Welsh Corgis
+D00129,D,champion,P026-A1,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00100,B,champion,P027,Mrs Patricia V Trotter,Miniature Bull Terriers
+D00181,B,champion,P027,Mrs Nancy D Simmons,Boston Terriers
+D00184,B,champion,P027,Mrs Nancy D Simmons,Boston Terriers
+D00537,B,champion,P027,Ms Pamela Bruce,Chinese Shar-Pei
+D00538,B,champion,P027,Ms Pamela Bruce,Chinese Shar-Pei
+D00713,D,class,P028,Ms Pamela S Lambie,Retrievers (Golden)
+D00017,B,champion,P028,Mrs Pamela B Peat,Whippets
+D00045,B,champion,P028,Mrs Pamela B Peat,Italian Greyhounds
+D00409,B,class,P028,Ms Pamela Wilson,Papillons
+D00391,D,champion,P028,Ms Pamela Wilson,American Eskimo Dogs
+D00088,B,class,P028,Mrs Patricia V Trotter,Dalmatians
+D00195,B,class,P028,Mrs Nancy D Simmons,French Bulldogs
+D00204,D,champion,P028,Mrs Nancy D Simmons,French Bulldogs
+D00208,B,champion,P028,Mrs Nancy D Simmons,French Bulldogs
+D00271,B,champion,P028,Mrs Nancy D Simmons,Keeshonden
+D00262,B,champion,P028-A1,Mrs Nancy D Simmons,Poodles (Standard)
+D00994,D,champion,P028-A1,Dana P Cline,Shiba Inu
+D00980,B,champion,P028-A1,Dana P Cline,Tibetan Spaniels
+D00283,D,champion,P028-A1,Mrs Nancy D Simmons,Australian Cattle Dogs
+D00944,B,champion,P028-A1,Dana P Cline,Australian Shepherds
+D00917,D,champion,P028-A1,Dana P Cline,Beaucerons
+D00780,B,class,P028-A1,Mr Jon R Cole,Border Collies
+D00785,B,champion,P028-A1,Mr Jon R Cole,Border Collies
+D00586,B,class,P028-A1,Ms Pamela Bruce,Cardigan Welsh Corgis
+D00591,D,champion,P028-A1,Ms Pamela Bruce,Cardigan Welsh Corgis
+D00594,B,champion,P028-A1,Ms Pamela Bruce,Cardigan Welsh Corgis
+D00595,D,class,P028-A2,Ms Pamela Bruce,Collies (Rough)
+D00232,B,class,P028-A2,Mrs Nancy D Simmons,Miniature American Shepherds
+D00235,D,champion,P028-A2,Mrs Nancy D Simmons,Miniature American Shepherds
+D00237,B,champion,P028-A2,Mrs Nancy D Simmons,Miniature American Shepherds
+D00110,D,class,P028-A2,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00113,B,class,P028-A2,Mrs Patricia V Trotter,Shetland Sheepdogs
+D00127,D,champion,P028-A2,Mrs Patricia V Trotter,Shetland Sheepdogs

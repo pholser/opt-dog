@@ -209,7 +209,7 @@ without published times.
 $$y_{ur} = 1,\; r \in R_G \;\Rightarrow\; e_u + \sigma \le F.$$
 
 *Why:* groups need the ring. When two rings are used, **both** must be clear before the first
-group (U). That is stricter than 2 of the 16 published days, where breed judging continued in
+group (U). That is stricter than 2 of the 21 published days, where breed judging continued in
 the second group ring after groups began (E).
 
 **Two groups' breeds done first (H13).** With binary $z_g$ for "all of $g$'s breeds are done":
@@ -224,7 +224,7 @@ before group judging is scheduled to begin." Which two is the solver's choice.
 
 $$F \ge \ell_j + \lambda \qquad \forall j \in J^L.$$
 
-*Why:* this is not an AKC rule. It holds on all 16 published days (E), and the user made it hard
+*Why:* this is not an AKC rule. It holds on all 21 published days (E), and the user made it hard
 (U). It can be switched off (`groups_after_all_lunches`).
 
 **Pinned blocks (H11).** A pinned block keeps its ring, start and events.
@@ -290,14 +290,16 @@ exhibitor is busy for the whole event if they show a class dog, and only for Bes
 show only champions:
 
 $$\text{busy}_x(u) = [\, s_u + o^{\text{lo}}_{xu},\; s_u + o^{\text{hi}}_{xu} \,), \qquad
-o^{\text{lo}}_{xu} = \begin{cases} 0 & \text{a class dog} \\ \rho_{j(u)} \cdot (\text{dogs judged before BOB}) & \text{champions only} \end{cases}, \quad
+o^{\text{lo}}_{xu} = \begin{cases} 0 & \text{a class dog} \\
+\rho_{j(u)} \cdot (\text{dogs judged before BOB}) & \text{champions only} \end{cases}, \quad
 o^{\text{hi}}_{xu} = d_u.$$
 
 If $x$ shows several dogs in $u$, their windows merge into one, from the earliest start to the
 latest end. For each pair of events $u \ne v$ in which $x$ shows, the cost is the overlap of the two windows,
 with one widened by the travel margin when the rings differ:
 
-$$\omega_x(u,v) = \max\Bigl(0,\; \min(\mathrm{hi}_u + \mu,\, \mathrm{hi}_v) - \max(\mathrm{lo}_u - \mu,\, \mathrm{lo}_v)\Bigr), \qquad
+$$\omega_x(u,v) = \max\Bigl(0,\;
+\min(\mathrm{hi}_u + \mu,\, \mathrm{hi}_v) - \max(\mathrm{lo}_u - \mu,\, \mathrm{lo}_v)\Bigr), \qquad
 \mu = m_X \cdot [\mathrm{ring}(u) \ne \mathrm{ring}(v)],$$
 
 $$S_1 = \sum_{x \in X^{\ast}} \; \sum_{\{u, v\}} \omega_x(u, v) \quad \text{(minutes)}.$$
@@ -346,7 +348,8 @@ optimal only when the solver says so.
 The originally decided form was a weighted sum (U), and the validator still reports one
 (`ValidationResult.objective`):
 
-$$1 \cdot (\Phi - T_0) + 1 \cdot S_1 + 10\,S_2^{\text{off}} + 2\,(S_2^{\text{all}} - S_2^{\text{off}}) + 5\,S_3 + 2\,S_4 + 0.5\,S_5 + 2\,S_8 + 2\,S_9 + 2\,S_{10} + 0.5\,\lvert\mathcal{B}\rvert,$$
+$$1 \cdot (\Phi - T_0) + 1 \cdot S_1 + 10\,S_2^{\text{off}} + 2\,(S_2^{\text{all}} - S_2^{\text{off}}) + 5\,S_3
++ 2\,S_4 + 0.5\,S_5 + 2\,S_8 + 2\,S_9 + 2\,S_{10} + 0.5\,\lvert\mathcal{B}\rvert,$$
 
 in minutes where the cost is a time, with $S_1$ only for registered exhibitors and
 $\lvert\mathcal{B}\rvert$ the number of blocks. Its S2, S3, S9, S10 and block-count terms and
@@ -404,9 +407,10 @@ valid program can beat:
 Neither bound uses the closing time $T_{\text{end}}$: it limits how late a program may finish,
 not how early, so the bounds stay valid with or without it.
 
-Step 3c's finish is within 0–10 minutes of the lower bound on every one of the 16 published
-days (mean 3; SOLUTION.md §4), and proven optimal for the restricted problem on 15 of them. The gap measures both the restriction of section 7 and the bound's own
-weakness, so the restricted problem is not losing much.
+Step 3c's finish is within 0–13 minutes of the lower bound on every one of the 21 published
+days (mean 3; SOLUTION.md §4), and proven optimal for the restricted problem on 20 of them. The
+gap measures both the restriction of section 7 and the bound's own weakness, so the restricted
+problem is not losing much.
 
 ## 9. Modeling choices and why
 
@@ -433,8 +437,8 @@ published days the modeled groups and BIS take 5–7½ hours, so modeled end tim
 ones and are not a calibration target (U). Two group rings act as one (U).
 
 **Strict where humans bend.** H9 (both group rings clear) and H14 (groups after every lunch) are
-hard even though humans bend H9 on 2 of 16 days, because the user decided so (U). The final
-segment rule (AKC: at most 50 dogs) is a soft cost (S8), because humans exceed it on 4 of 16 days
+hard even though humans bend H9 on 2 of 21 days, because the user decided so (U). The final
+segment rule (AKC: at most 50 dogs) is a soft cost (S8), because humans exceed it on 6 of 21 days
 and the user chose to follow practice (U, E).
 
 **The lunch window is hard.** A lunch must start in the window because the window reflects when

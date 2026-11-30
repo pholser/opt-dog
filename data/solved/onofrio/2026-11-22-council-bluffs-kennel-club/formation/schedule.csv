@@ -1,0 +1,123 @@
+ring,judge,block_start,position,event,breed,group
+1,Mr Fred Hyer,08:30,0,Akitas,Akita,Working
+1,Mr Fred Hyer,08:30,1,Bernese Mountain Dogs,Bernese Mountain Dog,Working
+1,Mr Fred Hyer,08:45,0,Boxers,Boxer,Working
+1,Mr Fred Hyer,09:45,0,Bullmastiffs,Bullmastiff,Working
+1,Mr Fred Hyer,09:45,1,Cane Corso,Cane Corso,Working
+1,Mr Fred Hyer,09:45,2,Doberman Pinschers,Doberman Pinscher,Working
+1,Mr Fred Hyer,09:45,3,Dogues de Bordeaux,Dogue de Bordeaux,Working
+1,Mr Fred Hyer,09:45,4,German Pinschers,German Pinscher,Working
+1,Mr Fred Hyer,09:45,5,Great Danes,Great Dane,Working
+1,Mr Fred Hyer,10:35,0,Neapolitan Mastiffs,Neapolitan Mastiff,Working
+1,Mr Fred Hyer,10:35,1,Portuguese Water Dogs,Portuguese Water Dog,Working
+1,Mr Fred Hyer,10:35,2,Rottweilers,Rottweiler,Working
+1,Mr Fred Hyer,11:25,0,Saint Bernards,Saint Bernard,Working
+1,Mr Fred Hyer,11:25,1,Siberian Huskies,Siberian Husky,Working
+1,Mr Fred Hyer,11:25,2,Danish-Swedish Farmdogs,Danish-Swedish Farmdog,Working
+1,Mr Fred Hyer,11:25,3,Whippets,Whippet,Hound
+1,Mr Fred Hyer,11:25,4,Basset Hounds,Basset Hound,Hound
+2,Ms Lee Whittier,10:55,0,Afghan Hounds,Afghan Hound,Hound
+2,Ms Lee Whittier,10:55,1,Salukis,Saluki,Hound
+2,Ms Lee Whittier,12:10,0,Miniature Bull Terriers,Miniature Bull Terrier,Terrier
+2,Ms Lee Whittier,12:10,1,Soft Coated Wheaten Terriers,Soft Coated Wheaten Terrier,Terrier
+2,Ms Lee Whittier,12:10,2,Manchester Terriers (Standard),Manchester Terrier (Standard),Terrier
+2,Ms Lee Whittier,12:10,3,Norwich Terriers,Norwich Terrier,Terrier
+2,Ms Lee Whittier,12:10,4,Parson Russell Terriers,Parson Russell Terrier,Terrier
+2,Ms Lee Whittier,12:10,5,Rat Terriers,Rat Terrier,Terrier
+2,Ms Lee Whittier,12:10,6,Russell Terriers,Russell Terrier,Terrier
+2,Ms Lee Whittier,12:10,7,Scottish Terriers,Scottish Terrier,Terrier
+2,Ms Lee Whittier,12:10,8,Teddy Roosevelt Terriers,Teddy Roosevelt Terrier,Terrier
+2,Ms Lee Whittier,13:10,0,Dalmatians,Dalmatian,Non-Sporting
+2,Ms Lee Whittier,13:10,1,Bulldogs,Bulldog,Non-Sporting
+2,Ms Lee Whittier,13:10,2,Chinese Shar-Pei,Chinese Shar-Pei,Non-Sporting
+2,Ms Lee Whittier,13:10,3,Chow Chows,Chow Chow,Non-Sporting
+2,Ms Lee Whittier,13:10,4,Keeshonden,Keeshond,Non-Sporting
+2,Ms Lee Whittier,13:10,5,Boston Terriers,Boston Terrier,Non-Sporting
+2,Ms Lee Whittier,14:10,0,French Bulldogs,French Bulldog,Non-Sporting
+2,Ms Lee Whittier,14:10,1,Lhasa Apsos,Lhasa Apso,Non-Sporting
+2,Ms Lee Whittier,14:10,2,Shiba Inu,Shiba Inu,Non-Sporting
+2,Ms Lee Whittier,14:10,3,Tibetan Spaniels,Tibetan Spaniel,Non-Sporting
+2,Ms Lee Whittier,14:10,4,Tibetan Terriers,Tibetan Terrier,Non-Sporting
+4,Mr Robert J Shreve,08:35,0,Bracchi Italiani,Bracco Italiano,Sporting
+4,Mr Robert J Shreve,08:35,1,Setters (English),English Setter,Sporting
+4,Mr Robert J Shreve,08:35,2,Spaniels (Field),Field Spaniel,Sporting
+4,Mr Robert J Shreve,08:35,3,Pointers (German Shorthaired),German Shorthaired Pointer,Sporting
+4,Mr Robert J Shreve,09:25,0,Setters (Irish),Irish Setter,Sporting
+4,Mr Robert J Shreve,09:25,1,Retrievers (Labrador),Labrador Retriever,Sporting
+4,Mr Robert J Shreve,10:05,0,Retrievers (Nova Scotia Duck Tolling),Nova Scotia Duck Tolling Retriever,Sporting
+4,Mr Robert J Shreve,10:05,1,Pointers,Pointer,Sporting
+4,Mr Robert J Shreve,10:05,2,Vizslas,Vizsla,Sporting
+4,Mr Robert J Shreve,10:05,3,Weimaraners,Weimaraner,Sporting
+4,Mr Robert J Shreve,10:05,4,Wirehaired Pointing Griffons,Wirehaired Pointing Griffon,Sporting
+4,Mr Robert J Shreve,10:05,5,Spaniels (Clumber),Clumber Spaniel,Sporting
+4,Mr Robert J Shreve,10:05,6,Spaniels (English Springer),English Springer Spaniel,Sporting
+4,Mr Robert J Shreve,10:05,7,Spaniels (Sussex),Sussex Spaniel,Sporting
+4,Mr Robert J Shreve,10:05,8,Spaniels (English Cocker),English Cocker Spaniel,Sporting
+4,Mr Robert J Shreve,11:45,0,Australian Cattle Dogs,Australian Cattle Dog,Herding
+4,Mr Robert J Shreve,11:45,1,Australian Shepherds,Australian Shepherd,Herding
+4,Mr Robert J Shreve,11:45,2,Belgian Sheepdogs,Belgian Sheepdog,Herding
+4,Mr Robert J Shreve,11:45,3,Berger Picards,Berger Picard,Herding
+4,Mr Robert J Shreve,13:00,0,Border Collies,Border Collie,Herding
+4,Mr Robert J Shreve,13:00,1,Bouviers des Flandres,Bouvier des Flandres,Herding
+4,Mr Robert J Shreve,13:00,2,Collies (Rough),Collie (Rough),Herding
+4,Mr Robert J Shreve,14:00,0,Collies (Smooth),Collie (Smooth),Herding
+4,Mr Robert J Shreve,14:00,1,German Shepherd Dogs,German Shepherd Dog,Herding
+4,Mr Robert J Shreve,14:50,0,Cardigan Welsh Corgis,Cardigan Welsh Corgi,Herding
+4,Mr Robert J Shreve,14:50,1,Lancashire Heelers,Lancashire Heeler,Herding
+5,Mrs Nancy J Eilks,11:50,0,Brittanys,Brittany,Sporting
+5,Mrs Nancy J Eilks,11:50,1,Retrievers (Chesapeake Bay),Chesapeake Bay Retriever,Sporting
+5,Mrs Nancy J Eilks,12:40,0,Retrievers (Golden),Golden Retriever,Sporting
+5,Mrs Nancy J Eilks,13:50,0,Spaniels (Cocker) Ascob,Cocker Spaniel (ASCOB),Sporting
+5,Mrs Nancy J Eilks,13:50,1,Spaniels (Cocker) Black,Cocker Spaniel (Black),Sporting
+5,Mrs Nancy J Eilks,13:50,2,Spaniels (Cocker) Parti-Color,Cocker Spaniel (Parti-Color),Sporting
+5,Mrs Nancy J Eilks,13:50,3,Miniature American Shepherds,Miniature American Shepherd,Herding
+5,Mrs Nancy J Eilks,14:55,0,Pembroke Welsh Corgis,Pembroke Welsh Corgi,Herding
+5,Mrs Nancy J Eilks,15:40,0,Shetland Sheepdogs,Shetland Sheepdog,Herding
+6,Ms Christine Erickson,08:30,0,American Foxhounds,American Foxhound,Hound
+6,Ms Christine Erickson,08:30,1,Azawakhs,Azawakh,Hound
+6,Ms Christine Erickson,08:30,2,Basset Fauve de Bretagnes,Basset Fauve de Bretagne,Hound
+6,Ms Christine Erickson,08:30,3,Black & Tan Coonhounds,Black and Tan Coonhound,Hound
+6,Ms Christine Erickson,08:30,4,Bloodhounds,Bloodhound,Hound
+6,Ms Christine Erickson,08:30,5,Borzois,Borzoi,Hound
+6,Ms Christine Erickson,08:30,6,Greyhounds,Greyhound,Hound
+6,Ms Christine Erickson,09:20,0,Irish Wolfhounds,Irish Wolfhound,Hound
+6,Ms Christine Erickson,09:20,1,Norwegian Elkhounds,Norwegian Elkhound,Hound
+6,Ms Christine Erickson,09:20,2,Rhodesian Ridgebacks,Rhodesian Ridgeback,Hound
+6,Ms Christine Erickson,10:20,0,Scottish Deerhounds,Scottish Deerhound,Hound
+6,Ms Christine Erickson,10:20,1,Beagles (15 Inch),Beagle (15 Inch),Hound
+6,Ms Christine Erickson,10:20,2,Dachshunds (Longhaired),Dachshund (Longhaired),Hound
+6,Ms Christine Erickson,10:20,3,Dachshunds (Smooth),Dachshund (Smooth),Hound
+6,Ms Christine Erickson,10:20,4,Dachshunds (Wirehaired),Dachshund (Wirehaired),Hound
+6,Ms Christine Erickson,10:20,5,Portuguese Podengo Pequenos,Portuguese Podengo Pequeno,Hound
+6,Ms Christine Erickson,10:20,6,Airedale Terriers,Airedale Terrier,Terrier
+6,Ms Christine Erickson,10:20,7,Bull Terriers (White),Bull Terrier (White),Terrier
+6,Ms Christine Erickson,10:20,8,Irish Terriers,Irish Terrier,Terrier
+6,Ms Christine Erickson,10:20,9,Kerry Blue Terriers,Kerry Blue Terrier,Terrier
+6,Ms Christine Erickson,11:25,0,American Hairless Terriers,American Hairless Terrier,Terrier
+6,Ms Christine Erickson,11:25,1,Australian Terriers,Australian Terrier,Terrier
+6,Ms Christine Erickson,11:25,2,Bedlington Terriers,Bedlington Terrier,Terrier
+6,Ms Christine Erickson,11:25,3,Border Terriers,Border Terrier,Terrier
+6,Ms Christine Erickson,11:25,4,Glen of Imaal Terriers,Glen of Imaal Terrier,Terrier
+6,Ms Christine Erickson,11:25,5,Poodles (Toy),Poodle (Toy),Toy
+6,Ms Christine Erickson,12:05,0,Poodles (Standard),Poodle (Standard),Non-Sporting
+6,Ms Christine Erickson,12:05,1,Poodles (Miniature),Poodle (Miniature),Non-Sporting
+7,Mr Bill Lee,08:30,0,Affenpinschers,Affenpinscher,Toy
+7,Mr Bill Lee,08:30,1,Biewer Terriers,Biewer Terrier,Toy
+7,Mr Bill Lee,08:30,2,Brussels Griffons,Brussels Griffon,Toy
+7,Mr Bill Lee,08:30,3,Cavalier King Charles Spaniels,Cavalier King Charles Spaniel,Toy
+7,Mr Bill Lee,08:30,4,Chihuahuas (Long Coat),Chihuahua (Long Coat),Toy
+7,Mr Bill Lee,09:35,0,Chihuahuas (Smooth Coat),Chihuahua (Smooth Coat),Toy
+7,Mr Bill Lee,09:35,1,Chinese Cresteds,Chinese Crested,Toy
+7,Mr Bill Lee,09:35,2,English Toy Spaniels (B & P C),English Toy Spaniel (B&PC),Toy
+7,Mr Bill Lee,09:35,3,English Toy Spaniels (K C & R),English Toy Spaniel (KC&R),Toy
+7,Mr Bill Lee,10:40,0,Havanese,Havanese,Toy
+7,Mr Bill Lee,10:40,1,Japanese Chin,Japanese Chin,Toy
+7,Mr Bill Lee,10:40,2,Maltese,Maltese,Toy
+7,Mr Bill Lee,10:40,3,Miniature Pinschers,Miniature Pinscher,Toy
+7,Mr Bill Lee,10:40,4,Papillons,Papillon,Toy
+7,Mr Bill Lee,11:40,0,Pekingese,Pekingese,Toy
+7,Mr Bill Lee,11:40,1,Pomeranians,Pomeranian,Toy
+7,Mr Bill Lee,12:35,0,Pugs,Pug,Toy
+7,Mr Bill Lee,12:35,1,Russian Toys,Russian Toy,Toy
+7,Mr Bill Lee,12:35,2,Toy Fox Terriers,Toy Fox Terrier,Toy
+7,Mr Bill Lee,12:35,3,Yorkshire Terriers,Yorkshire Terrier,Toy
