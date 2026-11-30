@@ -62,12 +62,12 @@ RE_OTHER_TITLE = re.compile(r"BEGINNER PUPPY")  # an uppercase title, not the co
 RE_GROUPS_TABLE = re.compile(r"\b(Variety|NOHS)\b|^RINGS?$|^RINGS? [A-Z]+ & |Groups and Best in Show|\.{5}|^JUDGES$")
 RE_HOURS = re.compile(r"show hours:?\s*([\d:]+\s*[AP]\.?M\.?)\s*to\s*([\d:]+\s*[AP]\.?M\.?)", re.I)
 RE_STARTS = re.compile(r"JUDGING OF BREED CLASSES STARTS AT\s+([\d:]+\s*[AP]\.?M\.?)", re.I)
-RE_TOTALS = re.compile(r"There are (\d+) dogs entered in this show with a total entry of (\d+) in (\d+) different breeds")
+RE_TOTALS = re.compile(
+    r"There are (\d+) dogs entered in this show with a total entry of (\d+) in (\d+) different breeds"
+)
 RE_INDEX_ROW = re.compile(r"(\d+)\s+(\D.*?)\s+(\d{1,2})\s+(\d{1,2}):(\d{2})(?=\s|$)")
 RE_GROUP_ROW = re.compile(r"^\*?([A-Z][A-Z-]*) GROUP\s*\.+\s*(.+)$")
 RE_BIS_ROW = re.compile(r"^BEST IN SHOW\s*\.+\s*(.+)$")
-
-
 
 
 class RauParser:
@@ -84,8 +84,19 @@ class RauParser:
         blocks, breaks, subtotals, starred = self._scan(extract_columns(pdf_path), report)
         index = _parse_index(pages)
         groups = _parse_groups(pages)
-        pd = self._build(pdf_path, show_name or "Unknown show", day_name, cover, pages, blocks, breaks,
-                         subtotals, starred, groups, report)
+        pd = self._build(
+            pdf_path,
+            show_name or "Unknown show",
+            day_name,
+            cover,
+            pages,
+            blocks,
+            breaks,
+            subtotals,
+            starred,
+            groups,
+            report,
+        )
         if index:
             cross_check_index(report, blocks, index)
         else:
@@ -186,24 +197,49 @@ class RauParser:
 
     # ---------------------------------------------------------------- domain objects
 
-    def _build(self, pdf_path, show_name, day_name, cover, pages, blocks, breaks_raw, subtotals, starred,
-               groups, report: ParseReport) -> ParsedDay:
+    def _build(
+        self,
+        pdf_path,
+        show_name,
+        day_name,
+        cover,
+        pages,
+        blocks,
+        breaks_raw,
+        subtotals,
+        starred,
+        groups,
+        report: ParseReport,
+    ) -> ParsedDay:
         closing = None
         if m := RE_HOURS.search(cover):
             closing = clock(m.group(2))
         # The breakdown gives regular classes and BOB; the non-regular classes are listed below it
         # (``Veteran Dog``).
-        pd = assemble(pdf_path, show_name, day_name, blocks, breaks_raw, groups, closing, self.catalog, report,
-                      breakdown_check="breakdown and non-regular classes")
+        pd = assemble(
+            pdf_path,
+            show_name,
+            day_name,
+            blocks,
+            breaks_raw,
+            groups,
+            closing,
+            self.catalog,
+            report,
+            breakdown_check="breakdown and non-regular classes",
+        )
         other_competitions = sum(len(rb.events) for rb in blocks if not rb.all_breed)
         not_breed = sum(1 for rb in blocks if rb.all_breed for e in rb.events if not e.breed)
         if other_competitions:
             report.not_kept.append(f"{other_competitions} events of other competitions on the program (Beginner Puppy)")
         if not_breed:
-            report.not_kept.append(f"{not_breed} events of the all-breed show that are not breed judging "
-                                   "(sweepstakes, Junior Showmanship)")
+            report.not_kept.append(
+                f"{not_breed} events of the all-breed show that are not breed judging (sweepstakes, Junior Showmanship)"
+            )
         if starred:
-            report.notes.append(f"{starred} breeds marked '*', which the program does not explain; judged at the judge's usual pace")
+            report.notes.append(
+                f"{starred} breeds marked '*', which the program does not explain; judged at the judge's usual pace"
+            )
 
         # checks against the program's own figures
         # a judge's "Total Dogs" covers their whole day, wherever it falls in the listing order
@@ -217,12 +253,19 @@ class RauParser:
         cover_text = "\n".join(pages[:3])
         if m := RE_STARTS.search(cover_text):
             stated_start = clock(m.group(1))
-            report.checks.append(("breed judging start, minutes after midnight", round(stated_start.minutes) if stated_start else -1,
-                                  round(show.start.minutes)))
+            report.checks.append(
+                (
+                    "breed judging start, minutes after midnight",
+                    round(stated_start.minutes) if stated_start else -1,
+                    round(show.start.minutes),
+                )
+            )
         if m := RE_TOTALS.search(" ".join(cover_text.split())):
             report.checks.append(("breeds or varieties", int(m.group(3)), len(show.events)))
-            report.notes.append(f"program states {m.group(1)} dogs and a total entry of {m.group(2)}; "
-                                f"breed entries parsed: {sum(e.entries for e in show.events)}")
+            report.notes.append(
+                f"program states {m.group(1)} dogs and a total entry of {m.group(2)}; "
+                f"breed entries parsed: {sum(e.entries for e in show.events)}"
+            )
         if m := RE_HOURS.search(cover):
             report.notes.append(f"show hours {m.group(1)} to {m.group(2)}: the closing time")
         else:
@@ -263,7 +306,7 @@ def _parse_groups(pages: list[str]) -> GroupsTable | None:
             ring_line = next((x for x in reversed(lines[:i]) if re.match(r"^RINGS? ", x)), "")
             numbers = [NUMBER_WORDS[w] for w in re.findall(r"[A-Z]+", ring_line) if w in NUMBER_WORDS]
             info = GroupsTable(tuple(numbers), clock(m.group(1)))
-            for row in lines[i + 1:]:
+            for row in lines[i + 1 :]:
                 if row.startswith("_") or "NOHS" in row:
                     break
                 if gm := RE_GROUP_ROW.match(row):

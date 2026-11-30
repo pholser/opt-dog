@@ -15,10 +15,25 @@ RAW = Path(__file__).resolve().parents[1] / "data" / "raw" / "rau"
 # Mismatches traced to the programs themselves: their figures disagree with each other.
 KNOWN_SOURCE_ERRORS = {
     # a breakdown plus its "Veteran" lines comes to one more than the printed entries
-    *(("Twin-Brooks-2024-JP-Mon.pdf", f"breakdown and non-regular classes {b}")
-      for b in ("Doberman Pinschers", "Newfoundlands", "Bulldogs", "Dalmatians", "Schipperkes", "Dachshunds (Longhaired)")),
-    ("KC-Anne-Arundel-Carroll-KC-2024-JP-Fri.pdf", "breakdown and non-regular classes Keeshonden"),  # 1-6-(2-1) for 9 dogs
-    ("KC-Anne-Arundel-Carroll-KC-2024-JP-Fri.pdf", "Mrs. Betty Nelson Pollock total dogs"),  # 37 printed; her listings add to 74
+    *(
+        ("Twin-Brooks-2024-JP-Mon.pdf", f"breakdown and non-regular classes {b}")
+        for b in (
+            "Doberman Pinschers",
+            "Newfoundlands",
+            "Bulldogs",
+            "Dalmatians",
+            "Schipperkes",
+            "Dachshunds (Longhaired)",
+        )
+    ),
+    (
+        "KC-Anne-Arundel-Carroll-KC-2024-JP-Fri.pdf",
+        "breakdown and non-regular classes Keeshonden",
+    ),  # 1-6-(2-1) for 9 dogs
+    (
+        "KC-Anne-Arundel-Carroll-KC-2024-JP-Fri.pdf",
+        "Mrs. Betty Nelson Pollock total dogs",
+    ),  # 37 printed; her listings add to 74
     # the index gives Bernese at 10:00, when that ring's sweepstakes start; breed judging is at 10:30
     ("KC-Anne-Arundel-Carroll-KC-2024-JP-Fri.pdf", "breed index rows (breeds) matching listings"),
 }
@@ -35,10 +50,16 @@ def parsed():
     return {r["file"]: parser.parse(RAW / r["file"])[0] for r in _manifest()}
 
 
-@pytest.mark.parametrize("text, expected", [
-    ("6:30 PM", TimeOfDay.at(18, 30)), ("1:00 P.M.", TimeOfDay.at(13)), ("10:30 A.M.", TimeOfDay.at(10, 30)),
-    ("12:00 NOON", TimeOfDay.at(12)), ("LUNCH", None),
-])
+@pytest.mark.parametrize(
+    "text, expected",
+    [
+        ("6:30 PM", TimeOfDay.at(18, 30)),
+        ("1:00 P.M.", TimeOfDay.at(13)),
+        ("10:30 A.M.", TimeOfDay.at(10, 30)),
+        ("12:00 NOON", TimeOfDay.at(12)),
+        ("LUNCH", None),
+    ],
+)
 def test_clock(text, expected):
     assert clock(text) == expected
 
@@ -54,8 +75,11 @@ def test_the_programs_own_figures_agree_with_the_parse(parsed, row):
     bad = [c for c in pd.report.failed_checks if (row["file"], c[0]) not in KNOWN_SOURCE_ERRORS]
     assert not bad, bad
     assert not pd.report.unknown_breeds
-    assert {c[0] for c in pd.report.checks} >= {"breeds or varieties", "breed index rows (breeds) matching listings",
-                                                 "breed judging start, minutes after midnight"}
+    assert {c[0] for c in pd.report.checks} >= {
+        "breeds or varieties",
+        "breed index rows (breeds) matching listings",
+        "breed judging start, minutes after midnight",
+    }
 
 
 @pytest.mark.parametrize("row", _manifest(), ids=lambda r: r["file"])
@@ -104,9 +128,13 @@ def test_csv_round_trip(parsed, tmp_path):
     p1 = read_program(tmp_path)
 
     def sig(p):
-        return sorted((sb.ring.number, sb.judge.name, sb.start, tuple((e.name, e.entries, e.counts) for e in sb.block.events))
-                      for sb in p.blocks)
+        return sorted(
+            (sb.ring.number, sb.judge.name, sb.start, tuple((e.name, e.entries, e.counts) for e in sb.block.events))
+            for sb in p.blocks
+        )
 
     assert sig(p0) == sig(p1)
     assert p1.show.closing_time == TimeOfDay.at(19)
-    assert {(b.judge.name, b.start, b.length) for b in p0.breaks} == {(b.judge.name, b.start, b.length) for b in p1.breaks}
+    assert {(b.judge.name, b.start, b.length) for b in p0.breaks} == {
+        (b.judge.name, b.start, b.length) for b in p1.breaks
+    }

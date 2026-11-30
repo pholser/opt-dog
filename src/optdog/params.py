@@ -53,7 +53,9 @@ class ShowParameters:
     # conflicts of registered exhibitors (U, 2026-11-09; trial: ×2 kept most of the gain on
     # Del Sur 5/1 and cut Palm Springs 1/4 by a quarter). 1 puts idle first; larger favors exhibitors.
     conflict_idle_budget: float = 2.0
-    final_segment_max_dogs: int = 50  # Rules: final segment ≤ 50 unless single breed; a SOFT cost here (U; humans exceed it)
+    final_segment_max_dogs: int = (
+        50  # Rules: final segment ≤ 50 unless single breed; a SOFT cost here (U; humans exceed it)
+    )
 
     # --- judge breaks (Rules Ch.7 §12)
     lunch_required_after: Duration = Duration(300)  # assignment exceeding five hours
@@ -73,12 +75,18 @@ class ShowParameters:
     # --- margins (U)
     exhibitor_travel: Duration = Duration(2)  # m_X between rings (U, adjustable)
     judge_travel: Duration = Duration(2)  # m_J between rings (U, adjustable)
-    overlap_tolerance: Duration = Duration(5)  # E: at 25/hr, human blocks overrun the next published time by median 2.4, p90 4.8 min (~2 dogs)
+    overlap_tolerance: Duration = Duration(
+        5
+    )  # E: at 25/hr, human blocks overrun the next published time by median 2.4, p90 4.8 min (~2 dogs)
 
     # --- groups (Show Manual §6)
     group_ring_setup: Duration = Duration.ZERO  # buffer between last breed in group ring(s) and first group
-    groups_complete_before_start: int = 2  # H13, Show Manual §6: "breed judging in at least two groups ... complete before group judging is scheduled to begin"
-    groups_after_all_lunches: bool = True  # H14 (U): first group after every judge's lunch ends. E: true on all 11 parsed days
+    # H13, Show Manual §6: "breed judging in at least two groups ... complete before group judging is
+    # scheduled to begin"
+    groups_complete_before_start: int = 2
+    groups_after_all_lunches: bool = (
+        True  # H14 (U): first group after every judge's lunch ends. E: true on all 11 parsed days
+    )
 
     # --- limits (Rules Ch.7 §13)
     judge_daily_limit: int = 175

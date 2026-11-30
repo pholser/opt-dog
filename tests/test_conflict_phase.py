@@ -32,8 +32,17 @@ def ev(breed, judge, n):
 
 
 def show_of(events, judges, rings=3):
-    return Show("T", "2026-01-01", list(judges), events, [Ring(i + 1) for i in range(rings)],
-                group_judges={g: G for g in VARIETY_GROUPS}, bis_judge=G, group_rings=(Ring(1),), start=TimeOfDay(480))
+    return Show(
+        "T",
+        "2026-01-01",
+        list(judges),
+        events,
+        [Ring(i + 1) for i in range(rings)],
+        group_judges={g: G for g in VARIETY_GROUPS},
+        bis_judge=G,
+        group_rings=(Ring(1),),
+        start=TimeOfDay(480),
+    )
 
 
 def enter(show, exhibitor, *events, status=EntryStatus.CLASS):
@@ -88,8 +97,11 @@ def test_pairs_merge_an_exhibitors_dogs_and_count_exhibitors():
     entries = []
     for x in ("X", "Y"):
         e = Exhibitor(x, registered=True)
-        entries += [Entry(f"{x}1", pug, e, EntryStatus.CLASS), Entry(f"{x}2", pug, e, EntryStatus.CHAMPION),
-                    Entry(f"{x}3", boxer, e, EntryStatus.CHAMPION)]
+        entries += [
+            Entry(f"{x}1", pug, e, EntryStatus.CLASS),
+            Entry(f"{x}2", pug, e, EntryStatus.CHAMPION),
+            Entry(f"{x}3", boxer, e, EntryStatus.CHAMPION),
+        ]
     pairs = registered_window_pairs(entries)
     assert len(pairs) == 1
     a, b, oa, ob, n = pairs[0]

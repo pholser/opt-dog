@@ -19,7 +19,7 @@ where = ["src"]
 testpaths = ["tests"]
 
 [tool.ruff]
-line-length = 120
+line-length = 120  # for `ruff format` and the E501 check
 target-version = "py312"
 src = ["src", "tests"]
 
@@ -34,7 +34,6 @@ select = [
     "RUF",      # ruff's own
 ]
 ignore = [
-    "E501",     # line length: left to the formatter, which the code has not adopted
     "E731",     # a named lambda is fine for a one-line key or default
     "E741",     # `I = re.I` in the parsers
     "B905",     # zip(strict=): `zip(seq, seq[1:])` pairs neighbours on purpose

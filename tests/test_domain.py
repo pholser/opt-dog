@@ -35,9 +35,16 @@ def test_group_and_bis_durations():
         _event("Whippet", breed_judge, 20),
         _event("Peruvian Inca Orchid", breed_judge, 2),  # Miscellaneous: no group
     ]
-    show = Show("Test KC", "2026-01-01", [breed_judge], events, [], start=EIGHT,
-                group_judges={Group.SPORTING: sporting_judge, Group.HOUND: hound_judge},
-                bis_judge=bis_judge)
+    show = Show(
+        "Test KC",
+        "2026-01-01",
+        [breed_judge],
+        events,
+        [],
+        start=EIGHT,
+        group_judges={Group.SPORTING: sporting_judge, Group.HOUND: hound_judge},
+        bis_judge=bis_judge,
+    )
 
     assert show.group_entrants(Group.SPORTING) == 4
     assert show.group_duration(Group.SPORTING) == Duration(4 * 3.0)

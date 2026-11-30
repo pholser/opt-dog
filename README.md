@@ -143,6 +143,7 @@ tests/          pytest suite
 .venv/bin/python -m pytest     # about six minutes; the solver tests dominate
 .venv/bin/mypy                 # type-check src/optdog
 .venv/bin/ruff check           # lint Python
+.venv/bin/ruff format          # format Python (120 columns)
 npm install && npm run lint:md # lint Markdown (markdownlint-cli2; needs Node.js)
 ```
 

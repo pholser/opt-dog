@@ -93,23 +93,31 @@ def write_program(program: JudgingProgram, out_dir: str | Path, source: str = ""
         rows.writeheader()
         for sb in sorted(program.blocks, key=lambda b: (b.ring.number, b.start)):
             for pos, e in enumerate(sb.block.events):
-                rows.writerow({
-                    "ring": sb.ring.number,
-                    "judge": sb.judge.name,
-                    "block_start": _hhmm(sb.start),
-                    "position": pos,
-                    "event": e.name,
-                    "breed": e.breed.name if e.breed else "",
-                    "group": e.breed.group.value if e.breed and e.breed.group else "",
-                })
+                rows.writerow(
+                    {
+                        "ring": sb.ring.number,
+                        "judge": sb.judge.name,
+                        "block_start": _hhmm(sb.start),
+                        "position": pos,
+                        "event": e.name,
+                        "breed": e.breed.name if e.breed else "",
+                        "group": e.breed.group.value if e.breed and e.breed.group else "",
+                    }
+                )
     write_entries(entries_of(show), out)
 
     with open(out / "breaks.csv", "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["judge", "ring", "start", "minutes"])
         for b in sorted(program.breaks, key=lambda b: (b.start, b.judge.name)):
-            w.writerow([b.judge.name, b.ring.number if b.ring else "", _hhmm(b.start),
-                        "" if b.length is None else f"{b.length.minutes:g}"])
+            w.writerow(
+                [
+                    b.judge.name,
+                    b.ring.number if b.ring else "",
+                    _hhmm(b.start),
+                    "" if b.length is None else f"{b.length.minutes:g}",
+                ]
+            )
 
     with open(out / "groups.csv", "w", newline="") as f:
         w = csv.writer(f)
@@ -127,8 +135,11 @@ def read_program(in_dir: str | Path, catalog: BreedCatalog | None = None) -> Jud
         meta = {r["key"]: r["value"] for r in csv.DictReader(f)}
     with open(d / "judges.csv", newline="") as f:
         judges = {
-            r["name"]: Judge(r["name"], bool(int(r["permit"])),
-                             Duration(float(r["minutes_per_dog"])) if r["minutes_per_dog"] else None)
+            r["name"]: Judge(
+                r["name"],
+                bool(int(r["permit"])),
+                Duration(float(r["minutes_per_dog"])) if r["minutes_per_dog"] else None,
+            )
             for r in csv.DictReader(f)
         }
     rings: dict[int, Ring] = {}
@@ -158,8 +169,14 @@ def read_program(in_dir: str | Path, catalog: BreedCatalog | None = None) -> Jud
     breaks = []
     with open(d / "breaks.csv", newline="") as f:
         for r in csv.DictReader(f):
-            breaks.append(Break(judges[r["judge"]], ring(int(r["ring"])) if r["ring"] else None, TimeOfDay.parse(r["start"]),
-                                Duration(float(r["minutes"])) if r["minutes"] else None))
+            breaks.append(
+                Break(
+                    judges[r["judge"]],
+                    ring(int(r["ring"])) if r["ring"] else None,
+                    TimeOfDay.parse(r["start"]),
+                    Duration(float(r["minutes"])) if r["minutes"] else None,
+                )
+            )
     groups_by_value = {g.value: g for g in Group}
     order, group_judges = [], {}
     with open(d / "groups.csv", newline="") as f:

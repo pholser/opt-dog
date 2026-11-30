@@ -145,8 +145,9 @@ class MemoryDataset(ProgramSource, ProgramSink, EntrySource, EntrySink, ResultSo
 # ---------------------------------------------------------------------------- combining sources
 
 
-def published_day(programs: ProgramSource, entries: EntrySource, key: ShowKey,
-                  seed: int = 0) -> tuple[JudgingProgram, Show]:
+def published_day(
+    programs: ProgramSource, entries: EntrySource, key: ShowKey, seed: int = 0
+) -> tuple[JudgingProgram, Show]:
     """The published program, with the dogs for ``seed`` if any are on record, and its instance."""
     human = programs.program(key)
     dogs = entries.entries(key, human.show.events, seed)

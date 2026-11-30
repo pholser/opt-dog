@@ -27,8 +27,7 @@ def _short_block(sb, p: ShowParameters) -> bool:
 def _block_head(sb, pinned: set[int], ring: bool) -> str:
     where = f"{sb.ring}  " if ring else ""
     mark = "  pinned" if id(sb) in pinned else ""
-    return (f"  {where}{sb.start} – {sb.end}   "
-            f"{sb.block.entries} dogs, {sb.block.duration.minutes:.0f} min{mark}")
+    return f"  {where}{sb.start} – {sb.end}   {sb.block.entries} dogs, {sb.block.duration.minutes:.0f} min{mark}"
 
 
 def _judge_sections(program: JudgingProgram) -> dict[Judge, list[str]]:
@@ -39,8 +38,7 @@ def _judge_sections(program: JudgingProgram) -> dict[Judge, list[str]]:
         for sb in seq:
             if sb.ring not in rings:
                 rings.append(sb.ring)
-        lines = [f"{judge.name}  ({', '.join(str(r) for r in rings)}; {len(seq)} blocks; "
-                 f"done {seq[-1].end})"]
+        lines = [f"{judge.name}  ({', '.join(str(r) for r in rings)}; {len(seq)} blocks; done {seq[-1].end})"]
         items: list[tuple[TimeOfDay, int, ScheduledBlock | Break]] = [(sb.start, 1, sb) for sb in seq]
         items += [(br.start, 0, br) for br in program.breaks if br.judge == judge]  # a lunch before a block at its time
         for _, _, x in sorted(items, key=lambda t: (t[0], t[1])):
@@ -79,8 +77,7 @@ def _groups_section(program: JudgingProgram, res: ValidationResult) -> list[str]
     for s in res.timeline.groups:
         wait = f"  waits {s.wait.minutes:.0f}" if s.wait.minutes > 0.5 else ""
         lines.append(f"  {s.start!s:>8} – {s.end!s:>8}  {s.group.value}{wait}")
-    lines.append(f"  {res.timeline.bis_start!s:>8} – "
-                 f"{res.timeline.bis_end!s:>8}  Best in Show")
+    lines.append(f"  {res.timeline.bis_start!s:>8} – {res.timeline.bis_end!s:>8}  Best in Show")
     return lines
 
 
@@ -93,8 +90,11 @@ def _checks_section(res: ValidationResult) -> list[str]:
 # ----------------------------------------------------------------------------- summary
 
 
-def _summary(left: tuple[str, JudgingProgram, ValidationResult],
-             right: tuple[str, JudgingProgram, ValidationResult], p: ShowParameters) -> list[str]:
+def _summary(
+    left: tuple[str, JudgingProgram, ValidationResult],
+    right: tuple[str, JudgingProgram, ValidationResult],
+    p: ShowParameters,
+) -> list[str]:
     def row(label, a, b, fmt=lambda x: f"{x:g}", diff=True):
         da = "–" if a is None else fmt(a)
         db = "–" if b is None else fmt(b)
@@ -121,14 +121,19 @@ def _summary(left: tuple[str, JudgingProgram, ValidationResult],
     def hard(r):
         return ", ".join(sorted({v.code for v in r.violations})) or "none"
 
-    lines = [f"  {'':<34}{la[:21]:>22}{lb[:21]:>22}{'change':>10}",
-             row("judging starts", first(pa), first(pb), t, diff=False),
-             row("groups start", group_start(pa), group_start(pb), t),
-             row("planned finish (BIS end)", finish(ra), finish(rb), t),
-             f"  {'hard-constraint violations':<34}{hard(ra):>22}{hard(rb):>22}",
-             row("blocks", len(pa.blocks), len(pb.blocks)),
-             row(f"blocks under {p.short_block_dogs} dogs", sum(_short_block(sb, p) for sb in pa.blocks),
-                 sum(_short_block(sb, p) for sb in pb.blocks))]
+    lines = [
+        f"  {'':<34}{la[:21]:>22}{lb[:21]:>22}{'change':>10}",
+        row("judging starts", first(pa), first(pb), t, diff=False),
+        row("groups start", group_start(pa), group_start(pb), t),
+        row("planned finish (BIS end)", finish(ra), finish(rb), t),
+        f"  {'hard-constraint violations':<34}{hard(ra):>22}{hard(rb):>22}",
+        row("blocks", len(pa.blocks), len(pb.blocks)),
+        row(
+            f"blocks under {p.short_block_dogs} dogs",
+            sum(_short_block(sb, p) for sb in pa.blocks),
+            sum(_short_block(sb, p) for sb in pb.blocks),
+        ),
+    ]
     names = {
         "S1_conflict_min": "S1 exhibitor-conflict minutes",
         "S2_ring_changes": "S2 judge ring changes",
@@ -170,9 +175,14 @@ def _columns(a: list[str], b: list[str], width: int, gap: str = " │ ") -> list
     return [f"{x:<{width}}{gap}{y}".rstrip() for x, y in zip(a, b)]
 
 
-def render_compare(left: tuple[str, JudgingProgram], right: tuple[str, JudgingProgram],
-                   params: ShowParameters | None = None, by: str = "judge", width: int = 76,
-                   title: str | None = None) -> str:
+def render_compare(
+    left: tuple[str, JudgingProgram],
+    right: tuple[str, JudgingProgram],
+    params: ShowParameters | None = None,
+    by: str = "judge",
+    width: int = 76,
+    title: str | None = None,
+) -> str:
     """``left`` and ``right`` are (label, program) for the same show."""
     p = params or ShowParameters()
     (la, pa), (lb, pb) = left, right

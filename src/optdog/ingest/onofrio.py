@@ -88,7 +88,9 @@ RE_STATED_RALLY = re.compile(r"(\d+) dogs and (\d+) entries in Rally", I)
 RE_STATED_OPEN = re.compile(r"(\d+) dogs entered in the Open Show", I)
 RE_HOURS = re.compile(
     r"^(?:([A-Z]+DAY)(?:\s*-\s*([A-Z]+DAY))?\s+)?SHOW HOURS\s*[-:]?\s*(\d{1,2}:\d{2}\s*[ap]m)\s*(?:to|-)\s*"
-    r"(\d{1,2}:\d{2}\s*[ap]m)", I)
+    r"(\d{1,2}:\d{2}\s*[ap]m)",
+    I,
+)
 RE_DESIGNATED = re.compile(r"\b([A-Z]+DAY) DESIGNATED SPECIALTY - (.+?)(?: - \d+|$)", re.M)
 RE_JUDGE_LIST = re.compile(r"^(.+?)\*?\.{5,}")
 
@@ -157,13 +159,24 @@ class OnofrioParser:
             report = ParseReport(source=str(pdf_path), day=day)
             for other in secs:
                 if other is not sec:
-                    report.not_kept.append(f"the program of {other.title}: another show (a concurrent specialty or "
-                                           f"group show){_where(other, judge_list)}")
+                    report.not_kept.append(
+                        f"the program of {other.title}: another show (a concurrent specialty or "
+                        f"group show){_where(other, judge_list)}"
+                    )
             scan = self._scan(sec, report)
 
-
-            pd = assemble(pdf_path, show_name or sec.title.title(), day, scan.blocks, scan.breaks, scan.groups,
-                          closing.get(day), self.catalog, report, display_name=display)
+            pd = assemble(
+                pdf_path,
+                show_name or sec.title.title(),
+                day,
+                scan.blocks,
+                scan.breaks,
+                scan.groups,
+                closing.get(day),
+                self.catalog,
+                report,
+                display_name=display,
+            )
             self._check(pd, sec, scan, cover, closing.get(day), display, report)
             if day in index:
                 _cross_check_index(report, scan, index[day])
@@ -263,8 +276,12 @@ class OnofrioParser:
                     cur.events.append(RawEvent(name, competition == "main", int(m.group(1)), counts))
                 else:
                     name = name.rstrip("*").strip()  # a junior class's judge can be provisional too
-                    if competition == "main" and not RE_SWEEPS.search(name) and not RE_JUNIOR_CLASS.match(name) \
-                            and self.catalog.get(name) is not None:
+                    if (
+                        competition == "main"
+                        and not RE_SWEEPS.search(name)
+                        and not RE_JUNIOR_CLASS.match(name)
+                        and self.catalog.get(name) is not None
+                    ):
                         report.unparsed.append(f"(a breed without its breakdown) p{col.page}{col.side}: {line}")
                     cur.events.append(RawEvent(name, False, int(m.group(1))))
         # a judge's count printed with no event after it
@@ -273,8 +290,9 @@ class OnofrioParser:
 
     # ---------------------------------------------------------------- checks
 
-    def _check(self, pd: ParsedDay, sec: Section, sc: Scan, cover: list[str], closing, display,
-               report: ParseReport) -> None:
+    def _check(
+        self, pd: ParsedDay, sec: Section, sc: Scan, cover: list[str], closing, display, report: ParseReport
+    ) -> None:
         by_comp: dict[str, list[RawEvent]] = defaultdict(list)
         for rb in sc.blocks:
             by_comp[sc.competition_of[id(rb)]].extend(rb.events)
@@ -285,19 +303,27 @@ class OnofrioParser:
         rally = [e for e in trial if e.name.lower().startswith("rally")]
         for comp, evs in by_comp.items():
             if comp != "main":
-                report.not_kept.append(f"{len(evs)} events of the {comp} competition ({sum(e.entries for e in evs)} dogs)")
+                report.not_kept.append(
+                    f"{len(evs)} events of the {comp} competition ({sum(e.entries for e in evs)} dogs)"
+                )
         if juniors:
-            report.not_kept.append(f"{len(juniors)} Junior Showmanship classes ({sum(e.entries for e in juniors)} juniors)")
+            report.not_kept.append(
+                f"{len(juniors)} Junior Showmanship classes ({sum(e.entries for e in juniors)} juniors)"
+            )
         if sweeps:
             report.not_kept.append(f"{len(sweeps)} sweepstakes of a designated specialty")
         if trial:
             report.not_kept.append(f"{len(trial)} obedience and rally classes")
         for dm in RE_DESIGNATED.finditer(" ".join(cover)):
             if dm.group(1).upper() == sec.day:
-                report.notes.append(f"designated specialty: {dm.group(2).strip()}; its breed judging is the all-breed "
-                                    "show's and is kept")
+                report.notes.append(
+                    f"designated specialty: {dm.group(2).strip()}; its breed judging is the all-breed "
+                    "show's and is kept"
+                )
         if sc.starred:
-            report.notes.append(f"{sc.starred} breeds marked '*': the judge is provisional for them (the program's footnote)")
+            report.notes.append(
+                f"{sc.starred} breeds marked '*': the judge is provisional for them (the program's footnote)"
+            )
         if sc.untimed_lunches:
             names = ", ".join(sorted({display(j) for j in sc.untimed_lunches}))
             report.notes.append(f"lunch stated without a time for {names}: imputed as for an unstated lunch")
@@ -306,8 +332,12 @@ class OnofrioParser:
         for j, comp, n in sc.stated:
             stated[(norm_name(j), comp)] += n
         for (key, comp), n in stated.items():
-            parsed = sum(e.entries for rb in sc.blocks if norm_name(rb.judge) == key
-                         and sc.competition_of[id(rb)] == comp for e in rb.events)
+            parsed = sum(
+                e.entries
+                for rb in sc.blocks
+                if norm_name(rb.judge) == key and sc.competition_of[id(rb)] == comp
+                for e in rb.events
+            )
             what = "" if comp == "main" else f" ({comp})"
             name = next((display(rb.judge) for rb in sc.blocks if norm_name(rb.judge) == key), key)
             report.checks.append((f"{name} total dogs{what}", n, parsed))
@@ -316,13 +346,18 @@ class OnofrioParser:
         # only in obedience, so they cannot be counted from the listings.
         breed = [e for e in main if e.breed]
         if m := RE_STATED.search(sec.statement):
-            report.checks.append(("entries (all but rally)", int(m.group(2)),
-                                  sum(e.entries for e in main if e not in rally)))
-            report.notes.append(f"program states {m.group(1)} dogs; breed entries parsed: {sum(e.entries for e in breed)}")
+            report.checks.append(
+                ("entries (all but rally)", int(m.group(2)), sum(e.entries for e in main if e not in rally))
+            )
+            report.notes.append(
+                f"program states {m.group(1)} dogs; breed entries parsed: {sum(e.entries for e in breed)}"
+            )
         if m := RE_STATED_RALLY.search(sec.statement):
             report.checks.append(("rally entries", int(m.group(2)), sum(e.entries for e in rally)))
         if m := RE_STATED_OPEN.search(sec.statement):
-            report.checks.append(("Open Show dogs", int(m.group(1)), sum(e.entries for e in by_comp.get("Open Show", []))))
+            report.checks.append(
+                ("Open Show dogs", int(m.group(1)), sum(e.entries for e in by_comp.get("Open Show", [])))
+            )
         if m := RE_STATED_PUPPY.search(sec.statement):
             puppy = by_comp.get("4-6 Month Beginner Puppy", [])
             report.checks.append(("4-6 Month Beginner Puppy dogs", int(m.group(1)), sum(e.entries for e in puppy)))
@@ -457,8 +492,12 @@ def _parse_index(pdf_path: Path) -> dict[str, list[IndexEntry]]:
                 i = 0
                 while i < len(ws):
                     t = ws[i]["text"]
-                    if t.isdigit() and i + 2 < len(ws) and re.fullmatch(r"\d{1,2}:\d{2}", ws[i + 1]["text"]) \
-                            and ws[i + 2]["text"].lower() in ("am", "pm"):
+                    if (
+                        t.isdigit()
+                        and i + 2 < len(ws)
+                        and re.fullmatch(r"\d{1,2}:\d{2}", ws[i + 1]["text"])
+                        and ws[i + 2]["text"].lower() in ("am", "pm")
+                    ):
                         x = (ws[i]["x0"] + ws[i + 2]["x1"]) / 2
                         day = head_day[min(range(len(heads)), key=lambda k: abs(heads[k] - x))]
                         when = clock(f"{ws[i + 1]['text']} {ws[i + 2]['text']}")
@@ -477,12 +516,13 @@ def _cross_check_index(report: ParseReport, sc: Scan, index: list[IndexEntry]) -
     """The index abbreviates breed names, so it is compared with the listings by ring and time:
     as many index rows at each ring and time as events of the all-breed show listed there (breeds,
     junior classes, obedience and rally classes, a designated specialty's sweepstakes)."""
-    listed = Counter((rb.ring, rb.start) for rb in sc.blocks if sc.competition_of[id(rb)] == "main"
-                     for e in rb.events)
+    listed = Counter((rb.ring, rb.start) for rb in sc.blocks if sc.competition_of[id(rb)] == "main" for e in rb.events)
     indexed = Counter((e.ring, e.time) for e in index)
     for key in sorted(set(listed) | set(indexed)):
         if listed[key] != indexed[key]:
             names = ", ".join(e.name for e in index if (e.ring, e.time) == key)
-            report.index_mismatches.append(f"ring {key[0]} at {key[1]}: index {indexed[key]} ({names}), listings {listed[key]}")
+            report.index_mismatches.append(
+                f"ring {key[0]} at {key[1]}: index {indexed[key]} ({names}), listings {listed[key]}"
+            )
     matched = sum(min(listed[k], indexed[k]) for k in indexed)
     report.checks.append(("breed index rows matching listings (by ring and time)", len(index), matched))

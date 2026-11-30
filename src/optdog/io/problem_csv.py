@@ -67,7 +67,9 @@ def write_problem(show: Show, out_dir: str | Path) -> None:
         meta.append(("closing_time", _hhmm(show.closing_time)))
     table("show.csv", ("key", "value"), meta + [("bis_judge", show.bis_judge.name if show.bis_judge else "")])
     group_rings = set(show.group_rings)
-    table("rings.csv", ("number", "size", "group"), [(r.number, r.size.name, int(r in group_rings)) for r in show.rings])
+    table(
+        "rings.csv", ("number", "size", "group"), [(r.number, r.size.name, int(r in group_rings)) for r in show.rings]
+    )
 
     people = {j.name: j for j in show.judges}
     for j in [*show.group_judges.values(), show.bis_judge]:
@@ -75,15 +77,26 @@ def write_problem(show: Show, out_dir: str | Path) -> None:
             people.setdefault(j.name, j)
     for e in show.events:
         people.setdefault(e.judge.name, e.judge)
-    table("judges.csv", ("name", "permit", "minutes_per_dog"),
-          [(j.name, int(j.permit), "" if j.own_time_per_dog is None else j.own_time_per_dog.minutes) for j in people.values()])
+    table(
+        "judges.csv",
+        ("name", "permit", "minutes_per_dog"),
+        [
+            (j.name, int(j.permit), "" if j.own_time_per_dog is None else j.own_time_per_dog.minutes)
+            for j in people.values()
+        ],
+    )
 
     pins = {id(e): sb for sb in show.pinned for e in sb.block.events}
 
     def row(e: JudgingEvent):
         sb = pins.get(id(e))
-        return (e.judge.name, e.name, e.breed.name if e.breed else "",
-                sb.ring.number if sb else "", _hhmm(sb.start) if sb else "")
+        return (
+            e.judge.name,
+            e.name,
+            e.breed.name if e.breed else "",
+            sb.ring.number if sb else "",
+            _hhmm(sb.start) if sb else "",
+        )
 
     table("events.csv", EVENT_FIELDS, [row(e) for e in show.events])
     table("groups.csv", ("group", "judge"), [(g.value, j.name) for g, j in show.group_judges.items()])
@@ -99,9 +112,14 @@ def read_problem(in_dir: str | Path, catalog: BreedCatalog | None = None) -> Sho
             return list(csv.DictReader(f))
 
     meta = {r["key"]: r["value"] for r in rows("show.csv")}
-    judges = {r["name"]: Judge(r["name"], bool(int(r["permit"] or 0)),
-                               Duration(float(r["minutes_per_dog"])) if r["minutes_per_dog"] else None)
-              for r in rows("judges.csv")}
+    judges = {
+        r["name"]: Judge(
+            r["name"],
+            bool(int(r["permit"] or 0)),
+            Duration(float(r["minutes_per_dog"])) if r["minutes_per_dog"] else None,
+        )
+        for r in rows("judges.csv")
+    }
 
     def judge(name: str, where: str) -> Judge:
         if name not in judges:
@@ -141,8 +159,10 @@ def read_problem(in_dir: str | Path, catalog: BreedCatalog | None = None) -> Sho
                 raise ProblemFormatError(f"{where}: a pinned event needs both pin_ring and pin_start")
             pinned.setdefault((r["judge"], int(r["pin_ring"]), TimeOfDay.parse(r["pin_start"])), []).append(e)
 
-    blocks = [ScheduledBlock(Block(judges[j], tuple(evs)), by_number.get(n, Ring(n)), start)
-              for (j, n, start), evs in pinned.items()]
+    blocks = [
+        ScheduledBlock(Block(judges[j], tuple(evs)), by_number.get(n, Ring(n)), start)
+        for (j, n, start), evs in pinned.items()
+    ]
     values = {g.value: g for g in Group}
     group_judges = {}
     for r in rows("groups.csv"):
@@ -160,6 +180,18 @@ def read_problem(in_dir: str | Path, catalog: BreedCatalog | None = None) -> Sho
     except ValueError as err:
         raise ProblemFormatError(str(err)) from err
     on_panel = {e.judge.name for e in events}
-    return Show(name=meta["name"], date=meta["date"], judges=[j for n, j in judges.items() if n in on_panel], events=events,
-                rings=rings, group_judges=group_judges, bis_judge=bis, group_rings=tuple(group_rings),
-                start=start, pinned=blocks, lunch_window=lunch, closing_time=closing, entries=entries)
+    return Show(
+        name=meta["name"],
+        date=meta["date"],
+        judges=[j for n, j in judges.items() if n in on_panel],
+        events=events,
+        rings=rings,
+        group_judges=group_judges,
+        bis_judge=bis,
+        group_rings=tuple(group_rings),
+        start=start,
+        pinned=blocks,
+        lunch_window=lunch,
+        closing_time=closing,
+        entries=entries,
+    )

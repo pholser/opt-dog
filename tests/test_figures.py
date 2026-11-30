@@ -23,7 +23,7 @@ def test_figures_page_covers_every_day_and_states_the_data():
     assert all(d.label in page for d in days)
     short = sum(x < p.short_block_dogs for d in days for x in d.solver.sizes)
     assert "Short blocks: " in page and f"{short} of {sum(len(d.solver.sizes) for d in days)} in 3c" in page
-    assert all(page.count(f'var(--s-{k})') >= len(days) for k in ("published", "greedy", "solver"))
+    assert all(page.count(f"var(--s-{k})") >= len(days) for k in ("published", "greedy", "solver"))
 
 
 def test_saved_schedules_are_valid_and_never_beat_the_bound():

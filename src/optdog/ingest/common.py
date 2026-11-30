@@ -33,9 +33,14 @@ DAYS = ("MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY", "SATURDAY", "SUN
 
 RE_TIME = re.compile(r"^(\d{1,2})(?::(\d{2}))?\s*(AM|PM|A\.M\.|P\.M\.|Noon|NOON)$", re.I)
 
-NUMBER_WORDS = {w: i for i, w in enumerate(
-    "ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE TEN ELEVEN TWELVE THIRTEEN FOURTEEN FIFTEEN "
-    "SIXTEEN SEVENTEEN EIGHTEEN NINETEEN TWENTY".split(), 1)}
+NUMBER_WORDS = {
+    w: i
+    for i, w in enumerate(
+        "ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE TEN ELEVEN TWELVE THIRTEEN FOURTEEN FIFTEEN "
+        "SIXTEEN SEVENTEEN EIGHTEEN NINETEEN TWENTY".split(),
+        1,
+    )
+}
 
 TITLES = re.compile(r"^(Mr|Mrs|Ms|Miss|Dr)\.?\s+", re.I)
 
@@ -89,7 +94,7 @@ def parse_counts(s: str) -> EntryCounts:
     m = re.search(r"\((\d+)-(\d+)\)", s)
     if m:
         bob_d, bob_b = int(m.group(1)), int(m.group(2))
-        s = s[: m.start()] + "-" + s[m.end():]
+        s = s[: m.start()] + "-" + s[m.end() :]
     parts = [t for t in re.split(r"[-\s]+", s) if t]
     nums = [int(d.group()) for t in parts if (d := re.match(r"\d+", t))]
     nonreg = sum(nums[2:])
@@ -164,7 +169,9 @@ def cross_check_index(report: ParseReport, blocks: list[RawBlock], index: list[I
         key = name_key(row.name)
         cands = rows.get(key) or [v for k, vs in rows.items() if k.startswith(key) or key.startswith(k) for v in vs]
         if not cands:
-            report.index_mismatches.append(f"index lists {row.name!r} ({row.entries}, ring {row.ring}) but listings do not")
+            report.index_mismatches.append(
+                f"index lists {row.name!r} ({row.entries}, ring {row.ring}) but listings do not"
+            )
             continue
         ok = [(e, rb) for e, rb in cands if e.entries == row.entries and rb.start == row.time and rb.ring == row.ring]
         if ok:
@@ -252,11 +259,18 @@ def assemble(
         nxt = [rb.start for rb in blocks if judge_of(rb.judge) == j and rb.start > start]
         breaks.append(Break(j, ring_of(ring_no), start, (min(nxt) - start) if nxt else None))
 
-    show = Show(name=show_name, date=day_name, judges=list(judges.values()), events=events,
-                rings=sorted(rings.values(), key=lambda r: r.number),
-                start=min(sb.start for sb in scheduled), closing_time=closing)
+    show = Show(
+        name=show_name,
+        date=day_name,
+        judges=list(judges.values()),
+        events=events,
+        rings=sorted(rings.values(), key=lambda r: r.number),
+        start=min(sb.start for sb in scheduled),
+        closing_time=closing,
+    )
     plan = None
     if groups:
+
         def resolve(raw: str) -> Judge:
             key = norm_name(raw)
             if key in judges:
@@ -272,8 +286,9 @@ def assemble(
         show.group_judges = group_judges
         show.bis_judge = resolve(groups.bis) if groups.bis else None
         show.group_rings = tuple(ring_of(n) for n in groups.rings)
-        plan = GroupsPlan(show.group_rings, groups.start, tuple(g for g, _ in groups.order),
-                          group_judges, show.bis_judge)
+        plan = GroupsPlan(
+            show.group_rings, groups.start, tuple(g for g, _ in groups.order), group_judges, show.bis_judge
+        )
         if len(plan.order) != 7:
             report.notes.append(f"groups table lists {len(plan.order)} groups: {plan.order}")
     else:

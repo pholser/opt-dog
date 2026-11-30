@@ -1,7 +1,7 @@
 """Render a JudgingProgram for people: a text printout and an HTML ring/time chart.
 
-    python -m optdog.render data/parsed/bradshaw/<show>              # text to stdout
-    python -m optdog.render data/parsed/bradshaw/<show> --html out.html --greedy
+python -m optdog.render data/parsed/bradshaw/<show>              # text to stdout
+python -m optdog.render data/parsed/bradshaw/<show> --html out.html --greedy
 """
 
 from optdog.render.html import render_html

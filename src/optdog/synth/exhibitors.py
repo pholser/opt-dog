@@ -131,8 +131,12 @@ def _staff_teams(team_dogs, model: ExhibitorModel, rng: random.Random) -> list[E
         events = sorted(by_event.values(), key=lambda ds: (order.get(ds[0].event.group, 99), ds[0].event.name))
         n_members = max(1, -(-len(dogs) // model.dogs_per_team_member))  # ceiling
         members = [
-            Exhibitor(team if k == 0 else f"{team}-A{k}", professional=True, team=team,
-                      registered=rng.random() < model.registered_share_professional)
+            Exhibitor(
+                team if k == 0 else f"{team}-A{k}",
+                professional=True,
+                team=team,
+                registered=rng.random() < model.registered_share_professional,
+            )
             for k in range(n_members)
         ]
         target = len(dogs) / n_members
@@ -157,8 +161,10 @@ def main() -> None:
         exs = {e.exhibitor for e in entries if e.exhibitor is not None}
         pros = sum(1 for x in exs if x.professional)
         teams = len({x.team for x in exs if x.team})
-        print(f"{key.slug:45} {len(entries):5} dogs  {len(exs):5} exhibitors ({teams} handler teams, "
-              f"{pros} team members)  {sum(1 for x in exs if x.registered)} registered")
+        print(
+            f"{key.slug:45} {len(entries):5} dogs  {len(exs):5} exhibitors ({teams} handler teams, "
+            f"{pros} team members)  {sum(1 for x in exs if x.registered)} registered"
+        )
 
 
 if __name__ == "__main__":

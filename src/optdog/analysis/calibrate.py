@@ -35,7 +35,8 @@ def dist(xs, fmt="{:.1f}") -> str:
     if not xs:
         return "–"
     vals = [q(xs, 10), q(xs, 50), q(xs, 90)]
-    return f"n={len(xs)}; p10 {fmt.format(vals[0])} · median {fmt.format(vals[1])} · p90 {fmt.format(vals[2])} · max {fmt.format(max(xs))}"
+    p10, median, p90 = (fmt.format(v) for v in vals)
+    return f"n={len(xs)}; p10 {p10} · median {median} · p90 {p90} · max {fmt.format(max(xs))}"
 
 
 def _clock(minutes: float) -> str:
@@ -106,7 +107,9 @@ def measure(programs: list[tuple[str, JudgingProgram]]) -> Measurements:
 
         res = validate(prog)
         codes = Counter(v.code for v in res.violations)
-        m.violations_strict.update(v.code for v in validate(prog, ShowParameters(overlap_tolerance=Duration.ZERO)).violations)
+        m.violations_strict.update(
+            v.code for v in validate(prog, ShowParameters(overlap_tolerance=Duration.ZERO)).violations
+        )
         m.violations.update(codes)
         for c in codes:
             m.shows_with[c] += 1
@@ -163,24 +166,36 @@ def render(m: Measurements) -> str:
         "",
         f"- minutes per dog: {dist(rate, '{:.2f}')}",
         f"- that is, dogs per hour at the median: **{60 / q(rate, 50):.1f}**" if rate else "",
-        f"- share of blocks scheduled faster than 2.4 min/dog (25/hr): {sum(1 for x in rate if x < 2.4 - 1e-9) / len(rate):.0%}" if rate else "",
-        f"- share faster than 2.0 min/dog (30/hr): {sum(1 for x in rate if x < 2.0 - 1e-9) / len(rate):.0%}" if rate else "",
+        "- share of blocks scheduled faster than 2.4 min/dog (25/hr): "
+        f"{sum(1 for x in rate if x < 2.4 - 1e-9) / len(rate):.0%}"
+        if rate
+        else "",
+        f"- share faster than 2.0 min/dog (30/hr): {sum(1 for x in rate if x < 2.0 - 1e-9) / len(rate):.0%}"
+        if rate
+        else "",
         "",
         "## Block size",
         "",
         f"- multi-breed (non-final) blocks, entries: {dist(m.block_entries, '{:.0f}')}",
-        f"- published block length (gap to judge's next block, same ring), minutes: {dist(m.block_published_minutes, '{:.0f}')}",
+        "- published block length (gap to judge's next block, same ring), minutes: "
+        f"{dist(m.block_published_minutes, '{:.0f}')}",
         f"- multi-breed blocks planned over 60 min at 25/hr, minutes over: {dist(m.over_hour_minutes, '{:.1f}')}",
         f"- final segments of a ring, entries: {dist(m.final_segment_entries, '{:.0f}')}",
         "",
         "## Overlaps (H3/H4) when blocks are timed at 25 dogs/hour",
         "",
-        f"- minutes a block would still be running when the next one is published to start: {dist(m.overlaps, '{:.1f}')}",
+        "- minutes a block would still be running when the next one is published to start: "
+        f"{dist(m.overlaps, '{:.1f}')}",
         "",
         "## Lunch",
         "",
         f"- start: {dist(m.lunch_starts, '{:.0f}')} (minutes after midnight) — "
-        + (f"p10 {_clock(q(m.lunch_starts, 10))}, median {_clock(q(m.lunch_starts, 50))}, p90 {_clock(q(m.lunch_starts, 90))}" if m.lunch_starts else ""),
+        + (
+            f"p10 {_clock(q(m.lunch_starts, 10))}, median {_clock(q(m.lunch_starts, 50))}, "
+            f"p90 {_clock(q(m.lunch_starts, 90))}"
+            if m.lunch_starts
+            else ""
+        ),
         f"- length (to the judge's next block), minutes: {dist(m.lunch_lengths, '{:.0f}')}",
         "",
         "## Judges",
@@ -193,10 +208,12 @@ def render(m: Measurements) -> str:
         "- judging starts: " + ", ".join(sorted({str(t) for t in m.judging_start})),
         f"- first group published: {dist(m.group_start, '{:.0f}')} — "
         + (f"earliest {_clock(min(m.group_start))}, latest {_clock(max(m.group_start))}" if m.group_start else ""),
-        f"- group ring(s) free before groups (group start − last breed block end in group rings), minutes: {dist(m.group_ring_slack, '{:.0f}')}",
+        "- group ring(s) free before groups (group start − last breed block end in group rings), minutes: "
+        f"{dist(m.group_ring_slack, '{:.0f}')}",
         f"- first group's breeds finish before group start by, minutes: {dist(m.first_group_slack, '{:.0f}')}",
         "",
-        "When each group's breeds finish, relative to the published group start (negative = finished before groups began):",
+        "When each group's breeds finish, relative to the published group start "
+        "(negative = finished before groups began):",
         "",
         "| group | " + " | ".join(["p10", "median", "p90", "max"]) + " |",
         "|---|---|---|---|---|",
@@ -209,13 +226,16 @@ def render(m: Measurements) -> str:
         "",
         "## Hard-constraint violations in human-made programs",
         "",
-        f"Default parameters (overlap tolerance {ShowParameters().overlap_tolerance.minutes:.0f} min), and with zero tolerance:",
+        f"Default parameters (overlap tolerance {ShowParameters().overlap_tolerance.minutes:.0f} min), "
+        "and with zero tolerance:",
         "",
         "| code | total | shows | total, zero tolerance |",
         "|---|---|---|---|",
     ]
     for code in sorted(set(m.violations) | set(m.violations_strict)):
-        L.append(f"| {code} | {m.violations[code]} | {m.shows_with[code]}/{len(m.shows)} | {m.violations_strict[code]} |")
+        L.append(
+            f"| {code} | {m.violations[code]} | {m.shows_with[code]}/{len(m.shows)} | {m.violations_strict[code]} |"
+        )
     return wrap("\n".join(x for x in L if x is not None)) + "\n"
 
 

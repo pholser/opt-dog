@@ -22,6 +22,7 @@ SHORT_OVER_BLOCK = 1000  # a short block costs more than any number of extra blo
 
 def items_of(run: list[JudgingEvent]) -> list[Item]:
     """``run``'s events, in order, gathered into the pieces that stay together."""
+
     def family(e: JudgingEvent) -> str:
         if e.breed is None:
             return e.name
@@ -33,7 +34,9 @@ def items_of(run: list[JudgingEvent]) -> list[Item]:
     return list(items.values())
 
 
-def pack_run(run: list[JudgingEvent], cap: Duration, short_dogs: int, time_limit: float = 2.0) -> list[list[JudgingEvent]]:
+def pack_run(
+    run: list[JudgingEvent], cap: Duration, short_dogs: int, time_limit: float = 2.0
+) -> list[list[JudgingEvent]]:
     """``run`` as bins of events, fewest short bins first, then fewest bins; fullest bins first."""
     items = items_of(run)
     dogs = [sum(e.entries for e in it) for it in items]

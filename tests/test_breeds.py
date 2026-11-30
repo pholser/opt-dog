@@ -60,7 +60,9 @@ def test_every_akc_breed_is_in_catalog():
 def test_group_sizes_match_akc_headings():
     # headings on the AKC page: Sporting 33, Hound 33, Working 32, Terrier 32, Non-Sporting 20, Herding 33
     official = official_groups()
-    sizes = {g: len([n for n, _ in items if name_key(n) != name_key(f"{g.value} Group")]) for g, items in official.items()}
+    sizes = {
+        g: len([n for n, _ in items if name_key(n) != name_key(f"{g.value} Group")]) for g, items in official.items()
+    }
     assert sizes[Group.SPORTING] == 33
     assert sizes[Group.HOUND] == 33
     assert sizes[Group.WORKING] == 32

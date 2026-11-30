@@ -61,8 +61,16 @@ def write_entries(entries: list[Entry], out_dir: str | Path) -> None:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(ENTRY_FIELDS)
         for en in entries:
-            w.writerow([en.dog, en.sex.value if en.sex else "", en.status.value,
-                        en.exhibitor.id if en.exhibitor else "", en.event.judge.name, en.event.name])
+            w.writerow(
+                [
+                    en.dog,
+                    en.sex.value if en.sex else "",
+                    en.status.value,
+                    en.exhibitor.id if en.exhibitor else "",
+                    en.event.judge.name,
+                    en.event.name,
+                ]
+            )
     path = out / "exhibitors.csv"
     if exhibitors:
         with open(path, "w", newline="") as f:
@@ -131,8 +139,9 @@ def read_entry_table(in_dir: str | Path) -> EntryTable:
                     raise ValueError(f"{where}: no id")
                 if r["id"] in exhibitors:
                     raise ValueError(f"{where}: exhibitor {r['id']!r} is listed twice")
-                exhibitors[r["id"]] = Exhibitor(r["id"], flag(r.get("professional"), where),
-                                                flag(r.get("registered"), where), r.get("team") or None)
+                exhibitors[r["id"]] = Exhibitor(
+                    r["id"], flag(r.get("professional"), where), flag(r.get("registered"), where), r.get("team") or None
+                )
     statuses = {s.value: s for s in EntryStatus}
     sexes = {s.value: s for s in Sex}
     table = EntryTable()
@@ -150,7 +159,8 @@ def read_entry_table(in_dir: str | Path) -> EntryTable:
             if x and x not in exhibitors:
                 raise ValueError(f"{where}: exhibitor {x!r} is not in exhibitors.csv")
             table.rows.setdefault((r["judge"], r["event"]), []).append(
-                _Row(where, r["dog"], sexes.get(sex), statuses[r["status"]], exhibitors.get(x)))
+                _Row(where, r["dog"], sexes.get(sex), statuses[r["status"]], exhibitors.get(x))
+            )
     return table
 
 
@@ -160,10 +170,14 @@ def read_entries(in_dir: str | Path, events: list[JudgingEvent]) -> list[Entry]:
     table = read_entry_table(in_dir)
     entries = table.attach(events)
     for e in events:
-        total, counts = table.counts(e.judge.name, e.name, "entries.csv") if (e.judge.name, e.name) in table.rows else (0, None)
+        total, counts = (
+            table.counts(e.judge.name, e.name, "entries.csv") if (e.judge.name, e.name) in table.rows else (0, None)
+        )
         if (total, counts) != (e.entries, e.counts):
-            raise ValueError(f"entries.csv: {e.name!r} judged by {e.judge.name!r} has {total} dogs "
-                             f"{_fmt(counts)}; the show has {e.entries} {_fmt(e.counts)}")
+            raise ValueError(
+                f"entries.csv: {e.name!r} judged by {e.judge.name!r} has {total} dogs "
+                f"{_fmt(counts)}; the show has {e.entries} {_fmt(e.counts)}"
+            )
     return entries
 
 

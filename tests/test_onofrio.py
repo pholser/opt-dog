@@ -59,8 +59,10 @@ def test_the_day_is_complete(parsed, row):
 def test_the_total_entry_is_everything_listed_but_rally(parsed):
     # Council Bluffs: breeds and juniors. Conroe: breeds, juniors, obedience and the
     # Leonberger specialty's sweepstakes; rally's entries are stated apart
-    for (file, day), (breeds, total) in {("xcob126jp.pdf", "SATURDAY"): (672, 698),
-                                         ("xcnr126jp.pdf", "SATURDAY"): (1139, 1280)}.items():
+    for (file, day), (breeds, total) in {
+        ("xcob126jp.pdf", "SATURDAY"): (672, 698),
+        ("xcnr126jp.pdf", "SATURDAY"): (1139, 1280),
+    }.items():
         pd = _day(parsed, file, day)
         assert sum(e.entries for e in pd.program.show.events) == breeds
         assert ("entries (all but rally)", total, total) in pd.report.checks
@@ -74,8 +76,10 @@ def test_concurrent_specialties_are_other_shows(parsed):
     assert [e.entries for e in events if e.name == "Boxers"] == [28]
     hyer = [sb for sb in pd.program.blocks if sb.judge.name == "Mr Fred Hyer"]
     assert max(sb.start for sb in hyer) == TimeOfDay.at(10, 40)  # he judges the Afghan specialty after lunch
-    assert any("AFGHAN HOUND CLUB OF OMAHA" in x and "ring 7 from 12:40 PM" in x and "Mr Fred Hyer" in x
-               for x in pd.report.not_kept)
+    assert any(
+        "AFGHAN HOUND CLUB OF OMAHA" in x and "ring 7 from 12:40 PM" in x and "Mr Fred Hyer" in x
+        for x in pd.report.not_kept
+    )
 
 
 def test_a_designated_specialty_is_kept_as_the_breed_judging(parsed):
@@ -93,8 +97,9 @@ def test_a_judges_count_covers_their_juniors_and_is_per_competition(parsed):
 
 
 def test_the_breakdown_leaves_out_non_regular_classes(parsed):
-    (labs,) = [e for e in _day(parsed, "xcnr126jp.pdf", "SATURDAY").program.show.events
-               if e.name == "Retrievers (Labrador)"]
+    (labs,) = [
+        e for e in _day(parsed, "xcnr126jp.pdf", "SATURDAY").program.show.events if e.name == "Retrievers (Labrador)"
+    ]
     assert labs.entries == 31 and labs.counts is not None
     assert (labs.counts.class_dogs, labs.counts.class_bitches, labs.counts.nonregular) == (12, 11, 1)
 
@@ -108,8 +113,7 @@ def test_a_lunch_without_a_time_is_left_to_imputation(parsed):
 
 
 def test_show_hours_on_the_cover_set_each_days_closing_time():
-    hours = _closing_times(["FRIDAY SHOW HOURS: 6:00 am to 9:00 pm",
-                            "SATURDAY - MONDAY SHOW HOURS: 6:00 am - 8:00 pm"])
+    hours = _closing_times(["FRIDAY SHOW HOURS: 6:00 am to 9:00 pm", "SATURDAY - MONDAY SHOW HOURS: 6:00 am - 8:00 pm"])
     assert hours["FRIDAY"] == TimeOfDay.at(21)
     assert hours["SATURDAY"] == hours["SUNDAY"] == hours["MONDAY"] == TimeOfDay.at(20)
     assert "TUESDAY" not in hours
@@ -127,8 +131,10 @@ def test_csv_round_trip(parsed, tmp_path):
     p1 = read_program(tmp_path)
 
     def sig(p):
-        return sorted((sb.ring.number, sb.judge.name, sb.start, tuple((e.name, e.entries, e.counts) for e in sb.block.events))
-                      for sb in p.blocks)
+        return sorted(
+            (sb.ring.number, sb.judge.name, sb.start, tuple((e.name, e.entries, e.counts) for e in sb.block.events))
+            for sb in p.blocks
+        )
 
     assert sig(p0) == sig(p1)
     assert p1.show.closing_time == TimeOfDay.at(18)

@@ -34,8 +34,15 @@ def ev(breed, judge, counts):
 def prog(placements, entries):
     """placements: [(event, ring, start in minutes after midnight)] — one block per event."""
     blocks = [ScheduledBlock(Block(e.judge, (e,)), Ring(r), TimeOfDay(t)) for e, r, t in placements]
-    show = Show("T", "2026-01-01", [A, B], [e for e, _, _ in placements], [Ring(r) for _, r, _ in placements],
-                start=TimeOfDay(480), entries=entries)
+    show = Show(
+        "T",
+        "2026-01-01",
+        [A, B],
+        [e for e, _, _ in placements],
+        [Ring(r) for _, r, _ in placements],
+        start=TimeOfDay(480),
+        entries=entries,
+    )
     return JudgingProgram(show, blocks)
 
 
@@ -101,7 +108,8 @@ def test_generator_matches_entry_counts_and_is_deterministic():
             assert per_event[(id(e), EntryStatus.CHAMPION)] == e.counts.champions
     # the dogs are the show's own: only their exhibitors are made up
     assert sorted((x.dog, id(x.event), x.status, x.sex) for x in entries) == sorted(
-        (x.dog, id(x.event), x.status, x.sex) for x in p.show.entries)
+        (x.dog, id(x.event), x.status, x.sex) for x in p.show.entries
+    )
     assert all(x.exhibitor is None for x in p.show.entries)
     again = generate(p.show, ExhibitorModel(seed=1))
     assert [(x.dog, x.exhibitor.id) for x in entries] == [(x.dog, x.exhibitor.id) for x in again]

@@ -41,8 +41,17 @@ def ev(breed, judge, n):
 
 
 def small_show(events, rings=2, judges=(A, B)):
-    return Show("T", "2026-01-01", list(judges), events, [Ring(i + 1) for i in range(rings)],
-                group_judges={g: G for g in VARIETY_GROUPS}, bis_judge=G, group_rings=(Ring(1),), start=TimeOfDay(480))
+    return Show(
+        "T",
+        "2026-01-01",
+        list(judges),
+        events,
+        [Ring(i + 1) for i in range(rings)],
+        group_judges={g: G for g in VARIETY_GROUPS},
+        bis_judge=G,
+        group_rings=(Ring(1),),
+        start=TimeOfDay(480),
+    )
 
 
 def test_chain_bound_by_hand():
@@ -60,20 +69,36 @@ def test_chain_bound_by_hand():
 
 def test_h13_two_groups_needed_or_one_if_only_one_entered():
     show = small_show([ev("Pug", A, 25), ev("Beagle (13 Inch)", B, 50)])  # Toy done 9:00, Hound 10:00
-    blocks = [ScheduledBlock(Block(A, (show.events[0],)), Ring(2), TimeOfDay(480)),
-              ScheduledBlock(Block(B, (show.events[1],)), Ring(3), TimeOfDay(480))]
+    blocks = [
+        ScheduledBlock(Block(A, (show.events[0],)), Ring(2), TimeOfDay(480)),
+        ScheduledBlock(Block(B, (show.events[1],)), Ring(3), TimeOfDay(480)),
+    ]
     plan = GroupsPlan((Ring(1),), TimeOfDay(9 * 60 + 30), (Group.TOY, Group.HOUND), show.group_judges, G)
     prog = JudgingProgram(show, blocks, [], plan)
     assert "H13" in {v.code for v in validate(prog, P0).violations}
-    assert "H13" not in {v.code for v in validate(prog, ShowParameters(overlap_tolerance=Duration.ZERO,
-                                                                         groups_complete_before_start=1)).violations}
+    assert "H13" not in {
+        v.code
+        for v in validate(
+            prog, ShowParameters(overlap_tolerance=Duration.ZERO, groups_complete_before_start=1)
+        ).violations
+    }
 
 
 def test_running_order_follows_target_groups_and_keeps_tables_together():
-    evs = [ev("Cocker Spaniel (Black)", A, 3), ev("Boxer", A, 3), ev("Golden Retriever", A, 3),
-           ev("English Cocker Spaniel", A, 3), ev("Brittany", A, 3), ev("Dutch Shepherd", A, 2)]
-    rank = {g: i for i, g in enumerate([Group.WORKING, Group.SPORTING] + [g for g in VARIETY_GROUPS
-                                                                            if g not in (Group.WORKING, Group.SPORTING)])}
+    evs = [
+        ev("Cocker Spaniel (Black)", A, 3),
+        ev("Boxer", A, 3),
+        ev("Golden Retriever", A, 3),
+        ev("English Cocker Spaniel", A, 3),
+        ev("Brittany", A, 3),
+        ev("Dutch Shepherd", A, 2),
+    ]
+    rank = {
+        g: i
+        for i, g in enumerate(
+            [Group.WORKING, Group.SPORTING] + [g for g in VARIETY_GROUPS if g not in (Group.WORKING, Group.SPORTING)]
+        )
+    }
     order = [e.name for e in running_order(evs, rank)]
     assert order[0] == "Boxer" and order[-1] == "Dutch Shepherd"  # target group first; Miscellaneous last
     sporting = [e for e in running_order(evs, rank) if e.group is Group.SPORTING]
@@ -82,7 +107,13 @@ def test_running_order_follows_target_groups_and_keeps_tables_together():
 
 
 def test_pack_blocks_about_an_hour_and_big_breeds_alone():
-    evs = [ev("Pug", A, 12), ev("Maltese", A, 12), ev("Papillon", A, 5), ev("Golden Retriever", A, 40), ev("Boxer", A, 3)]
+    evs = [
+        ev("Pug", A, 12),
+        ev("Maltese", A, 12),
+        ev("Papillon", A, 5),
+        ev("Golden Retriever", A, 40),
+        ev("Boxer", A, 3),
+    ]
     blocks = pack_blocks(A, evs, Duration(65))
     # 28.8 + 28.8 = 57.6 min; Papillons would make 69.6 > 65, so they start the next block
     assert [len(b.events) for b in blocks] == [2, 1, 1, 1]
@@ -91,7 +122,9 @@ def test_pack_blocks_about_an_hour_and_big_breeds_alone():
 
 
 def test_greedy_small_show_is_valid_and_not_below_bound():
-    show = small_show([ev("Pug", A, 25), ev("Boxer", A, 25), ev("Beagle (13 Inch)", B, 25), ev("Maltese", B, 10)], rings=3)
+    show = small_show(
+        [ev("Pug", A, 25), ev("Boxer", A, 25), ev("Beagle (13 Inch)", B, 25), ev("Maltese", B, 10)], rings=3
+    )
     prog = greedy_program(show, P0)
     res = validate(prog, P0)
     assert res.violations == []
@@ -130,9 +163,11 @@ def test_h14_groups_wait_for_every_judges_lunch():
     from optdog.domain import Break
 
     show = small_show([ev("Pug", A, 25), ev("Beagle (13 Inch)", B, 25), ev("Dutch Shepherd", B, 5)])
-    blocks = [ScheduledBlock(Block(A, (show.events[0],)), Ring(2), TimeOfDay(480)),
-              ScheduledBlock(Block(B, (show.events[1],)), Ring(3), TimeOfDay(480)),
-              ScheduledBlock(Block(B, (show.events[2],)), Ring(3), TimeOfDay(12 * 60 + 30))]  # Miscellaneous, after lunch
+    blocks = [
+        ScheduledBlock(Block(A, (show.events[0],)), Ring(2), TimeOfDay(480)),
+        ScheduledBlock(Block(B, (show.events[1],)), Ring(3), TimeOfDay(480)),
+        ScheduledBlock(Block(B, (show.events[2],)), Ring(3), TimeOfDay(12 * 60 + 30)),
+    ]  # Miscellaneous, after lunch
     plan = GroupsPlan((Ring(1),), TimeOfDay(12 * 60), (Group.TOY, Group.HOUND), show.group_judges, G)
     lunch = Break(B, Ring(3), TimeOfDay(11 * 60 + 45), Duration(45))  # B is at lunch until 12:30, after groups start
     prog = JudgingProgram(show, blocks, [lunch], plan)
@@ -152,12 +187,25 @@ def test_h14_holds_in_every_human_program(d):
 def test_h6_lunch_must_start_in_window():
     from optdog.domain import Break
 
-    blocks = [ScheduledBlock(Block(A, (ev(b, A, 25),)), Ring(1), TimeOfDay(t)) for b, t in
-              [("Pug", 480), ("Maltese", 540), ("Papillon", 600), ("Havanese", 705), ("Shih Tzu", 765), ("Pekingese", 825)]]
+    blocks = [
+        ScheduledBlock(Block(A, (ev(b, A, 25),)), Ring(1), TimeOfDay(t))
+        for b, t in [
+            ("Pug", 480),
+            ("Maltese", 540),
+            ("Papillon", 600),
+            ("Havanese", 705),
+            ("Shih Tzu", 765),
+            ("Pekingese", 825),
+        ]
+    ]
     show = small_show([e for sb in blocks for e in sb.block.events], judges=(A,))
-    early = JudgingProgram(show, blocks, [Break(A, Ring(1), TimeOfDay(660), Duration(45))], None)  # 11:00 lunch: in the default window
+    early = JudgingProgram(
+        show, blocks, [Break(A, Ring(1), TimeOfDay(660), Duration(45))], None
+    )  # 11:00 lunch: in the default window
     assert "H6" not in {v.code for v in validate(early, P0).violations}
-    narrow = ShowParameters(overlap_tolerance=Duration.ZERO, lunch_window=(TimeOfDay(11 * 60 + 30), TimeOfDay(12 * 60 + 30)))
+    narrow = ShowParameters(
+        overlap_tolerance=Duration.ZERO, lunch_window=(TimeOfDay(11 * 60 + 30), TimeOfDay(12 * 60 + 30))
+    )
     assert "H6" in {v.code for v in validate(early, narrow).violations}
     # without a published break, the 11:00–11:45 gap counts only if a lunch can start in the window
     gap_only = JudgingProgram(show, blocks, [], None)
@@ -175,14 +223,21 @@ def test_show_lunch_window_is_an_input_that_overrides_the_default(tmp_path):
 
     from optdog.io.program_csv import write_program
 
-    show = small_show([ev(b, A, 25) for b in ["Pug", "Maltese", "Papillon", "Havanese", "Shih Tzu", "Pekingese"]],
-                      judges=(A,))
-    late = replace(show, lunch_window=(TimeOfDay(12 * 60 + 30), TimeOfDay(13 * 60)))  # concessions open late at this venue
+    show = small_show(
+        [ev(b, A, 25) for b in ["Pug", "Maltese", "Papillon", "Havanese", "Shih Tzu", "Pekingese"]], judges=(A,)
+    )
+    late = replace(
+        show, lunch_window=(TimeOfDay(12 * 60 + 30), TimeOfDay(13 * 60))
+    )  # concessions open late at this venue
     prog = greedy_program(late, P0)
     assert prog.breaks and all(TimeOfDay(12 * 60 + 30) <= br.start <= TimeOfDay(13 * 60) for br in prog.breaks)
     assert "H6" not in {v.code for v in validate(prog, P0).violations}
-    assert "H6" in {v.code for v in validate(replace(prog, show=replace(late, lunch_window=(TimeOfDay(11 * 60), TimeOfDay(11 * 60 + 30)))),
-                                             P0).violations}
+    assert "H6" in {
+        v.code
+        for v in validate(
+            replace(prog, show=replace(late, lunch_window=(TimeOfDay(11 * 60), TimeOfDay(11 * 60 + 30)))), P0
+        ).violations
+    }
     write_program(prog, tmp_path)
     assert read_program(tmp_path).show.lunch_window == (TimeOfDay(12 * 60 + 30), TimeOfDay(13 * 60))
 

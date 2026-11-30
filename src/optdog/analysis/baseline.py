@@ -21,6 +21,9 @@ ROOT = Path(__file__).resolve().parents[3]
 OUT = ROOT / "docs" / "baseline.md"
 
 
+STEPS = ("Human", "Greedy", "CP", "3a", "3b", "3c")
+
+
 def rows(params: ShowParameters):
     data = CsvDataset()
     for key in data.program_keys():
@@ -29,8 +32,22 @@ def rows(params: ShowParameters):
         greedy = greedy_program(show, params)
         cp, fm, ob, pk = (d.results[s] for s in ("placement", "formation", "ordering", "packing"))
         rh, rg = validate(human, params), validate(greedy, params)
-        yield (d.name, bound, human, rh, greedy, rg, cp, validate(cp.program, params), fm,
-               validate(fm.program, params), ob, validate(ob.program, params), pk, validate(pk.program, params))
+        yield (
+            d.name,
+            bound,
+            human,
+            rh,
+            greedy,
+            rg,
+            cp,
+            validate(cp.program, params),
+            fm,
+            validate(fm.program, params),
+            ob,
+            validate(ob.program, params),
+            pk,
+            validate(pk.program, params),
+        )
 
 
 def render(params: ShowParameters | None = None) -> str:
@@ -59,10 +76,19 @@ def render(params: ShowParameters | None = None) -> str:
         f"- 3a, 3b and 3c give up to {p.short_block_finish.minutes:g} min of finish per short block avoided.",
         "- **Gap**: minutes of finish above the lower bound.",
         "- **S1**: conflict minutes of exhibitors signed up for the accommodation, synthetic exhibitors,",
-        f"  seed 0. 3a–3c minimize it after the structure costs, letting judge idle grow to {p.conflict_idle_budget:g} × its minimum.",
+        f"  seed 0. 3a–3c minimize it after the structure costs, letting judge idle grow to "
+        f"{p.conflict_idle_budget:g} × its minimum.",
         "- **S3**: equipment switches in a ring, free across a break (3a and 3b tidy them at their finish).",
         "",
-        "| Show | LB | Comb. LB | Human groups | Human finish | gap | Greedy groups | Greedy finish | gap | CP groups | CP finish | gap | 3a groups | 3a finish | gap | 3b groups | 3b finish | gap | 3c groups | 3c finish | gap | Human hard | Greedy hard | CP hard | 3a hard | 3b hard | 3c hard | S1 human | S1 greedy | S1 CP | S1 3a | S1 3b | S1 3c | S3 human | S3 greedy | S3 3a | S3 3b | S3 3c |",
+        "| "
+        + " | ".join(
+            ["Show", "LB", "Comb. LB"]
+            + [f"{s} {c}" if c else "gap" for s in STEPS for c in ("groups", "finish", "")]
+            + [f"{s} hard" for s in STEPS]
+            + [f"S1 {s.lower() if s in ('Human', 'Greedy') else s}" for s in STEPS]
+            + [f"S3 {s.lower() if s in ('Human', 'Greedy') else s}" for s in STEPS if s != "CP"]
+        )
+        + " |",
     ]
     lines.append("|" + "---|" * (lines[-1].count("|") - 1))
     gaps_h, gaps_g, gaps_c, gaps_f, gaps_o, gaps_k = [], [], [], [], [], []
@@ -89,7 +115,8 @@ def render(params: ShowParameters | None = None) -> str:
         for k, r in zip(s1, (rh, rg, rc, rf, ro, rk)):
             s1[k] += r.soft.get("S1_conflict_min", 0)
         lines.append(
-            f"| {name} | {lb}{' opt' if bound.optimal else ''} | {bound.combinatorial} | {rh.metrics['groups_start']} | {fh} | {max((fh - lb).minutes, 0):.0f} | "
+            f"| {name} | {lb}{' opt' if bound.optimal else ''} | {bound.combinatorial} | "
+            f"{rh.metrics['groups_start']} | {fh} | {max((fh - lb).minutes, 0):.0f} | "
             f"{rg.metrics['groups_start']} | {fg} | {max((fg - lb).minutes, 0):.0f} | "
             f"{rc.metrics['groups_start']} | {fc}{' opt' if cp.optimal else ''} | {max((fc - lb).minutes, 0):.0f} | "
             f"{rf.metrics['groups_start']} | {ff}{' opt' if fm.optimal else ''} | {max((ff - lb).minutes, 0):.0f} | "
@@ -99,13 +126,15 @@ def render(params: ShowParameters | None = None) -> str:
             f"{rh.soft.get('S1_conflict_min', 0):.0f} | {rg.soft.get('S1_conflict_min', 0):.0f} | "
             f"{rc.soft.get('S1_conflict_min', 0):.0f} | {rf.soft.get('S1_conflict_min', 0):.0f} | "
             f"{ro.soft.get('S1_conflict_min', 0):.0f} | {rk.soft.get('S1_conflict_min', 0):.0f} | "
-            f"{rh.soft['S3_equipment_switches']} | {rg.soft['S3_equipment_switches']} | {rf.soft['S3_equipment_switches']} | {ro.soft['S3_equipment_switches']} | {rk.soft['S3_equipment_switches']} |"
+            + " | ".join(str(r.soft["S3_equipment_switches"]) for r in (rh, rg, rf, ro, rk))
+            + " |"
         )
     n = len(gaps_h)
     lines += [
         "",
         f"Mean gap to the lower bound: human {sum(gaps_h) / n:.0f} min, greedy {sum(gaps_g) / n:.0f} min, "
-        f"CP {sum(gaps_c) / n:.0f} min, 3a {sum(gaps_f) / n:.0f} min, 3b {sum(gaps_o) / n:.0f} min, 3c {sum(gaps_k) / n:.0f} min (greedy finishes earlier than the human program on "
+        f"CP {sum(gaps_c) / n:.0f} min, 3a {sum(gaps_f) / n:.0f} min, 3b {sum(gaps_o) / n:.0f} min, "
+        f"3c {sum(gaps_k) / n:.0f} min (greedy finishes earlier than the human program on "
         f"{sum(1 for a, b in zip(gaps_h, gaps_g) if b < a)} of {n} days; CP improves on the greedy on "
         f"{sum(1 for a, b in zip(gaps_g, gaps_c) if b < a - 0.5)}; 3a improves on CP on "
         f"{sum(1 for a, b in zip(gaps_c, gaps_f) if b < a - 0.5)}; 3b improves on 3a on "
@@ -113,7 +142,8 @@ def render(params: ShowParameters | None = None) -> str:
         "",
         "Total S1 minutes: " + ", ".join(f"{k} {v:,.0f}" for k, v in s1.items()) + ".",
         "",
-        "Hard-constraint codes are those of SPEC §4. V1 (a judge over 175 entries) is an input problem that no schedule can fix.",
+        "Hard-constraint codes are those of SPEC §4. V1 (a judge over 175 entries) is an input problem that no "
+        "schedule can fix.",
         "",
     ]
     return wrap("\n".join(lines))

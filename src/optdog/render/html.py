@@ -22,8 +22,14 @@ PX_PER_MIN = 2.2
 ROW_H = 46
 
 _GROUP_KEY = {
-    Group.SPORTING: "sporting", Group.HOUND: "hound", Group.WORKING: "working", Group.TERRIER: "terrier",
-    Group.TOY: "toy", Group.NON_SPORTING: "nonsporting", Group.HERDING: "herding", Group.MISCELLANEOUS: "misc",
+    Group.SPORTING: "sporting",
+    Group.HOUND: "hound",
+    Group.WORKING: "working",
+    Group.TERRIER: "terrier",
+    Group.TOY: "toy",
+    Group.NON_SPORTING: "nonsporting",
+    Group.HERDING: "herding",
+    Group.MISCELLANEOUS: "misc",
 }
 _BLOCK_CODES = {"H1", "H3", "H4"}  # violations whose subject is a block label
 _JUDGE_CODES = {"H6", "V1", "H14"}  # subject is a judge name
@@ -43,7 +49,9 @@ def _block_group(sb: ScheduledBlock) -> str:
 
 
 def _surname(j: Judge) -> str:
-    parts = [w for w in j.name.replace(",", " ").split() if not w.endswith(".") and w.upper() not in {"DVM", "JR", "SR"}]
+    parts = [
+        w for w in j.name.replace(",", " ").split() if not w.endswith(".") and w.upper() not in {"DVM", "JR", "SR"}
+    ]
     return parts[-1] if parts else j.name
 
 
@@ -84,18 +92,22 @@ class _Chart:
     def axis(self) -> str:
         ticks = []
         for t in self._every(60):
-            first = ' first' if t == self.t_min else ''
+            first = " first" if t == self.t_min else ""
             ticks.append(f'<div class="tick{first}" style="left:{self.x(t):.1f}px">{_e(t)}</div>')
         return f'<div class="axis" style="width:{self.width:.0f}px">{"".join(ticks)}</div>'
 
     def grid(self) -> str:
-        lines = [f'<div class="gl{" hour" if (t - self.t_min).minutes % 60 == 0 else ""}" style="left:{self.x(t):.1f}px"></div>'
-                 for t in self._every(30)]
+        lines = [
+            f'<div class="gl{" hour" if (t - self.t_min).minutes % 60 == 0 else ""}" '
+            f'style="left:{self.x(t):.1f}px"></div>'
+            for t in self._every(30)
+        ]
         return "".join(lines)
 
 
-def _program_section(idx: int, label: str, program: JudgingProgram, res: ValidationResult,
-                     chart: _Chart, p: ShowParameters) -> str:
+def _program_section(
+    idx: int, label: str, program: JudgingProgram, res: ValidationResult, chart: _Chart, p: ShowParameters
+) -> str:
     show = program.show
     plan = program.groups
     pinned = pinned_ids(program)
@@ -121,7 +133,10 @@ def _program_section(idx: int, label: str, program: JudgingProgram, res: Validat
         if lbl in bad_blocks:
             cls.append("bad")
         names = [f"{e.entries} {e.name}" for e in sb.block.events]
-        tip = [f"{sb.judge.name}", f"{sb.ring} · {sb.start}–{sb.end} · {sb.block.entries} dogs, {sb.block.duration.minutes:.0f} min"]
+        tip = [
+            f"{sb.judge.name}",
+            f"{sb.ring} · {sb.start}–{sb.end} · {sb.block.entries} dogs, {sb.block.duration.minutes:.0f} min",
+        ]
         if id(sb) in pinned:
             tip.append("pinned")
         tip += [""] + [f"{sb.start + off}  {e.entries:>3} {e.name}" for e, off in sb.block.offsets()]
@@ -132,16 +147,21 @@ def _program_section(idx: int, label: str, program: JudgingProgram, res: Validat
         short = names[0] if len(names) == 1 else f"{names[0]} +{len(names) - 1}"
         warn = '<span class="warn">!</span>' if lbl in bad_blocks else ""
         conf = f'<span class="conf">{cm:.0f}′</span>' if cm >= 1 and _px(sb.block.duration) >= 70 else ""
-        return (f'<div class="{" ".join(cls)}" style="left:{chart.x(sb.start):.1f}px;width:{max(2.0, _px(sb.block.duration)):.1f}px" '
-                f'data-tip="{_e(chr(10).join(tip).strip())}">{warn}<b>{_e(_surname(sb.judge))}</b> '
-                f'<span class="sub">{_e(short)}</span>{conf}</div>')
+        return (
+            f'<div class="{" ".join(cls)}" '
+            f'style="left:{chart.x(sb.start):.1f}px;width:{max(2.0, _px(sb.block.duration)):.1f}px" '
+            f'data-tip="{_e(chr(10).join(tip).strip())}">{warn}<b>{_e(_surname(sb.judge))}</b> '
+            f'<span class="sub">{_e(short)}</span>{conf}</div>'
+        )
 
     def lunch_div(br) -> str:
         if br.length is None:
             return ""
         tip = f"{br.judge.name}\nlunch {br.start}–{br.end} ({br.length})"
-        return (f'<div class="lunch" style="left:{chart.x(br.start):.1f}px;width:{_px(br.length):.1f}px" '
-                f'data-tip="{_e(tip)}">lunch</div>')
+        return (
+            f'<div class="lunch" style="left:{chart.x(br.start):.1f}px;width:{_px(br.length):.1f}px" '
+            f'data-tip="{_e(tip)}">lunch</div>'
+        )
 
     def groups_divs(judge: Judge | None = None) -> str:
         tl = res.timeline
@@ -154,26 +174,37 @@ def _program_section(idx: int, label: str, program: JudgingProgram, res: Validat
                 continue
             if s.end <= s.start:
                 continue
-            tip = (f"{s.group.value} Group · {s.start}–{s.end}\n{show.group_entrants(s.group)} entrants"
-                   f"\njudge: {gj.name if gj else '?'}\nbreeds done {s.breeds_done}, ready {s.ready}"
-                   + (f"\nwaited {s.wait.minutes:.0f} min" if s.wait.minutes > 0.5 else ""))
-            out.append(f'<div class="grp g-{_GROUP_KEY[s.group]}" style="left:{chart.x(s.start):.1f}px;'
-                       f'width:{_px(s.end - s.start):.1f}px" data-tip="{_e(tip)}">{_e(s.group.value)}</div>')
+            tip = (
+                f"{s.group.value} Group · {s.start}–{s.end}\n{show.group_entrants(s.group)} entrants"
+                f"\njudge: {gj.name if gj else '?'}\nbreeds done {s.breeds_done}, ready {s.ready}"
+                + (f"\nwaited {s.wait.minutes:.0f} min" if s.wait.minutes > 0.5 else "")
+            )
+            out.append(
+                f'<div class="grp g-{_GROUP_KEY[s.group]}" style="left:{chart.x(s.start):.1f}px;'
+                f'width:{_px(s.end - s.start):.1f}px" data-tip="{_e(tip)}">{_e(s.group.value)}</div>'
+            )
         if judge is None or judge == show.bis_judge:
-            tip = f"Best in Show · {tl.bis_start}–{tl.bis_end}\n{show.bis_entrants()} entrants\njudge: {show.bis_judge.name if show.bis_judge else '?'}"
-            out.append(f'<div class="grp bis" style="left:{chart.x(tl.bis_start):.1f}px;'
-                       f'width:{_px(tl.bis_end - tl.bis_start):.1f}px" data-tip="{_e(tip)}">BIS</div>')
+            bis_judge = show.bis_judge.name if show.bis_judge else "?"
+            tip = f"Best in Show · {tl.bis_start}–{tl.bis_end}\n{show.bis_entrants()} entrants\njudge: {bis_judge}"
+            out.append(
+                f'<div class="grp bis" style="left:{chart.x(tl.bis_start):.1f}px;'
+                f'width:{_px(tl.bis_end - tl.bis_start):.1f}px" data-tip="{_e(tip)}">BIS</div>'
+            )
         return "".join(out)
 
     marker = ""
     if plan and plan.start is not None:
-        marker = (f'<div class="mark" style="left:{chart.x(plan.start):.1f}px" '
-                  f'data-tip="{_e(f"published group start {plan.start}")}"></div>')
+        marker = (
+            f'<div class="mark" style="left:{chart.x(plan.start):.1f}px" '
+            f'data-tip="{_e(f"published group start {plan.start}")}"></div>'
+        )
 
     def row(label_html: str, content: str, cls: str = "", tip: str = "") -> str:
         t = f' data-tip="{_e(tip)}"' if tip else ""
-        return (f'<div class="row {cls}"><div class="rl"{t}>{label_html}</div>'
-                f'<div class="lane" style="width:{chart.width:.0f}px">{chart.grid()}{marker}{content}</div></div>')
+        return (
+            f'<div class="row {cls}"><div class="rl"{t}>{label_html}</div>'
+            f'<div class="lane" style="width:{chart.width:.0f}px">{chart.grid()}{marker}{content}</div></div>'
+        )
 
     group_rings = set(plan.rings) if plan else set(show.group_rings)
     rings: list[Ring] = sorted({sb.ring for sb in program.blocks} | group_rings, key=lambda r: r.number)
@@ -184,12 +215,16 @@ def _program_section(idx: int, label: str, program: JudgingProgram, res: Validat
         is_g = ring in group_rings
         if is_g and ring == min(group_rings, key=lambda r: r.number):
             content += groups_divs()
-        ring_rows.append(row(f'{_e(ring)}{" <span class=gr>groups</span>" if is_g else ""}', content,
-                             "grow" if is_g else ""))
+        ring_rows.append(
+            row(f"{_e(ring)}{' <span class=gr>groups</span>' if is_g else ''}", content, "grow" if is_g else "")
+        )
 
-    judges = sorted({sb.judge for sb in program.blocks} | set(show.group_judges.values())
-                    | ({show.bis_judge} if show.bis_judge else set()),
-                    key=lambda j: (min((sb.start for sb in program.judge_schedule(j)), default=TimeOfDay.at(24)), j.name))
+    judges = sorted(
+        {sb.judge for sb in program.blocks}
+        | set(show.group_judges.values())
+        | ({show.bis_judge} if show.bis_judge else set()),
+        key=lambda j: (min((sb.start for sb in program.judge_schedule(j)), default=TimeOfDay.at(24)), j.name),
+    )
     judge_rows = []
     for j in judges:
         content = "".join(block_div(sb) for sb in program.judge_schedule(j))
@@ -202,7 +237,8 @@ def _program_section(idx: int, label: str, program: JudgingProgram, res: Validat
         tip = f"{j.name}\n{load} entries" + (f"\njudges: {', '.join(roles)}" if roles else "")
         tip += "".join("\n" + m for m in bad_judges.get(j.name, []))
         warn = '<span class="warn">!</span>' if j.name in bad_judges else ""
-        lbl = f'{warn}{_e(_surname(j))}{" <span class=gr>" + _e("/".join(r[:4] for r in roles)) + "</span>" if roles else ""}'
+        role_tag = f" <span class=gr>{_e('/'.join(r[:4] for r in roles))}</span>" if roles else ""
+        lbl = f"{warn}{_e(_surname(j))}{role_tag}"
         judge_rows.append(row(lbl, content, "", tip))
 
     m = res.metrics
@@ -215,11 +251,16 @@ def _program_section(idx: int, label: str, program: JudgingProgram, res: Validat
         ("ring changes", str(res.soft.get("S2_ring_changes", 0) + res.soft.get("S2_ring_changes_at_lunch", 0))),
         ("objective", f"{res.objective:.0f}" if res.objective is not None else "–"),
     ]
-    stat_html = "".join(f'<div class="stat"><div class="k">{_e(k)}</div><div class="v">{_e(v)}</div></div>' for k, v in stats)
+    stat_html = "".join(
+        f'<div class="stat"><div class="k">{_e(k)}</div><div class="v">{_e(v)}</div></div>' for k, v in stats
+    )
     order = " → ".join(s.group.value for s in res.timeline.groups) if res.timeline else ""
     if res.violations:
         items = "".join(f"<li><b>{_e(v.code)}</b> {_e(v.subject)}: {_e(v.message)}</li>" for v in res.violations)
-        findings = f'<details class="find"><summary>{len(res.violations)} hard-constraint violation(s)</summary><ul>{items}</ul></details>'
+        findings = (
+            f'<details class="find"><summary>{len(res.violations)} hard-constraint violation(s)</summary>'
+            f"<ul>{items}</ul></details>"
+        )
     else:
         findings = '<p class="ok">No hard-constraint violations.</p>'
     soft = " · ".join(f"{_e(k)} {v:g}" for k, v in res.soft.items())
@@ -253,17 +294,20 @@ _CSS = """
 --sporting:#6ea2ff;--hound:#e3a64a;--working:#f0705f;--terrier:#a88bff;--toy:#f07fbf;--nonsporting:#3fc9b2;--herding:#8cc659;
 --misc:#a7a7b0;--other:#c79a78;--lunch:#77777f;--mark:#eee}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.4 -apple-system,BlinkMacSystemFont,"Segoe \
+UI",Roboto,sans-serif}
 main{max-width:100%;padding:16px}
 h1{font-size:20px;margin:0 0 4px} h2{font-size:16px;margin:24px 0 8px}
 .meta,.order,.soft{color:var(--muted);margin:4px 0}
 .soft{font-size:12px}
 .controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
-.controls button{font:inherit;padding:4px 12px;border:1px solid var(--line);background:var(--panel);color:var(--fg);border-radius:6px;cursor:pointer}
+.controls button{font:inherit;padding:4px 12px;border:1px solid \
+var(--line);background:var(--panel);color:var(--fg);border-radius:6px;cursor:pointer}
 .controls button[aria-pressed="true"]{border-color:var(--fg);font-weight:600}
 .legend{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
 .legend span{display:inline-flex;align-items:center;gap:4px}
-.legend i{width:12px;height:12px;border-radius:3px;display:inline-block;background:color-mix(in srgb,var(--c) 30%,var(--panel));border-left:3px solid var(--c)}
+.legend i{width:12px;height:12px;border-radius:3px;display:inline-block;background:color-mix(in srgb,var(--c) \
+30%,var(--panel));border-left:3px solid var(--c)}
 .stats{display:flex;gap:8px;flex-wrap:wrap}
 .stat{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 10px;min-width:88px}
 .stat .k{font-size:11px;color:var(--muted)} .stat .v{font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}
@@ -286,7 +330,8 @@ padding:0 8px;display:flex;align-items:center;gap:4px;font-size:12px;white-space
 font-size:11px;padding:2px 4px;line-height:1.25;cursor:default}
 .blk{background:color-mix(in srgb,var(--c) 22%,var(--panel));border-left:3px solid var(--c)}
 .blk .sub{display:block;color:var(--muted);text-overflow:ellipsis;overflow:hidden}
-.blk.pinned{background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--c) 22%,var(--panel)) 0 6px,var(--panel) 6px 10px)}
+.blk.pinned{background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--c) 22%,var(--panel)) 0 \
+6px,var(--panel) 6px 10px)}
 .blk.bad{outline:2px solid var(--bad);outline-offset:-2px}
 .warn{color:var(--bad);font-weight:700;margin-right:3px}
 .badtag{color:var(--bad);font-weight:700}
@@ -323,8 +368,9 @@ setView(v);
 """
 
 
-def render_html(programs: list[tuple[str, JudgingProgram]], params: ShowParameters | None = None,
-                title: str | None = None) -> str:
+def render_html(
+    programs: list[tuple[str, JudgingProgram]], params: ShowParameters | None = None, title: str | None = None
+) -> str:
     """One page charting ``programs`` (label, program) on a shared time axis."""
     p = params or ShowParameters()
     results = [(label, prog, validate(prog, p)) for label, prog in programs]
@@ -343,11 +389,13 @@ def render_html(programs: list[tuple[str, JudgingProgram]], params: ShowParamete
 <title>{_e(head)}</title><style>{_CSS}</style></head>
 <body><main>
 <h1>{_e(head)}</h1>
-<p class="meta">{_e(show.date)} · planned at the judges' rates (25 dogs/hr) · groups and BIS at upper-bound durations</p>
+<p class="meta">{_e(show.date)} · planned at the judges' rates (25 dogs/hr) · groups and BIS at upper-bound \
+durations</p>
 <div class="controls">
   <button data-view="rings" aria-pressed="true">By ring</button>
   <button data-view="judges" aria-pressed="false">By judge</button>
-  <div class="legend">{legend}<span>▨ pinned</span><span style="color:var(--bad)">▢ violation</span><span>⋮ published group start</span></div>
+  <div class="legend">{legend}<span>▨ pinned</span><span style="color:var(--bad)">▢ violation</span><span>⋮ published \
+group start</span></div>
 </div>
 {sections}
 </main><div id="tip"></div><script>{_JS}</script></body></html>

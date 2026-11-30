@@ -144,8 +144,16 @@ class _Placement:
 _RULE = -1  # lunch at the first block boundary inside the lunch window
 
 
-def _place_chain(judge: Judge, blocks: list[Block], ring: Ring, ring_cal: Calendar, judge_cal: Calendar,
-                 show: Show, p: ShowParameters, lunch_before: int | None = _RULE) -> _Placement:
+def _place_chain(
+    judge: Judge,
+    blocks: list[Block],
+    ring: Ring,
+    ring_cal: Calendar,
+    judge_cal: Calendar,
+    show: Show,
+    p: ShowParameters,
+    lunch_before: int | None = _RULE,
+) -> _Placement:
     """Place the judge's blocks in order in ``ring``, each as early as possible.
 
     ``lunch_before`` is the index of the block lunch comes before, None for no lunch, or
@@ -174,8 +182,10 @@ def _place_chain(judge: Judge, blocks: list[Block], ring: Ring, ring_cal: Calend
 
 def _lunch_gap(judge: Judge, placement: _Placement, show: Show, p: ShowParameters) -> Break | None:
     """A gap of lunch length in the judge's whole day (pinned blocks included), as a Break."""
-    items = sorted([(sb.start, sb.end, sb.ring) for sb in placement.blocks]
-                   + [(sb.start, sb.end, sb.ring) for sb in show.pinned if sb.judge == judge])
+    items = sorted(
+        [(sb.start, sb.end, sb.ring) for sb in placement.blocks]
+        + [(sb.start, sb.end, sb.ring) for sb in show.pinned if sb.judge == judge]
+    )
     for (_, a_end, ring), (b_start, _, _) in zip(items, items[1:]):
         start = max(a_end, p.lunch_window[0]).ceil(p.slot)  # the lunch must start in the window (H6)
         if start <= p.lunch_window[1] and b_start - start >= p.lunch_min:
@@ -183,8 +193,15 @@ def _lunch_gap(judge: Judge, placement: _Placement, show: Show, p: ShowParameter
     return None
 
 
-def _place_judge(judge: Judge, blocks: list[Block], ring: Ring, ring_cal: Calendar, judge_cal: Calendar,
-                 show: Show, p: ShowParameters) -> _Placement:
+def _place_judge(
+    judge: Judge,
+    blocks: list[Block],
+    ring: Ring,
+    ring_cal: Calendar,
+    judge_cal: Calendar,
+    show: Show,
+    p: ShowParameters,
+) -> _Placement:
     """Place the chain; if the day needs lunch (H6), make sure it has a lunch-length gap."""
     work = Duration.total(e.duration for e in show.events_for(judge))  # pinned blocks count toward the day
     if work <= p.lunch_required_after:
@@ -211,8 +228,9 @@ def _place_judge(judge: Judge, blocks: list[Block], ring: Ring, ring_cal: Calend
     return min(tries, key=lambda x: x.end) if tries else pl
 
 
-def _urgency(judge: Judge, order: list[JudgingEvent], show: Show, bound: FinishBound,
-             p: ShowParameters) -> TimeOfDay | None:
+def _urgency(
+    judge: Judge, order: list[JudgingEvent], show: Show, bound: FinishBound, p: ShowParameters
+) -> TimeOfDay | None:
     """Latest time the judge could start and still meet the relaxed group schedule (smaller = more
     urgent); None if no group waits for them."""
     done = Duration.ZERO
@@ -222,12 +240,17 @@ def _urgency(judge: Judge, order: list[JudgingEvent], show: Show, bound: FinishB
         if e.feeds_group is not None:
             last_of[e.feeds_group] = done
     needed = [bound.group_starts[g] - w for g, w in last_of.items() if g in bound.group_starts]
-    needed += [bound.group_starts[g] - (bound.judge_free[judge] - show.start)
-               for g, gj in show.group_judges.items() if gj == judge and g in bound.group_starts]
+    needed += [
+        bound.group_starts[g] - (bound.judge_free[judge] - show.start)
+        for g, gj in show.group_judges.items()
+        if gj == judge and g in bound.group_starts
+    ]
     return min(needed, default=None)
 
 
-def greedy_program(show: Show, params: ShowParameters | None = None, options: GreedyOptions | None = None) -> JudgingProgram:
+def greedy_program(
+    show: Show, params: ShowParameters | None = None, options: GreedyOptions | None = None
+) -> JudgingProgram:
     p = (params or ShowParameters()).for_show(show)
     o = options or GreedyOptions()
     bound = finish_lower_bound(show, p)
@@ -250,8 +273,9 @@ def greedy_program(show: Show, params: ShowParameters | None = None, options: Gr
         order = running_order(evs, rank)
         work = Duration.total(e.duration for e in evs)
         urgency = _urgency(j, order, show, bound, p)
-        plans.append(((urgency is None, urgency or TimeOfDay.MIDNIGHT), -work, j.name, j,
-                      pack_blocks(j, order, o.max_block)))
+        plans.append(
+            ((urgency is None, urgency or TimeOfDay.MIDNIGHT), -work, j.name, j, pack_blocks(j, order, o.max_block))
+        )
     plans.sort(key=lambda x: x[:3])
 
     group_rings = set(show.group_rings)
@@ -259,7 +283,9 @@ def greedy_program(show: Show, params: ShowParameters | None = None, options: Gr
     breaks: list[Break] = []
     for _, _, _, judge, jblocks in plans:
         need = max(b.min_ring for b in jblocks)  # H16: one ring all day, so it must fit every block
-        fits = [r for r in show.rings if r.size >= need] or [r for r in show.rings if r.size == max(x.size for x in show.rings)]
+        fits = [r for r in show.rings if r.size >= need] or [
+            r for r in show.rings if r.size == max(x.size for x in show.rings)
+        ]
         options_ = [_place_judge(judge, jblocks, r, ring_cal[r], judge_cal[judge], show, p) for r in fits]
         best = min(options_, key=lambda pl: (pl.ring in group_rings and pl.end > groups_target, pl.end, pl.ring.number))
         for sb in best.blocks:

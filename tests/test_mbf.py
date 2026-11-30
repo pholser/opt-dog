@@ -91,7 +91,8 @@ def test_a_stint_continued_in_the_next_column_keeps_its_ring_and_judge(parsed):
     blocks = parsed["jpg1134.pdf"].program.blocks
     late = [sb for sb in blocks if sb.judge.name.startswith("Dr. Andrea") and sb.start == TimeOfDay.at(12, 30)]
     assert [(sb.ring.number, [e.name for e in sb.block.events]) for sb in late] == [
-        (1, ["Chinese Cresteds", "Japanese Chin", "Afghan Hounds"])]
+        (1, ["Chinese Cresteds", "Japanese Chin", "Afghan Hounds"])
+    ]
 
 
 def test_csv_round_trip(parsed, tmp_path):
@@ -100,8 +101,10 @@ def test_csv_round_trip(parsed, tmp_path):
     p1 = read_program(tmp_path)
 
     def sig(p):
-        return sorted((sb.ring.number, sb.judge.name, sb.start, tuple((e.name, e.entries, e.counts) for e in sb.block.events))
-                      for sb in p.blocks)
+        return sorted(
+            (sb.ring.number, sb.judge.name, sb.start, tuple((e.name, e.entries, e.counts) for e in sb.block.events))
+            for sb in p.blocks
+        )
 
     assert sig(p0) == sig(p1)
     assert p1.show.closing_time == TimeOfDay.at(19)

@@ -149,7 +149,10 @@ def _is_all_breed_section(title: str) -> bool:
     t = title.lower()
     return not (
         any(_is_subtitle(part) for part in title.split(" / "))
-        or "beginner puppy" in t or "fss" in t or "club" in t or "specialty" in t
+        or "beginner puppy" in t
+        or "fss" in t
+        or "club" in t
+        or "specialty" in t
     )
 
 
@@ -181,7 +184,9 @@ class BradshawParser:
                 cross_check_index(pd.report, blocks, idx)
         else:
             for pd in out:
-                pd.report.notes.append(f"found {len(indexes)} breed indexes for {len(out)} all-breed days; not cross-checked")
+                pd.report.notes.append(
+                    f"found {len(indexes)} breed indexes for {len(out)} all-breed days; not cross-checked"
+                )
         return out
 
     # ---------------------------------------------------------------- scanning
@@ -344,7 +349,12 @@ class BradshawParser:
                     ):
                         breed = False
                         last_event_obedience = True
-                    elif RE_SWEEPS.search(name) or "sweep" in low or " swps" in low or re.search(r"\b(head type|movement)$", low):
+                    elif (
+                        RE_SWEEPS.search(name)
+                        or "sweep" in low
+                        or " swps" in low
+                        or re.search(r"\b(head type|movement)$", low)
+                    ):
                         breed = False
                     cur.events.append(RawEvent(name, breed, entries, counts))
                     if all_breed == section_all_breed:
@@ -383,13 +393,21 @@ class BradshawParser:
             columns_order: list[str] = []
             for ln in lines:
                 for m in re.finditer(
-                    r"(Variety|NOHS)\s+Group(?:s| Judging)\s+will start\s+at\s+([\d:]+\s*[ap]\.?m\.?)\s+in\s+Rings?\s+([\d\s,\-and]+\d)",
+                    r"(Variety|NOHS)\s+Group(?:s| Judging)\s+will start\s+at\s+([\d:]+\s*[ap]\.?m\.?)"
+                    r"\s+in\s+Rings?\s+([\d\s,\-and]+\d)",
                     ln,
                     re.I,
                 ):
                     columns_order.append(m.group(1).lower())
                     if m.group(1).lower() == "variety":
-                        info["start"] = parse_time(m.group(2).replace(" ", " ").upper().replace("PM", " PM").replace("AM", " AM").replace("  ", " "))
+                        info["start"] = parse_time(
+                            m.group(2)
+                            .replace(" ", " ")
+                            .upper()
+                            .replace("PM", " PM")
+                            .replace("AM", " AM")
+                            .replace("  ", " ")
+                        )
                         info["rings"] = tuple(int(x) for x in re.findall(r"\d+", m.group(3)))
                         if "-" in m.group(3):
                             a, b = info["rings"][:2]
@@ -398,9 +416,7 @@ class BradshawParser:
                     if "variety" in columns_order or not columns_order:
                         columns_order = (columns_order or ["variety"]) + ["nohs"]
             variety_col = columns_order.index("variety") if "variety" in columns_order else 0
-            side_by_side = len(columns_order) >= 2 and any(
-                len(_split_group_pairs(ln)) == 2 for ln in lines
-            )
+            side_by_side = len(columns_order) >= 2 and any(len(_split_group_pairs(ln)) == 2 for ln in lines)
             section = "variety" if not columns_order else columns_order[0]
             for ln in lines:
                 if re.search(r"Variety Group", ln) and not side_by_side:
@@ -471,11 +487,15 @@ class BradshawParser:
             if evs:
                 scheduled.append(ScheduledBlock(Block(j, tuple(evs)), ring_of(rb.ring), rb.start))
         if other_competitions:
-            report.not_kept.append(f"{other_competitions} events of other competitions on the program "
-                                   "(special attractions, concurrent specialties)")
+            report.not_kept.append(
+                f"{other_competitions} events of other competitions on the program "
+                "(special attractions, concurrent specialties)"
+            )
         if not_breed_judging:
-            report.not_kept.append(f"{not_breed_judging} events of the all-breed show that are not breed judging "
-                                   "(sweepstakes, Junior Showmanship, obedience, rally)")
+            report.not_kept.append(
+                f"{not_breed_judging} events of the all-breed show that are not breed judging "
+                "(sweepstakes, Junior Showmanship, obedience, rally)"
+            )
 
         # breaks: length = gap until that judge's next block (of any competition), if any
         breaks = []
@@ -488,10 +508,7 @@ class BradshawParser:
         # totals checks, over every event listed
         for ring_no, jname, stated, lo, hi in day.subtotals:
             parsed = sum(
-                e.entries
-                for rb in day.blocks[lo:hi]
-                if rb.ring == ring_no and rb.judge == jname
-                for e in rb.events
+                e.entries for rb in day.blocks[lo:hi] if rb.ring == ring_no and rb.judge == jname for e in rb.events
             )
             report.checks.append((f"ring {ring_no} {jname} subtotal", stated, parsed))
         main_entries = sum(e.entries for rb in day.blocks if rb.all_breed for e in rb.events)
@@ -501,7 +518,10 @@ class BradshawParser:
         else:
             report.notes.append("no 'Total Dog Entries in Show' line for the all-breed section")
         breed_entries = sum(e.entries for e in events)
-        report.notes.append(f"Total Dogs in Show (unique dogs, informational): {main.stated_total}; breed entries parsed: {breed_entries}")
+        report.notes.append(
+            f"Total Dogs in Show (unique dogs, informational): {main.stated_total}; "
+            f"breed entries parsed: {breed_entries}"
+        )
 
         if not scheduled:
             raise ValueError(f"{show_name} {date}: no all-breed judging found")
@@ -592,7 +612,11 @@ def _resolve_judge(raw: str, judges: list[Judge], report: ParseReport) -> Judge 
         partial = surname_l in j.name.lower()
         if not (exact or partial):
             continue
-        g_ok = title is None or _TITLE_GENDER.get(title) is None or _TITLE_GENDER.get(title) == _TITLE_GENDER.get(jtitle(j))
+        g_ok = (
+            title is None
+            or _TITLE_GENDER.get(title) is None
+            or _TITLE_GENDER.get(title) == _TITLE_GENDER.get(jtitle(j))
+        )
         scored.append(((exact, title == jtitle(j), g_ok), j))
     if not scored:
         report.notes.append(f"group/BIS judge not found among breed judges: {raw!r}")
@@ -615,7 +639,9 @@ def _guess_show_name(cover: str) -> str:
 
 def _cover_dates(cover: str) -> dict[str, str]:
     out: dict[str, str] = {}
-    for m in re.finditer(r"(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),\s+([A-Z][a-z]+ \d{1,2}, \d{4})", cover):
+    for m in re.finditer(
+        r"(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),\s+([A-Z][a-z]+ \d{1,2}, \d{4})", cover
+    ):
         out.setdefault(m.group(1).upper(), f"{m.group(1)}, {m.group(2)}")
     return out
 

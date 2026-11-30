@@ -248,9 +248,12 @@ def packed_blocks(chains: dict[Judge, Chain], cap: Duration, short_dogs: int) ->
 # --------------------------------------------------------------------------- solving
 
 
-def solve_placement(show: Show, params: ShowParameters | None = None,
-                    blocks: dict[Judge, list[Block]] | None = None,
-                    options: PlacementOptions | None = None) -> PlacementResult:
+def solve_placement(
+    show: Show,
+    params: ShowParameters | None = None,
+    blocks: dict[Judge, list[Block]] | None = None,
+    options: PlacementOptions | None = None,
+) -> PlacementResult:
     """Step 1: place given blocks (default: the greedy's) in rings and times."""
     p = (params or ShowParameters()).for_show(show)
     o = options or PlacementOptions()
@@ -272,8 +275,9 @@ def _greedy_start(show: Show, p: ShowParameters, o: PlacementOptions) -> tuple[d
         return chains, greedy
 
 
-def solve_formation(show: Show, params: ShowParameters | None = None,
-                    options: PlacementOptions | None = None) -> PlacementResult:
+def solve_formation(
+    show: Show, params: ShowParameters | None = None, options: PlacementOptions | None = None
+) -> PlacementResult:
     """Step 3a: keep each judge's running order (the greedy's), let the solver choose where
     blocks break, where lunch falls, and each block's ring and start."""
     p = (params or ShowParameters()).for_show(show)
@@ -283,8 +287,9 @@ def solve_formation(show: Show, params: ShowParameters | None = None,
     return _solve(m, o, hint)
 
 
-def solve_ordering(show: Show, params: ShowParameters | None = None,
-                   options: PlacementOptions | None = None) -> PlacementResult:
+def solve_ordering(
+    show: Show, params: ShowParameters | None = None, options: PlacementOptions | None = None
+) -> PlacementResult:
     """Step 3b: as 3a, and the solver also orders each judge's groups and, within a group,
     its ground / table / ramp runs."""
     p = (params or ShowParameters()).for_show(show)
@@ -321,10 +326,15 @@ def _solve(m: _Model, o: PlacementOptions, hint_prog: JudgingProgram | None) -> 
         t = time.perf_counter()
         status = solver.solve(m.model)
         good = status in ok
-        phases.append(PhaseStats(name, solver.status_name(status),
-                                     solver.objective_value / scale if good else None,
-                                     solver.best_objective_bound / scale if good else None,
-                                     time.perf_counter() - t))
+        phases.append(
+            PhaseStats(
+                name,
+                solver.status_name(status),
+                solver.objective_value / scale if good else None,
+                solver.best_objective_bound / scale if good else None,
+                time.perf_counter() - t,
+            )
+        )
         if good:
             m.keep_solution_as_hint(solver)
         return good
@@ -375,12 +385,14 @@ def _solve(m: _Model, o: PlacementOptions, hint_prog: JudgingProgram | None) -> 
     if timeline is not None:
         finish = TimeOfDay(round(timeline.finish.minutes, 1))  # the model works in tenths of a minute
     costs = {k: float(solver.value(v)) for k, v in m.cost_terms.items()}
-    return PlacementResult(program, finish, bound, phases, costs,
-                           Duration.from_units(solver.value(m.idle), SCALE), idle_min)
+    return PlacementResult(
+        program, finish, bound, phases, costs, Duration.from_units(solver.value(m.idle), SCALE), idle_min
+    )
 
 
-def solve_packing(show: Show, params: ShowParameters | None = None,
-                  options: PlacementOptions | None = None) -> PlacementResult:
+def solve_packing(
+    show: Show, params: ShowParameters | None = None, options: PlacementOptions | None = None
+) -> PlacementResult:
     """Step 3c: as 3b, with the breeds inside each run ordered to pack into full blocks."""
     p = (params or ShowParameters()).for_show(show)
     o = options or PlacementOptions()
@@ -420,8 +432,12 @@ class _Model:
             if n == 1:
                 arcs = {(0, 1): True, (1, 0): True}
             else:
-                arcs = {(a, b): md.new_bool_var(f"arc_{j.name}_{a}_{b}")
-                        for a in range(n + 1) for b in range(n + 1) if a != b}
+                arcs = {
+                    (a, b): md.new_bool_var(f"arc_{j.name}_{a}_{b}")
+                    for a in range(n + 1)
+                    for b in range(n + 1)
+                    if a != b
+                }
                 md.add_circuit([(a, b, lit) for (a, b), lit in arcs.items()])
                 # each group class is entered once: its segments are contiguous
                 for cls in {s.cls for s in segs}:
@@ -429,8 +445,9 @@ class _Model:
                     md.add(sum(lit for (a, b), lit in arcs.items() if b in inside and a not in inside) == 1)
             self.arcs[j] = arcs
             for q, seg in enumerate(segs, 1):
-                self.preds[id(seg.events[0])] = [(None if a == 0 else id(segs[a - 1].events[-1]), lit)
-                                                 for (a, b), lit in arcs.items() if b == q]
+                self.preds[id(seg.events[0])] = [
+                    (None if a == 0 else id(segs[a - 1].events[-1]), lit) for (a, b), lit in arcs.items() if b == q
+                ]
 
         # ------------------------------------------------------------------ events
         # per event id: start s (var or var + const), cut c (bool or literal), ring literals x
@@ -550,7 +567,9 @@ class _Model:
                         md.add(s == end).only_enforce_if([a, c.negated()])
                         if free_of[j]:
                             md.add(self.bs[u] == self.bs[pu]).only_enforce_if([a, c.negated()])
-                            md.add(self.acc[u] == self.acc[pu] + seg.events[0].entries).only_enforce_if([a, c.negated()])
+                            md.add(self.acc[u] == self.acc[pu] + seg.events[0].entries).only_enforce_if(
+                                [a, c.negated()]
+                            )
                 changes.append((j, u, same.negated()))
 
         # S9: a block that closes with too few dogs (a judge whose whole chain is small is exempt)
@@ -571,7 +590,9 @@ class _Model:
                         for (a, b), lit in self.arcs[j].items():
                             if a == q:
                                 nc = True if b == 0 else self.c[id(segs[b - 1].events[0])]
-                                md.add_implication(lit, closes) if nc is True else md.add_bool_or([lit.negated(), nc.negated(), closes])
+                                md.add_implication(lit, closes) if nc is True else md.add_bool_or(
+                                    [lit.negated(), nc.negated(), closes]
+                                )
                         conds = [closes]
                     if closes is False:
                         continue
@@ -588,8 +609,11 @@ class _Model:
             first, last = ids[0], ids[-1]
             size = sum(self.d[u] for u in ids)
             for r in rings:
-                ring_iv[r].append(md.new_optional_fixed_size_interval_var(self.s[first], size, self.x[first][r],
-                                                                     f"rv_{first}_{r.number}"))
+                ring_iv[r].append(
+                    md.new_optional_fixed_size_interval_var(
+                        self.s[first], size, self.x[first][r], f"rv_{first}_{r.number}"
+                    )
+                )
             self.run_end[first] = self.s[last] + self.d[last]
 
         pinned_spans: dict[Judge, list[list[int]]] = defaultdict(list)
@@ -669,8 +693,9 @@ class _Model:
             md.add_no_overlap(ivs)
 
         # ------------------------------------------------------------------ groups
-        pinned_event_end = {id(e): _u(sb.start + off + e.duration)
-                            for sb in show.pinned for e, off in sb.block.offsets()}
+        pinned_event_end = {
+            id(e): _u(sb.start + off + e.duration) for sb in show.pinned for e, off in sb.block.offsets()
+        }
 
         def event_end(e):
             u = id(e)
@@ -816,12 +841,15 @@ class _Model:
         }
         self.cost_terms = {k: (v if not isinstance(v, int) else md.new_constant(v)) for k, v in self.cost_terms.items()}
         self.structure = md.new_int_var(0, 10**9, "structure")
-        md.add(self.structure == iw(w.ring_change_at_lunch) * sum(chg_all)
-                          + iw(w.ring_change - w.ring_change_at_lunch) * sum(chg_off)
-                          + iw(w.short_block) * sum(short_terms)
-                          + iw(w.lunch_split) * sum(splits)
-                          + iw(w.equipment_switch) * equipment
-                          + iw(w.block_count) * blocks_expr)
+        md.add(
+            self.structure
+            == iw(w.ring_change_at_lunch) * sum(chg_all)
+            + iw(w.ring_change - w.ring_change_at_lunch) * sum(chg_off)
+            + iw(w.short_block) * sum(short_terms)
+            + iw(w.lunch_split) * sum(splits)
+            + iw(w.equipment_switch) * equipment
+            + iw(w.block_count) * blocks_expr
+        )
 
     # ---------------------------------------------------------------------- S1 exhibitor conflicts
     def conflict_cost(self) -> cp_model.LinearExprT | None:
@@ -834,8 +862,11 @@ class _Model:
         md, H = self.model, self.H
         margin = _u(self.p.exhibitor_travel)
         index = {r: i for i, r in enumerate(dict.fromkeys(list(self.rings) + [sb.ring for sb in self.show.pinned]), 1)}
-        pinned = {id(e): ((sb.start + off).units(SCALE), index[sb.ring])
-                  for sb in self.show.pinned for e, off in sb.block.offsets()}
+        pinned = {
+            id(e): ((sb.start + off).units(SCALE), index[sb.ring])
+            for sb in self.show.pinned
+            for e, off in sb.block.offsets()
+        }
 
         def place(e: JudgingEvent):
             u = id(e)
@@ -915,7 +946,7 @@ class _Model:
                 idx = [i for i, e in enumerate(ev) if e.equipment is not None]
                 for a, b in zip(idx, idx[1:]):
                     if ev[a].equipment != ev[b].equipment:
-                        switch(ev[a], ev[b], ev[a + 1:b])
+                        switch(ev[a], ev[b], ev[a + 1 : b])
             for (a, b), lit in self.arcs[j].items():
                 if a == 0 or b == 0:
                     continue
@@ -923,7 +954,7 @@ class _Model:
                 ia, ib = ends(pa)[1], ends(pb)[0]
                 if ia is None or ib is None or pa[ia].equipment == pb[ib].equipment:
                     continue
-                switch(pa[ia], pb[ib], pa[ia + 1:] + pb[:ib], arc=lit)
+                switch(pa[ia], pb[ib], pa[ia + 1 :] + pb[:ib], arc=lit)
 
         # between judges: departures (a judge's last breed, a pinned block's last breed)
         # and arrivals (a judge's first breed, a pinned block's first breed)
@@ -975,8 +1006,8 @@ class _Model:
             sl = _u(sb.start + offs[id(last)])
             arrs.append((sb, {first.equipment: 1}, ring, sf, sf + _u(first.duration)))
             deps.append((sb, {last.equipment: 1}, ring, sl, sl + _u(last.duration)))
-        for (od, kd, xd, sd, ed) in deps:
-            for (oa, ka, xa, sa, _ea) in arrs:
+        for od, kd, xd, sd, ed in deps:
+            for oa, ka, xa, sa, _ea in arrs:
                 if od is oa:
                     continue
                 if isinstance(od, ScheduledBlock) and isinstance(oa, ScheduledBlock):
@@ -1100,7 +1131,11 @@ class _Model:
                 starts = c if isinstance(c, bool) else bool(solver.value(c))
                 if starts and current:
                     ring = next(r for r, x in self.x[head].items() if solver.value(x))
-                    out.append(ScheduledBlock(Block(j, tuple(current)), ring, TimeOfDay.from_units(solver.value(self.s[head]), SCALE)))
+                    out.append(
+                        ScheduledBlock(
+                            Block(j, tuple(current)), ring, TimeOfDay.from_units(solver.value(self.s[head]), SCALE)
+                        )
+                    )
                     current = []
                 if e is None:
                     break
@@ -1115,6 +1150,11 @@ class _Model:
             breaks.append(Break(j, ring, start, self.p.lunch_min))
         order = tuple(sorted(self.groups, key=lambda g: solver.value(self.tau[g])))
         order += tuple(g for g in VARIETY_GROUPS if g not in order)  # groups with no entries
-        plan = GroupsPlan(show.group_rings, TimeOfDay.from_units(solver.value(self.first), SCALE), order,
-                          dict(show.group_judges), show.bis_judge)
+        plan = GroupsPlan(
+            show.group_rings,
+            TimeOfDay.from_units(solver.value(self.first), SCALE),
+            order,
+            dict(show.group_judges),
+            show.bis_judge,
+        )
         return JudgingProgram(show, out, breaks, plan)

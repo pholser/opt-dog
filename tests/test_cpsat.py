@@ -39,13 +39,30 @@ def ev(breed, judge, n):
 
 
 def show_of(events, judges, rings=3):
-    return Show("T", "2026-01-01", list(judges), events, [Ring(i + 1) for i in range(rings)],
-                group_judges={g: G for g in VARIETY_GROUPS}, bis_judge=G, group_rings=(Ring(1),), start=TimeOfDay(480))
+    return Show(
+        "T",
+        "2026-01-01",
+        list(judges),
+        events,
+        [Ring(i + 1) for i in range(rings)],
+        group_judges={g: G for g in VARIETY_GROUPS},
+        bis_judge=G,
+        group_rings=(Ring(1),),
+        start=TimeOfDay(480),
+    )
 
 
 def test_small_show_is_valid_and_matches_the_validator():
-    show = show_of([ev("Pug", A, 25), ev("Boxer", A, 25), ev("Beagle (13 Inch)", B, 25), ev("Maltese", B, 10),
-                    ev("Golden Retriever", C, 20)], (A, B, C))
+    show = show_of(
+        [
+            ev("Pug", A, 25),
+            ev("Boxer", A, 25),
+            ev("Beagle (13 Inch)", B, 25),
+            ev("Maltese", B, 10),
+            ev("Golden Retriever", C, 20),
+        ],
+        (A, B, C),
+    )
     res = solve_placement(show, P0)
     assert res.optimal
     v = validate(res.program, P0)
@@ -57,7 +74,10 @@ def test_small_show_is_valid_and_matches_the_validator():
 def test_back_to_back_pinned_blocks_for_one_judge():
     # two pinned blocks 4 minutes apart: padding each by the travel margin must not make them clash
     p1, p2 = ev("Pug", C, 5), ev("Maltese", C, 5)
-    pins = [ScheduledBlock(Block(C, (p1,)), Ring(3), TimeOfDay(13 * 60)), ScheduledBlock(Block(C, (p2,)), Ring(3), TimeOfDay(13 * 60 + 16))]
+    pins = [
+        ScheduledBlock(Block(C, (p1,)), Ring(3), TimeOfDay(13 * 60)),
+        ScheduledBlock(Block(C, (p2,)), Ring(3), TimeOfDay(13 * 60 + 16)),
+    ]
     show = show_of([ev("Boxer", A, 25), ev("Beagle (13 Inch)", B, 25), p1, p2], (A, B, C))
     show.pinned = pins
     res = solve_placement(show, P0)
@@ -112,8 +132,13 @@ def test_ordering_on_parsed_shows(d):
 def test_ordering_keeps_groups_together_and_meets_table_runs():
     # greedy order: Golden (ground), ECS (table) | Greyhound (ground), Beagle (table): 3 switches.
     # Flipping one group's equipment order makes like meet like at the group boundary: 2.
-    events = [ev("Golden Retriever", A, 10), ev("English Cocker Spaniel", A, 10),
-              ev("Greyhound", A, 10), ev("Beagle (13 Inch)", A, 10), ev("Boxer", B, 25)]
+    events = [
+        ev("Golden Retriever", A, 10),
+        ev("English Cocker Spaniel", A, 10),
+        ev("Greyhound", A, 10),
+        ev("Beagle (13 Inch)", A, 10),
+        ev("Boxer", B, 25),
+    ]
     p = replace(P0, equipment_free_gap=Duration(10_000))  # no idle time makes a switch free
     res = solve_ordering(show_of(events, (A, B)), p)
     v = validate(res.program, p)

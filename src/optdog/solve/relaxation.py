@@ -58,8 +58,9 @@ class RelaxedBound:
         return self.status == "OPTIMAL"
 
 
-def relaxed_lower_bound(show: Show, params: ShowParameters | None = None,
-                        time_limit: float = 60.0, workers: int = 8) -> RelaxedBound:
+def relaxed_lower_bound(
+    show: Show, params: ShowParameters | None = None, time_limit: float = 60.0, workers: int = 8
+) -> RelaxedBound:
     p = (params or ShowParameters()).for_show(show)
     md = cp_model.CpModel()
     t0 = show.start.units(SCALE)
@@ -188,8 +189,16 @@ def relaxed_lower_bound(show: Show, params: ShowParameters | None = None,
     status = solver.solve(md)
     secs = time.perf_counter() - began
     good = status in (cp_model.OPTIMAL, cp_model.FEASIBLE)
-    relax = (TimeOfDay.from_units(solver.best_objective_bound, SCALE) if good or status == cp_model.UNKNOWN
-             else combinatorial)
-    return RelaxedBound(max(relax, combinatorial), relax, combinatorial,
-                        TimeOfDay.from_units(solver.objective_value, SCALE) if good else None,
-                        solver.status_name(status), secs)
+    relax = (
+        TimeOfDay.from_units(solver.best_objective_bound, SCALE)
+        if good or status == cp_model.UNKNOWN
+        else combinatorial
+    )
+    return RelaxedBound(
+        max(relax, combinatorial),
+        relax,
+        combinatorial,
+        TimeOfDay.from_units(solver.objective_value, SCALE) if good else None,
+        solver.status_name(status),
+        secs,
+    )

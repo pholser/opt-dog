@@ -446,8 +446,9 @@ def entry_counts(statuses: Iterable[tuple[EntryStatus, Sex | None]]) -> tuple[in
     if any(n[st, None] for st in (EntryStatus.CLASS, EntryStatus.CHAMPION)):
         return len(rows), None
     c, ch = EntryStatus.CLASS, EntryStatus.CHAMPION
-    return len(rows), EntryCounts(n[c, Sex.DOG], n[c, Sex.BITCH], n[ch, Sex.DOG], n[ch, Sex.BITCH],
-                                  n[EntryStatus.NONREGULAR, None])
+    return len(rows), EntryCounts(
+        n[c, Sex.DOG], n[c, Sex.BITCH], n[ch, Sex.DOG], n[ch, Sex.BITCH], n[EntryStatus.NONREGULAR, None]
+    )
 
 
 def anonymous_entries(event: JudgingEvent, dog_ids: Iterator[str]) -> list[Entry]:
@@ -459,9 +460,13 @@ def anonymous_entries(event: JudgingEvent, dog_ids: Iterator[str]) -> list[Entry
     if c is None:
         spec = [(EntryStatus.CLASS, None, event.entries)]
     else:
-        spec = [(EntryStatus.CLASS, Sex.DOG, c.class_dogs), (EntryStatus.CLASS, Sex.BITCH, c.class_bitches),
-                (EntryStatus.NONREGULAR, None, c.nonregular),
-                (EntryStatus.CHAMPION, Sex.DOG, c.bob_dogs), (EntryStatus.CHAMPION, Sex.BITCH, c.bob_bitches)]
+        spec = [
+            (EntryStatus.CLASS, Sex.DOG, c.class_dogs),
+            (EntryStatus.CLASS, Sex.BITCH, c.class_bitches),
+            (EntryStatus.NONREGULAR, None, c.nonregular),
+            (EntryStatus.CHAMPION, Sex.DOG, c.bob_dogs),
+            (EntryStatus.CHAMPION, Sex.BITCH, c.bob_bitches),
+        ]
     return [Entry(next(dog_ids), event, None, st, sex) for st, sex, k in spec for _ in range(k)]
 
 

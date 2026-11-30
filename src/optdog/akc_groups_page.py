@@ -57,5 +57,5 @@ def official_groups(path: Path = PAGE) -> dict[Group, list[tuple[str, bool]]]:
 def official_miscellaneous(path: Path = MISC_PAGE) -> list[str]:
     """Breed names on AKC's Miscellaneous Class page (breed cards)."""
     t = path.read_text(encoding="utf-8", errors="replace")
-    names = re.findall(r'breed-type-card__title[^>]*>([^<]+)<', t)
+    names = re.findall(r"breed-type-card__title[^>]*>([^<]+)<", t)
     return [html.unescape(n).strip() for n in names]

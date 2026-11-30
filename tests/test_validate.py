@@ -31,9 +31,17 @@ def ev(breed, judge, n):
 def program(blocks, judges, breaks=(), plan=None, group_judges=None, bis=None):
     events = [e for sb in blocks for e in sb.block.events]
     rings = sorted({sb.ring for sb in blocks}, key=lambda r: r.number)
-    show = Show("T", "2026-01-01", judges, events, rings, start=min(sb.start for sb in blocks),
-                group_judges=group_judges or {}, bis_judge=bis,
-                group_rings=plan.rings if plan else ())
+    show = Show(
+        "T",
+        "2026-01-01",
+        judges,
+        events,
+        rings,
+        start=min(sb.start for sb in blocks),
+        group_judges=group_judges or {},
+        bis_judge=bis,
+        group_rings=plan.rings if plan else (),
+    )
     return JudgingProgram(show, blocks, list(breaks), plan)
 
 
@@ -104,16 +112,24 @@ def test_h3_ring_overlap_and_tolerance():
 def test_h4_judge_travel_between_rings():
     a = sb(A, 1, 480, ev("Pug", A, 25))  # ends 540
     b = sb(A, 2, 540, ev("Boxer", A, 5))  # no time to walk to ring 2
-    assert codes(program([a, b], [A]), ShowParameters(overlap_tolerance=Duration.ZERO, judge_travel=Duration(5))) == ["H4"]
+    assert codes(program([a, b], [A]), ShowParameters(overlap_tolerance=Duration.ZERO, judge_travel=Duration(5))) == [
+        "H4"
+    ]
     b_ok = sb(A, 2, 545, ev("Boxer", A, 5))
-    assert codes(program([a, b_ok], [A]), ShowParameters(overlap_tolerance=Duration.ZERO, judge_travel=Duration(5))) == []
+    assert (
+        codes(program([a, b_ok], [A]), ShowParameters(overlap_tolerance=Duration.ZERO, judge_travel=Duration(5))) == []
+    )
 
 
 def test_h6_lunch_required_after_five_hours():
-    blocks = [sb(A, 1, 480 + 60 * i, ev(b, A, 25)) for i, b in enumerate(
-        ["Pug", "Maltese", "Papillon", "Pomeranian", "Havanese", "Shih Tzu"])]  # 6 h, no gap
+    blocks = [
+        sb(A, 1, 480 + 60 * i, ev(b, A, 25))
+        for i, b in enumerate(["Pug", "Maltese", "Papillon", "Pomeranian", "Havanese", "Shih Tzu"])
+    ]  # 6 h, no gap
     assert "H6" in codes(program(blocks, [A]))
-    with_lunch = blocks[:4] + [sb(A, 1, 12 * 60 + 45 + 60 * i, ev(b, A, 25)) for i, b in enumerate(["Havanese", "Shih Tzu"])]
+    with_lunch = blocks[:4] + [
+        sb(A, 1, 12 * 60 + 45 + 60 * i, ev(b, A, 25)) for i, b in enumerate(["Havanese", "Shih Tzu"])
+    ]
     lunch = brk(A, 1, 12 * 60, 45)
     assert "H6" not in codes(program(with_lunch, [A], breaks=[lunch]))
 
@@ -123,8 +139,9 @@ def test_group_timeline_waits_and_h7_h9():
     sporting = sb(A, 1, 480, ev("Golden Retriever", A, 50))  # ends 600
     hound = sb(B, 2, 480, ev("Whippet", B, 25))  # ends 540
     plan = groups((1,), 570, (Group.SPORTING, Group.HOUND), {Group.SPORTING: g_judge, Group.HOUND: g_judge}, g_judge)
-    prog = program([sporting, hound], [A, B], plan=plan,
-                   group_judges={Group.SPORTING: g_judge, Group.HOUND: g_judge}, bis=g_judge)
+    prog = program(
+        [sporting, hound], [A, B], plan=plan, group_judges={Group.SPORTING: g_judge, Group.HOUND: g_judge}, bis=g_judge
+    )
     found = codes(prog)
     assert "H7" in found  # Sporting published at 9:30 but Goldens finish at 10:00
     assert "H9" in found  # ring 1 (group ring) busy until 10:00
@@ -173,13 +190,20 @@ def test_s3_equipment_switch_is_free_across_a_lunch_only():
     assert r.soft["S3_equipment_switches"] == 1
     assert r.soft["S5_judge_idle_min"] == pytest.approx(550 - 480 - ev("Pug", A, 10).duration.minutes, abs=0.1)
     # free across the judge's lunch
-    lunch = program([sb(A, 1, 660, ev("Pug", A, 10)), sb(A, 1, 730, ev("Boxer", A, 10))], [A],
-                    breaks=[brk(A, 1, 685, 45)])
+    lunch = program(
+        [sb(A, 1, 660, ev("Pug", A, 10)), sb(A, 1, 730, ev("Boxer", A, 10))], [A], breaks=[brk(A, 1, 685, 45)]
+    )
     assert validate(lunch, P0).soft["S3_equipment_switches"] == 0
     # across judges: free when the leaving judge's lunch falls in the ring's idle time
-    handover = program([sb(A, 1, 660, ev("Boxer", A, 10)), sb(B, 1, 735, ev("Pug", B, 10)),
-                        sb(A, 2, 735, ev("Golden Retriever", A, 10))], [A, B],
-                       breaks=[brk(A, 1, 685, 45)])
+    handover = program(
+        [
+            sb(A, 1, 660, ev("Boxer", A, 10)),
+            sb(B, 1, 735, ev("Pug", B, 10)),
+            sb(A, 2, 735, ev("Golden Retriever", A, 10)),
+        ],
+        [A, B],
+        breaks=[brk(A, 1, 685, 45)],
+    )
     assert validate(handover, P0).soft["S3_equipment_switches"] == 0
     # across judges too: B's table breed right after A's ground breed in the same ring
     both = program([sb(A, 1, 480, ev("Boxer", A, 10)), sb(B, 1, 505, ev("Pug", B, 10))], [A, B])
@@ -195,17 +219,20 @@ def test_s5_a_lunch_counts_only_for_its_own_length():
 
 
 def test_s9_counts_dogs_short_and_exempts_a_judge_too_small_to_avoid_it():
-    prog = program([sb(A, 1, 480, ev("Pug", A, 25)), sb(A, 1, 545, ev("Boxer", A, 10)),
-                    sb(B, 2, 480, ev("Maltese", B, 8))], [A, B])  # B has only 8 dogs: exempt
+    prog = program(
+        [sb(A, 1, 480, ev("Pug", A, 25)), sb(A, 1, 545, ev("Boxer", A, 10)), sb(B, 2, 480, ev("Maltese", B, 8))], [A, B]
+    )  # B has only 8 dogs: exempt
     r = validate(prog, P0)
     assert (r.soft["S9_short_block_dogs"], r.soft["S9_short_blocks"]) == (15 - 10, 1)
 
 
 def test_s10_lunch_between_two_breeds_of_one_group():
     def lunch_between(before, after):
-        prog = program([sb(A, 1, 660, ev(before, A, 10)), sb(A, 1, 730, ev(after, A, 10))], [A],
-                       breaks=[brk(A, 1, 685, 45)])
+        prog = program(
+            [sb(A, 1, 660, ev(before, A, 10)), sb(A, 1, 730, ev(after, A, 10))], [A], breaks=[brk(A, 1, 685, 45)]
+        )
         return validate(prog, P0).soft["S10_lunch_splits"]
+
     assert lunch_between("Pug", "Maltese") == 1  # both Toy
     assert lunch_between("Pug", "Boxer") == 0
 
@@ -213,15 +240,21 @@ def test_s10_lunch_between_two_breeds_of_one_group():
 def test_objective_counts_short_blocks_lunch_splits_and_blocks():
     g = Judge("Dr. G")
     plan = groups((2,), 800, (Group.TOY,), {Group.TOY: g}, g)
-    prog = program([sb(A, 1, 660, ev("Pug", A, 10)), sb(A, 1, 730, ev("Maltese", A, 10))], [A],
-                   breaks=[brk(A, 1, 685, 45)], plan=plan, group_judges={Group.TOY: g}, bis=g)
+    prog = program(
+        [sb(A, 1, 660, ev("Pug", A, 10)), sb(A, 1, 730, ev("Maltese", A, 10))],
+        [A],
+        breaks=[brk(A, 1, 685, 45)],
+        plan=plan,
+        group_judges={Group.TOY: g},
+        bis=g,
+    )
     plain = validate(prog, P0)
     w = P0.weights
-    zero = ShowParameters(overlap_tolerance=Duration.ZERO,
-                          weights=type(w)(short_block=0, lunch_split=0, block_count=0))
+    zero = ShowParameters(overlap_tolerance=Duration.ZERO, weights=type(w)(short_block=0, lunch_split=0, block_count=0))
     without = validate(prog, zero)
     assert plain.objective - without.objective == pytest.approx(
-        w.short_block * 10 + w.lunch_split * 1 + w.block_count * 2)
+        w.short_block * 10 + w.lunch_split * 1 + w.block_count * 2
+    )
 
 
 def test_h12_judging_ends_by_the_closing_time():

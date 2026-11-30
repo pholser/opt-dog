@@ -220,11 +220,13 @@ table under each figure, so it opens offline. Writes `docs/figures.html`. Needs 
 .venv/bin/python -m pytest      # the test suite (about six minutes; the solver tests dominate)
 .venv/bin/mypy                  # type-check src/optdog
 .venv/bin/ruff check            # lint src and tests (rules in pyproject.toml)
+.venv/bin/ruff format           # format src and tests (120 columns); --check to only report
 npm run lint:md                 # lint the Markdown (rules in .markdownlint-cli2.jsonc)
 ```
 
-Ruff's rule set and the reasons for each rule it leaves out are in `pyproject.toml`. The code
-has not adopted `ruff format`, so line length (E501) is not checked. markdownlint wraps prose at
+Ruff's rule set and the reasons for each rule it leaves out are in `pyproject.toml`. The code is
+formatted with `ruff format` at 120 columns, and the line-length rule (E501) checks what the
+formatter cannot split: long strings and comments. markdownlint wraps prose at
 120 characters and leaves tables and code blocks alone; it skips the per-day reports under
 `data/parsed/` and `data/solved/`. `docs/calibration.md` and `docs/baseline.md` are generated, and
 their generators wrap their prose to pass it (`optdog.analysis.markdown`).

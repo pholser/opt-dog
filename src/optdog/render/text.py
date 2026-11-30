@@ -31,8 +31,12 @@ def event_line(e: JudgingEvent, start: TimeOfDay, counts: bool = True) -> str:
     return f"      {start!s:>8}  {e.entries:>3}  {e.name:<38} {c}{tag}".rstrip()
 
 
-def render_text(program: JudgingProgram, params: ShowParameters | None = None,
-                result: ValidationResult | None = None, title: str | None = None) -> str:
+def render_text(
+    program: JudgingProgram,
+    params: ShowParameters | None = None,
+    result: ValidationResult | None = None,
+    title: str | None = None,
+) -> str:
     p = params or ShowParameters()
     res = result or validate(program, p)
     show = program.show
@@ -63,8 +67,9 @@ def render_text(program: JudgingProgram, params: ShowParameters | None = None,
                 judge = sb.judge
                 out.append(f"  {judge.name}")
             mark = "  (pinned)" if id(sb) in pinned else ""
-            out.append(f"    {sb.start} – {sb.end}   "
-                       f"{sb.block.entries} dogs, {sb.block.duration.minutes:.0f} min{mark}")
+            out.append(
+                f"    {sb.start} – {sb.end}   {sb.block.entries} dogs, {sb.block.duration.minutes:.0f} min{mark}"
+            )
             for e, off in sb.block.offsets():
                 out.append(event_line(e, sb.start + off))
             for br in after.get(id(sb), []):
@@ -77,11 +82,15 @@ def render_text(program: JudgingProgram, params: ShowParameters | None = None,
         for s in res.timeline.groups:
             judge = show.group_judges.get(s.group)
             wait = f"   waits {s.wait.minutes:.0f} min" if s.wait.minutes > 0.5 else ""
-            out.append(f"  {s.start!s:>8} – {s.end!s:>8}  {s.group.value:<13} "
-                       f"{show.group_entrants(s.group):>2} entrants  {judge.name if judge else ''}{wait}")
+            out.append(
+                f"  {s.start!s:>8} – {s.end!s:>8}  {s.group.value:<13} "
+                f"{show.group_entrants(s.group):>2} entrants  {judge.name if judge else ''}{wait}"
+            )
         bis = show.bis_judge.name if show.bis_judge else ""
-        out.append(f"  {res.timeline.bis_start!s:>8} – {res.timeline.bis_end!s:>8}  "
-                   f"{'Best in Show':<13} {show.bis_entrants():>2} entrants  {bis}")
+        out.append(
+            f"  {res.timeline.bis_start!s:>8} – {res.timeline.bis_end!s:>8}  "
+            f"{'Best in Show':<13} {show.bis_entrants():>2} entrants  {bis}"
+        )
         out.append("")
 
     out.append("CHECKS")

@@ -34,12 +34,27 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--greedy", action="store_true", help="also render the greedy schedule for the same show")
     ap.add_argument("--greedy-only", action="store_true", help="render only the greedy schedule")
     ap.add_argument("--cp", action="store_true", help="also render the CP-SAT placement (same as --solve placement)")
-    ap.add_argument("--solve", nargs="?", const="packing", choices=["placement", "formation", "ordering", "packing"],
-                    help="also render a CP-SAT schedule: step 1 placement, 3a formation, 3b ordering, or 3c packing (default)")
-    ap.add_argument("--saved", nargs="?", const="packing", choices=["placement", "formation", "ordering", "packing"],
-                    help="also render a saved schedule from data/solved instead of solving")
-    ap.add_argument("--compare", nargs="?", const="judge", choices=["judge", "ring"],
-                    help="print the first and last program side by side, aligned by judge (default) or ring")
+    ap.add_argument(
+        "--solve",
+        nargs="?",
+        const="packing",
+        choices=["placement", "formation", "ordering", "packing"],
+        help="also render a CP-SAT schedule: step 1 placement, 3a formation, 3b ordering, or 3c packing (default)",
+    )
+    ap.add_argument(
+        "--saved",
+        nargs="?",
+        const="packing",
+        choices=["placement", "formation", "ordering", "packing"],
+        help="also render a saved schedule from data/solved instead of solving",
+    )
+    ap.add_argument(
+        "--compare",
+        nargs="?",
+        const="judge",
+        choices=["judge", "ring"],
+        help="print the first and last program side by side, aligned by judge (default) or ring",
+    )
     ap.add_argument("--width", type=int, default=76, help="column width for --compare")
     ap.add_argument("--out", type=Path, help="write the text output to this file instead of stdout")
     ap.add_argument("--time-limit", type=float, default=60.0, help="CP-SAT seconds per phase")
@@ -77,10 +92,11 @@ def main(argv: list[str] | None = None) -> int:
         )
 
         steps: dict[str, tuple[Callable[..., PlacementResult], str]] = {
-                       "placement": (solve_placement, "CP-SAT placement"),
-                       "formation": (solve_formation, "CP-SAT 3a"),
-                       "ordering": (solve_ordering, "CP-SAT 3b"),
-                       "packing": (solve_packing, "CP-SAT 3c")}
+            "placement": (solve_placement, "CP-SAT placement"),
+            "formation": (solve_formation, "CP-SAT 3a"),
+            "ordering": (solve_ordering, "CP-SAT 3b"),
+            "packing": (solve_packing, "CP-SAT 3c"),
+        }
         solve, name = steps[step]
         print(f"solving ({name}, up to {a.time_limit:.0f} s per phase)...", file=sys.stderr)
         try:
@@ -96,8 +112,16 @@ def main(argv: list[str] | None = None) -> int:
     if a.compare:
         if len(programs) < 2:
             ap.error("--compare needs two programs: add --solve, --cp or --greedy")
-        text.append(render_compare(programs[0], programs[-1], params, by=a.compare, width=a.width,
-                                   title=f"{human.show.name} — {human.show.date}"))
+        text.append(
+            render_compare(
+                programs[0],
+                programs[-1],
+                params,
+                by=a.compare,
+                width=a.width,
+                title=f"{human.show.name} — {human.show.date}",
+            )
+        )
     elif a.text or not a.html:
         for label, prog in programs:
             text.append(render_text(prog, params, title=f"{label}: {human.show.name} — {human.show.date}"))

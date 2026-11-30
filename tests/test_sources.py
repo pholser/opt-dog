@@ -1,7 +1,6 @@
 """Data sources: saved results load back as the same schedule, on the show's own objects, from
 any backend."""
 
-
 import pytest
 
 from optdog.domain import TimeOfDay
@@ -18,8 +17,13 @@ DAYS = ["2022-04-30-del-sur-kennel-club", "2026-09-12-sir-francis-drake-kennel-c
 
 
 def _result(prog):
-    return PlacementResult(prog, TimeOfDay(1000.0), TimeOfDay(990.0),
-                           [PhaseStats("finish", "OPTIMAL", 1000.0, 990.0, 1.5)], {"blocks": 3.0})
+    return PlacementResult(
+        prog,
+        TimeOfDay(1000.0),
+        TimeOfDay(990.0),
+        [PhaseStats("finish", "OPTIMAL", 1000.0, 990.0, 1.5)],
+        {"blocks": 3.0},
+    )
 
 
 @pytest.fixture(params=["csv", "memory"])

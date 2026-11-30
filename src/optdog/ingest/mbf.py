@@ -72,7 +72,9 @@ RE_SKIP = re.compile(
     r"(4-6 Months Puppy|FSS Open Show( #\d+)?)$",  # the second line of a CONCURRENT SHOW title
     I,
 )
-RE_COLUMN_FOOTER = re.compile(r"^(NOTE\b|Emergency Contact|AKC Weekend Club Hotline)", I)  # the rest of the column is not listings
+RE_COLUMN_FOOTER = re.compile(
+    r"^(NOTE\b|Emergency Contact|AKC Weekend Club Hotline)", I
+)  # the rest of the column is not listings
 RE_LISTINGS_END = re.compile(r"^(JUDGES \(G# are Group Rings\)|EXHIBITOR INFORMATION|THE AMERICAN KENNEL CLUB IS)", I)
 RE_HOURS = re.compile(r"show hours:?\s*([\d:]+\s*[AP]\.?M\.?)\s*to\s*([\d:]+\s*[AP]\.?M\.?)", I)
 RE_TOTALS = re.compile(r"There are (\d+) dogs in this show with a total entry of (\d+) in (\d+) different breeds", I)
@@ -108,8 +110,18 @@ class MbfParser:
         blocks, breaks, subtotals, starred = self._scan(extract_columns(pdf_path), report)
         groups = _parse_groups(pages)
         closing = clock(m.group(2)) if (m := RE_HOURS.search(cover)) else None
-        pd = assemble(pdf_path, show_name or "Unknown show", day_name, blocks, breaks, groups, closing,
-                      self.catalog, report, display_name=recapitalize)
+        pd = assemble(
+            pdf_path,
+            show_name or "Unknown show",
+            day_name,
+            blocks,
+            breaks,
+            groups,
+            closing,
+            self.catalog,
+            report,
+            display_name=recapitalize,
+        )
         self._check(pd, pages, cover, blocks, subtotals, starred, report)
         if index := _parse_index(pages):
             cross_check_index(report, blocks, index)
@@ -153,13 +165,20 @@ class MbfParser:
                     ring, judge, cur, cur_time, juniors = number, None, None, None, None
                     other, other_next = other_next, False
                     continue
-                if not listing or RE_SKIP.search(line) or RE_INDEX_LINE.match(line) or re.fullmatch(r"\w", line) \
-                        or re.fullmatch(r"\d+", line):
+                if (
+                    not listing
+                    or RE_SKIP.search(line)
+                    or RE_INDEX_LINE.match(line)
+                    or re.fullmatch(r"\w", line)
+                    or re.fullmatch(r"\d+", line)
+                ):
                     continue
                 if line.lower() == "specialty":
                     # a club's specialty held as the breed's judging at the all-breed show: the breed
                     # is listed once, its BOB goes to the group, and the index and breed count include it
-                    report.notes.append(f"a specialty is judged as the all-breed show's breed judging, ring {ring}: kept")
+                    report.notes.append(
+                        f"a specialty is judged as the all-breed show's breed judging, ring {ring}: kept"
+                    )
                     continue
                 if m := RE_JUDGE.match(line):
                     judge, cur, cur_time, juniors = m.group(1).strip(), None, None, None
@@ -215,11 +234,17 @@ class MbfParser:
         other_competitions = sum(len(rb.events) for rb in blocks if not rb.all_breed)
         not_breed = sum(1 for rb in blocks if rb.all_breed for e in rb.events if not e.breed)
         if other_competitions:
-            report.not_kept.append(f"{other_competitions} events of concurrent competitions (4-6 Month Puppy, FSS open shows)")
+            report.not_kept.append(
+                f"{other_competitions} events of concurrent competitions (4-6 Month Puppy, FSS open shows)"
+            )
         if not_breed:
-            report.not_kept.append(f"{not_breed} events of the all-breed show that are not breed judging (Junior Showmanship)")
+            report.not_kept.append(
+                f"{not_breed} events of the all-breed show that are not breed judging (Junior Showmanship)"
+            )
         if starred:
-            report.notes.append(f"{starred} breeds marked '*': the judge is provisional for them (the program's footnote)")
+            report.notes.append(
+                f"{starred} breeds marked '*': the judge is provisional for them (the program's footnote)"
+            )
         # a judge's "Total Dogs" covers their whole day, other competitions and juniors included
         stated_by: dict[str, int] = {}
         for jname, stated in subtotals:
@@ -231,8 +256,10 @@ class MbfParser:
         show = pd.program.show
         if m := RE_TOTALS.search(" ".join(" ".join(pages[:4]).split())):
             report.checks.append(("breeds or varieties", int(m.group(3)), len(show.events)))
-            report.notes.append(f"program states {m.group(1)} dogs and a total entry of {m.group(2)}; "
-                                f"breed entries parsed: {sum(e.entries for e in show.events)}")
+            report.notes.append(
+                f"program states {m.group(1)} dogs and a total entry of {m.group(2)}; "
+                f"breed entries parsed: {sum(e.entries for e in show.events)}"
+            )
         if m := RE_HOURS.search(cover):
             report.notes.append(f"show hours {m.group(1)} to {m.group(2)}: the closing time")
         else:
@@ -273,7 +300,7 @@ def _parse_groups(pages: list[str]) -> GroupsTable | None:
             ring_line = next((x for x in reversed(lines[:i]) if re.match(r"^RINGS? ", x, re.I)), "")
             numbers = [NUMBER_WORDS[w] for w in re.findall(r"[A-Z]+", ring_line.upper()) if w in NUMBER_WORDS]
             info = GroupsTable(tuple(numbers), clock(m.group(1)))
-            for row in lines[i + 1:]:
+            for row in lines[i + 1 :]:
                 if row.upper().startswith(("OWNER-HANDLED", "RING ")):
                     break
                 if bm := RE_BIS_ROW.match(row):

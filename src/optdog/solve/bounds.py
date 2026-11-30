@@ -24,8 +24,9 @@ the last group.
 
 See also `relaxation.py`, a CP-SAT relaxation that couples these and is much tighter.
 
-What the bounds ignore: the show's closing time (an upper limit, so the bounds stay valid), the lunch window's closing time, the time grid, travel margins, pinned blocks (except as a judge's
-commitments), equipment and every soft cost. They are loose wherever those bind.
+What the bounds ignore: the show's closing time (an upper limit, so the bounds stay valid), the lunch
+window's closing time, the time grid, travel margins, pinned blocks (except as a judge's commitments),
+equipment and every soft cost. They are loose wherever those bind.
 """
 
 from __future__ import annotations
@@ -108,9 +109,7 @@ def finish_lower_bound(show: Show, params: ShowParameters | None = None) -> Fini
     n = len(groups)
     entered = [i for i, g in enumerate(groups) if show.group_entrants(g) > 0]
     need = min(p.groups_complete_before_start, len(entered))
-    first_start = min(
-        (breeds_done(sum(1 << i for i in c)) for c in combinations(entered, need)), default=t0
-    )
+    first_start = min((breeds_done(sum(1 << i for i in c)) for c in combinations(entered, need)), default=t0)
 
     # DP over subsets: best[S] = earliest time all groups in S can be finished, judged first.
     best: list[TimeOfDay | None] = [None] * (1 << n)

@@ -94,8 +94,8 @@ def lunch_fits_window(start: TimeOfDay, length: Duration, params: ShowParameters
 def lunch_ends(program: JudgingProgram, params: ShowParameters) -> dict[Judge, TimeOfDay]:
     """When each conformation judge's lunch ends.
 
-    A published break counts whatever the judge's load, if the judge judges again after it. A judge with no published break
-    but more than five hours of judging takes lunch in their longest lunch-length gap
+    A published break counts whatever the judge's load, if the judge judges again after it. A judge with
+    no published break but more than five hours of judging takes lunch in their longest lunch-length gap
     (preferring one that starts in the lunch window), for the minimum lunch length.
     """
     p = params.for_show(program.show)
@@ -151,8 +151,12 @@ def validate(program: JudgingProgram, params: ShowParameters | None = None) -> V
             limit = p.block_target + p.block_tolerance
             if b.duration > limit:
                 res.violations.append(
-                    Violation("H1", _label(sb), f"block is {b.duration.minutes:.0f} min ({b.entries} dogs); limit {limit.minutes:.0f}",
-                              (b.duration - p.block_target).minutes)
+                    Violation(
+                        "H1",
+                        _label(sb),
+                        f"block is {b.duration.minutes:.0f} min ({b.entries} dogs); limit {limit.minutes:.0f}",
+                        (b.duration - p.block_target).minutes,
+                    )
                 )
 
     # ---------------------------------------------------------------- H3 ring overlap
@@ -161,7 +165,12 @@ def validate(program: JudgingProgram, params: ShowParameters | None = None) -> V
             over = a.end - b.start
             if over > p.overlap_tolerance:
                 res.violations.append(
-                    Violation("H3", _label(b), f"starts {over.minutes:.0f} min before previous block in ring ends ({_label(a)})", over.minutes)
+                    Violation(
+                        "H3",
+                        _label(b),
+                        f"starts {over.minutes:.0f} min before previous block in ring ends ({_label(a)})",
+                        over.minutes,
+                    )
                 )
 
     # ---------------------------------------------------------------- H4 judge overlap / travel / lunch
@@ -175,13 +184,17 @@ def validate(program: JudgingProgram, params: ShowParameters | None = None) -> V
             short = (a.end + walk) - b.start
             if short > p.overlap_tolerance:
                 what = f"needs {walk.minutes:.0f} min to move from {a.ring}" if walk else "overlaps previous block"
-                res.violations.append(Violation("H4", _label(b), f"{what}; short by {short.minutes:.0f} min", short.minutes))
+                res.violations.append(
+                    Violation("H4", _label(b), f"{what}; short by {short.minutes:.0f} min", short.minutes)
+                )
         for br in breaks_by_judge.get(judge, []):
             for sb in seq:
                 over = min(sb.end, br.end) - max(sb.start, br.start)
                 if over > p.overlap_tolerance:
                     res.violations.append(
-                        Violation("H4", _label(sb), f"runs {over.minutes:.0f} min into lunch at {br.start}", over.minutes)
+                        Violation(
+                            "H4", _label(sb), f"runs {over.minutes:.0f} min into lunch at {br.start}", over.minutes
+                        )
                     )
 
     # ---------------------------------------------------------------- H6 lunch; S2 ring changes; S5 idle
@@ -209,14 +222,22 @@ def validate(program: JudgingProgram, params: ShowParameters | None = None) -> V
         if work > p.lunch_required_after:
             if lunch is None:
                 res.violations.append(
-                    Violation("H6", judge.name,
-                              f"{work.minutes:.0f} min of judging with no break of {p.lunch_min.minutes:g}+ min",
-                              (work - p.lunch_required_after).minutes)
+                    Violation(
+                        "H6",
+                        judge.name,
+                        f"{work.minutes:.0f} min of judging with no break of {p.lunch_min.minutes:g}+ min",
+                        (work - p.lunch_required_after).minutes,
+                    )
                 )
             elif lunch not in in_window and not published:  # published breaks are checked below
                 res.violations.append(
-                    Violation("H6", judge.name, f"no lunch-length gap that can start in the lunch window "
-                              f"{p.lunch_window[0]}–{p.lunch_window[1]}", 0.0)
+                    Violation(
+                        "H6",
+                        judge.name,
+                        f"no lunch-length gap that can start in the lunch window "
+                        f"{p.lunch_window[0]}–{p.lunch_window[1]}",
+                        0.0,
+                    )
                 )
         # S10: the lunch falls between two events of the same group
         if lunch is not None:
@@ -230,8 +251,9 @@ def validate(program: JudgingProgram, params: ShowParameters | None = None) -> V
                     ring_changes += 1
         # the lunch itself is not idle, but any wait beyond its length is (S5, as in the solver)
         lunch_len = lunch[1] if published and lunch else p.lunch_min
-        idle += Duration.total(g[1] - (min(g[1], lunch_len) if lunch is not None and g[2] is lunch[2] else Duration.ZERO)
-                               for g in gaps)
+        idle += Duration.total(
+            g[1] - (min(g[1], lunch_len) if lunch is not None and g[2] is lunch[2] else Duration.ZERO) for g in gaps
+        )
 
     # every lunch break within a judge's assignment starts inside the window (H6, U); a break
     # after the judge's last block is free time, not a break in judging
@@ -241,8 +263,12 @@ def validate(program: JudgingProgram, params: ShowParameters | None = None) -> V
         within = br.judge in conf_judges and any(sb.start > br.start for sb in by_judge[br.judge])
         if within and not lunch_fits_window(br.start, br.length or Duration.ZERO, p, published=True):
             res.violations.append(
-                Violation("H6", br.judge.name, f"lunch at {br.start} is outside the lunch window "
-                          f"{l0}–{l1}", min(abs(br.start - l0), abs(br.start - l1)).minutes)
+                Violation(
+                    "H6",
+                    br.judge.name,
+                    f"lunch at {br.start} is outside the lunch window {l0}–{l1}",
+                    min(abs(br.start - l0), abs(br.start - l1)).minutes,
+                )
             )
 
     # ---------------------------------------------------------------- S3 equipment switches per ring
@@ -301,15 +327,21 @@ def validate(program: JudgingProgram, params: ShowParameters | None = None) -> V
         first = timeline.groups[0]
         if first.breeds_done > plan.start + p.overlap_tolerance:
             res.violations.append(
-                Violation("H7", first.group.value,
-                          f"first group published {plan.start} but its breeds finish {first.breeds_done}",
-                          (first.breeds_done - plan.start).minutes)
+                Violation(
+                    "H7",
+                    first.group.value,
+                    f"first group published {plan.start} but its breeds finish {first.breeds_done}",
+                    (first.breeds_done - plan.start).minutes,
+                )
             )
         if first.ready > first.breeds_done and first.ready > plan.start + p.overlap_tolerance:
             res.violations.append(
-                Violation("H8", first.group.value,
-                          f"group judge busy until {first.ready}; group published {plan.start}",
-                          (first.ready - plan.start).minutes)
+                Violation(
+                    "H8",
+                    first.group.value,
+                    f"group judge busy until {first.ready}; group published {plan.start}",
+                    (first.ready - plan.start).minutes,
+                )
             )
         # H13: breeds of at least N groups complete before the first group (Show Manual §6)
         entered = [s for s in timeline.groups if program.show.group_entrants(s.group) > 0]
@@ -317,10 +349,13 @@ def validate(program: JudgingProgram, params: ShowParameters | None = None) -> V
         done = sorted(s.breeds_done for s in entered)
         if need and done[need - 1] > plan.start + p.overlap_tolerance:
             res.violations.append(
-                Violation("H13", "groups",
-                          f"only {sum(1 for x in done if x <= plan.start + p.overlap_tolerance)} group(s) have all "
-                          f"breeds done by {plan.start}; {need} needed (done at {done[need - 1]})",
-                          (done[need - 1] - plan.start).minutes)
+                Violation(
+                    "H13",
+                    "groups",
+                    f"only {sum(1 for x in done if x <= plan.start + p.overlap_tolerance)} group(s) have all "
+                    f"breeds done by {plan.start}; {need} needed (done at {done[need - 1]})",
+                    (done[need - 1] - plan.start).minutes,
+                )
             )
         # H14: no group before every judge's lunch is over (E: all 11 parsed days)
         lunch_end = lunch_ends(program, p)
@@ -328,8 +363,9 @@ def validate(program: JudgingProgram, params: ShowParameters | None = None) -> V
             judge, end = max(lunch_end.items(), key=lambda kv: kv[1])
             if end > plan.start + p.overlap_tolerance:
                 res.violations.append(
-                    Violation("H14", judge.name, f"at lunch until {end}; groups at {plan.start}",
-                              (end - plan.start).minutes)
+                    Violation(
+                        "H14", judge.name, f"at lunch until {end}; groups at {plan.start}", (end - plan.start).minutes
+                    )
                 )
         # every group ring must be clear before the first group (U)
         group_ring_free = max((sb.end for r in plan.rings for sb in by_ring.get(r, [])), default=None)
@@ -337,19 +373,30 @@ def validate(program: JudgingProgram, params: ShowParameters | None = None) -> V
             late = group_ring_free + p.group_ring_setup - plan.start
             if late > p.overlap_tolerance:
                 res.violations.append(
-                    Violation("H9", ", ".join(str(r) for r in plan.rings),
-                              f"breed judging in group ring(s) runs to {group_ring_free}; groups at {plan.start}",
-                              late.minutes)
+                    Violation(
+                        "H9",
+                        ", ".join(str(r) for r in plan.rings),
+                        f"breed judging in group ring(s) runs to {group_ring_free}; groups at {plan.start}",
+                        late.minutes,
+                    )
                 )
         res.metrics["group_ring_free"] = str(group_ring_free) if group_ring_free is not None else None
-        res.metrics["group_ring_slack_min"] = (plan.start - group_ring_free).minutes if group_ring_free is not None else None
+        res.metrics["group_ring_slack_min"] = (
+            (plan.start - group_ring_free).minutes if group_ring_free is not None else None
+        )
         res.metrics["groups_start"] = str(plan.start)
         res.metrics["group_wait_min"] = round(Duration.total(s.wait for s in timeline.groups).minutes, 1)
         res.metrics["finish"] = str(timeline.finish)
         closing = program.show.closing_time
         if closing is not None and timeline.finish > closing:
-            res.violations.append(Violation("H12", "show", f"finishes {timeline.finish}, after the closing time {closing}",
-                                            (timeline.finish - closing).minutes))
+            res.violations.append(
+                Violation(
+                    "H12",
+                    "show",
+                    f"finishes {timeline.finish}, after the closing time {closing}",
+                    (timeline.finish - closing).minutes,
+                )
+            )
 
     # ---------------------------------------------------------------- S1 exhibitor conflicts
     conflict_minutes = None
@@ -367,21 +414,34 @@ def validate(program: JudgingProgram, params: ShowParameters | None = None) -> V
         if id(sb) in pinned or sb.ring.size >= sb.block.min_ring:
             continue
         big = max(sb.block.events, key=lambda e: e.min_ring)
-        res.violations.append(Violation("H16", _label(sb), f"{big.name} needs a {sb.block.min_ring.name} ring; "
-                                        f"{sb.ring} is {sb.ring.size.name}", sb.block.min_ring - sb.ring.size))
+        res.violations.append(
+            Violation(
+                "H16",
+                _label(sb),
+                f"{big.name} needs a {sb.block.min_ring.name} ring; {sb.ring} is {sb.ring.size.name}",
+                sb.block.min_ring - sb.ring.size,
+            )
+        )
     if program.groups is not None:
         for r in program.groups.rings:
             if r.size < p.group_ring_min:
-                res.violations.append(Violation("H17", str(r), f"group ring is {r.size.name}; needs {p.group_ring_min.name}",
-                                                p.group_ring_min - r.size))
+                res.violations.append(
+                    Violation(
+                        "H17",
+                        str(r),
+                        f"group ring is {r.size.name}; needs {p.group_ring_min.name}",
+                        p.group_ring_min - r.size,
+                    )
+                )
 
     # ---------------------------------------------------------------- V1 daily limit
     show = program.show
     for judge in show.judges:
         load = show.judge_load(judge)
         if load > p.judge_daily_limit:
-            res.violations.append(Violation("V1", judge.name, f"{load} entries (limit {p.judge_daily_limit})",
-                                            load - p.judge_daily_limit))
+            res.violations.append(
+                Violation("V1", judge.name, f"{load} entries (limit {p.judge_daily_limit})", load - p.judge_daily_limit)
+            )
 
     # ---------------------------------------------------------------- soft costs, metrics, objective
     off_grid = sum(1 for sb in blocks if not sb.start.on_grid(p.slot))

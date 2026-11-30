@@ -25,6 +25,14 @@ def wrap(text: str, width: int = WIDTH) -> str:
             continue
         m = _BULLET.match(line)
         lead = m.group(1) if m else re.match(r"^\s*", line).group(0)  # type: ignore[union-attr]
-        out.extend(textwrap.wrap(line[len(lead):], width, initial_indent=lead, subsequent_indent=" " * len(lead),
-                                 break_long_words=False, break_on_hyphens=False))
+        out.extend(
+            textwrap.wrap(
+                line[len(lead) :],
+                width,
+                initial_indent=lead,
+                subsequent_indent=" " * len(lead),
+                break_long_words=False,
+                break_on_hyphens=False,
+            )
+        )
     return "\n".join(out)

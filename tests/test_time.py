@@ -20,8 +20,18 @@ def test_time_and_duration_arithmetic():
 
 def test_plain_numbers_do_not_mix():
     t, d = TimeOfDay.at(8), Duration(5)
-    for bad in (lambda: t + 5, lambda: t - 5, lambda: t < 480, lambda: t == 480, lambda: d + 5, lambda: d <= 5,
-                lambda: d == 5, lambda: t + t, lambda: d - t, lambda: sum([d, d])):
+    for bad in (
+        lambda: t + 5,
+        lambda: t - 5,
+        lambda: t < 480,
+        lambda: t == 480,
+        lambda: d + 5,
+        lambda: d <= 5,
+        lambda: d == 5,
+        lambda: t + t,
+        lambda: d - t,
+        lambda: sum([d, d]),
+    ):
         with pytest.raises(TypeError):
             bad()
 

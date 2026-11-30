@@ -34,7 +34,10 @@ RAW = ROOT / "data" / "raw"
 
 # superintendent -> its parser: ``parse(pdf)`` gives every all-breed day in the file
 PARSERS: dict[str, Callable[[], BradshawParser | RauParser | MbfParser | OnofrioParser]] = {
-    "bradshaw": BradshawParser, "rau": RauParser, "mbf": MbfParser, "onofrio": OnofrioParser,
+    "bradshaw": BradshawParser,
+    "rau": RauParser,
+    "mbf": MbfParser,
+    "onofrio": OnofrioParser,
 }
 
 
@@ -50,7 +53,8 @@ def write_report(pd: ParsedDay, path: Path) -> None:
         "",
         f"Source: `{Path(r.source).relative_to(ROOT)}` ({r.day})",
         "",
-        f"- judges: {len(show.judges)}, rings: {len(show.rings)}, blocks: {len(prog.blocks)}, events: {len(show.events)}",
+        f"- judges: {len(show.judges)}, rings: {len(show.rings)}, blocks: {len(prog.blocks)}, "
+        f"events: {len(show.events)}",
         f"- judging starts: {show.start}",
     ]
     if plan:

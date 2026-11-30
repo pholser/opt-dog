@@ -93,8 +93,14 @@ class CsvDataset(ProgramSource, ProgramSink, EntrySource, EntrySink, ResultSourc
         if not path.exists():
             return None
         row = json.loads(path.read_text())
-        return RelaxedBound(TimeOfDay(row["value"]), TimeOfDay(row["relaxation"]), TimeOfDay(row["combinatorial"]),
-                            _time(row["relaxed_finish"]), row["status"], row["seconds"])
+        return RelaxedBound(
+            TimeOfDay(row["value"]),
+            TimeOfDay(row["relaxation"]),
+            TimeOfDay(row["combinatorial"]),
+            _time(row["relaxed_finish"]),
+            row["status"],
+            row["seconds"],
+        )
 
     def put_bound(self, key: ShowKey, bound: RelaxedBound) -> None:
         out = self.solved_dir(key)
@@ -108,14 +114,28 @@ class CsvDataset(ProgramSource, ProgramSink, EntrySource, EntrySink, ResultSourc
         if not (d / "solve.json").exists():
             return None
         meta = json.loads((d / "solve.json").read_text())
-        return PlacementResult(read_program(d), TimeOfDay(meta["finish"]), TimeOfDay(meta["bound"]),
-                               [PhaseStats(**ph) for ph in meta["phases"]], meta["costs"])
+        return PlacementResult(
+            read_program(d),
+            TimeOfDay(meta["finish"]),
+            TimeOfDay(meta["bound"]),
+            [PhaseStats(**ph) for ph in meta["phases"]],
+            meta["costs"],
+        )
 
     def put_result(self, key: ShowKey, step: str, result: PlacementResult) -> None:
         # the dogs as the counts give them: their synthetic exhibitors stay with the entries
         out = self.solved_dir(key) / step
         program = result.program
         write_program(replace(program, show=replace(program.show, entries=[])), out, source="optdog")
-        (out / "solve.json").write_text(json.dumps({
-            "finish": _minutes(result.finish), "bound": _minutes(result.bound), "costs": result.costs,
-            "phases": [asdict(ph) for ph in result.phases]}, indent=1) + "\n")
+        (out / "solve.json").write_text(
+            json.dumps(
+                {
+                    "finish": _minutes(result.finish),
+                    "bound": _minutes(result.bound),
+                    "costs": result.costs,
+                    "phases": [asdict(ph) for ph in result.phases],
+                },
+                indent=1,
+            )
+            + "\n"
+        )

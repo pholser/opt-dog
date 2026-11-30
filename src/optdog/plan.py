@@ -182,7 +182,10 @@ def main(argv: list[str] | None = None) -> int:
         print("no errors", file=sys.stderr)
         return 0
 
-    print(f"solving (up to {a.time_limit:.0f} s per phase, {3 * a.time_limit:.0f} s for idle and conflicts)...", file=sys.stderr)
+    print(
+        f"solving (up to {a.time_limit:.0f} s per phase, {3 * a.time_limit:.0f} s for idle and conflicts)...",
+        file=sys.stderr,
+    )
     try:
         res = solve(show, params, a.time_limit)
     except NoSchedule as err:
@@ -201,8 +204,11 @@ def main(argv: list[str] | None = None) -> int:
     registered = {x.id for x in show.exhibitors if x.registered}
     if registered:
         report = exhibitor_conflicts(res.program, params.exhibitor_travel)
-        print(f"exhibitor conflicts: {report.total.minutes:.0f} min, "
-              f"{len(report.by_exhibitor())} of {len(registered)} registered exhibitors", file=sys.stderr)
+        print(
+            f"exhibitor conflicts: {report.total.minutes:.0f} min, "
+            f"{len(report.by_exhibitor())} of {len(registered)} registered exhibitors",
+            file=sys.stderr,
+        )
     if a.out:
         write_program(res.program, a.out, source="optdog.plan")
         print(f"wrote {a.out}", file=sys.stderr)
