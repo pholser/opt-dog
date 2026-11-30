@@ -1,0 +1,11 @@
+{
+  "name": "optdog-tooling",
+  "private": true,
+  "description": "Development tooling for opt-dog (the project itself is Python)",
+  "scripts": {
+    "lint:md": "markdownlint-cli2"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "0.24.2"
+  }
+}

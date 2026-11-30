@@ -13,7 +13,7 @@ import html
 import math
 from collections import defaultdict
 
-from optdog.domain import Duration, Group, JudgingProgram, Judge, Ring, ScheduledBlock, TimeOfDay
+from optdog.domain import Duration, Group, Judge, JudgingProgram, Ring, ScheduledBlock, TimeOfDay
 from optdog.params import ShowParameters
 from optdog.render.text import pinned_ids
 from optdog.validate import ValidationResult, _label, validate

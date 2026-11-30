@@ -73,15 +73,14 @@ def _ring_sections(program: JudgingProgram) -> dict[Ring, list[str]]:
 
 
 def _groups_section(program: JudgingProgram, res: ValidationResult) -> list[str]:
-    show = program.show
     lines = ["GROUPS AND BEST IN SHOW"]
     if res.timeline is None:
         return lines + ["  (no group plan)"]
     for s in res.timeline.groups:
         wait = f"  waits {s.wait.minutes:.0f}" if s.wait.minutes > 0.5 else ""
-        lines.append(f"  {str(s.start):>8} – {str(s.end):>8}  {s.group.value}{wait}")
-    lines.append(f"  {str(res.timeline.bis_start):>8} – "
-                 f"{str(res.timeline.bis_end):>8}  Best in Show")
+        lines.append(f"  {s.start!s:>8} – {s.end!s:>8}  {s.group.value}{wait}")
+    lines.append(f"  {res.timeline.bis_start!s:>8} – "
+                 f"{res.timeline.bis_end!s:>8}  Best in Show")
     return lines
 
 

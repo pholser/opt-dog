@@ -103,7 +103,7 @@ reasons behind each modeling choice.
 
 ## Repository layout
 
-```
+```text
 src/optdog/
   domain.py, breeds.py, instance.py   the domain model: shows, judges, events, blocks, times
   params.py                           rule thresholds, tolerances and weights
@@ -142,6 +142,8 @@ tests/          pytest suite
 ```sh
 .venv/bin/python -m pytest     # about six minutes; the solver tests dominate
 .venv/bin/mypy                 # type-check src/optdog
+.venv/bin/ruff check           # lint Python
+npm install && npm run lint:md # lint Markdown (markdownlint-cli2; needs Node.js)
 ```
 
 ## Status

@@ -40,9 +40,9 @@ from optdog.domain import (
     Duration,
     Group,
     GroupsPlan,
+    Judge,
     JudgingEvent,
     JudgingProgram,
-    Judge,
     Ring,
     ScheduledBlock,
     Show,
@@ -215,7 +215,6 @@ def _urgency(judge: Judge, order: list[JudgingEvent], show: Show, bound: FinishB
              p: ShowParameters) -> TimeOfDay | None:
     """Latest time the judge could start and still meet the relaxed group schedule (smaller = more
     urgent); None if no group waits for them."""
-    latest: TimeOfDay | None = None
     done = Duration.ZERO
     last_of: dict[Group, Duration] = {}
     for e in order:

@@ -67,7 +67,13 @@ def main(argv: list[str] | None = None) -> int:
     step = "placement" if a.cp and not a.solve else a.solve
     if step:
         from optdog.solve.cpsat import (
-            NoSchedule, PlacementOptions, PlacementResult, solve_formation, solve_ordering, solve_packing, solve_placement,
+            NoSchedule,
+            PlacementOptions,
+            PlacementResult,
+            solve_formation,
+            solve_ordering,
+            solve_packing,
+            solve_placement,
         )
 
         steps: dict[str, tuple[Callable[..., PlacementResult], str]] = {

@@ -1,5 +1,5 @@
 from optdog.breeds import default_catalog
-from optdog.domain import Duration, Group, JudgingEvent, Judge, Show, TimeOfDay
+from optdog.domain import Duration, Group, Judge, JudgingEvent, Show, TimeOfDay
 
 EIGHT = TimeOfDay.at(8)
 

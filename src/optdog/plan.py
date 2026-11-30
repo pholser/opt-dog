@@ -27,8 +27,8 @@ from pathlib import Path
 from optdog.conflicts import exhibitor_conflicts
 from optdog.domain import VARIETY_GROUPS, Show
 from optdog.instance import instance_from_program
-from optdog.io.problem_csv import ProblemFormatError, read_problem, write_problem
 from optdog.io.entries_csv import read_entries
+from optdog.io.problem_csv import ProblemFormatError, read_problem, write_problem
 from optdog.io.program_csv import read_program, write_program
 from optdog.params import ShowParameters
 from optdog.render.html import render_html

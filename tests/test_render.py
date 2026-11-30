@@ -5,8 +5,8 @@ from pathlib import Path
 from optdog.instance import instance_from_program
 from optdog.io.program_csv import read_program
 from optdog.render import render_html, render_text
-from optdog.render.compare import render_compare
 from optdog.render.__main__ import main
+from optdog.render.compare import render_compare
 from optdog.solve.greedy import greedy_program
 
 SHOW = Path(__file__).resolve().parents[1] / "data" / "parsed" / "bradshaw" / "2026-09-12-sir-francis-drake-kennel-club"

@@ -8,11 +8,11 @@ durations use AKC's 25 dogs/hour (2.4 min/dog; 3.0 for permit judges).
 
 from __future__ import annotations
 
-import statistics
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from optdog.analysis.markdown import wrap
 from optdog.domain import VARIETY_GROUPS, Duration, JudgingProgram, TimeOfDay
 from optdog.io.csv_dataset import CsvDataset
 from optdog.params import ShowParameters
@@ -81,7 +81,7 @@ def measure(programs: list[tuple[str, JudgingProgram]]) -> Measurements:
 
         m.judging_start.append(min(sb.start for sb in blocks))
         # published gap between consecutive blocks of the same judge in the same ring
-        for judge, seq in by_judge.items():
+        for _judge, seq in by_judge.items():
             for a, b in zip(seq, seq[1:]):
                 if a.ring == b.ring and a.block.entries > 0:
                     gap = b.start - a.start
@@ -89,7 +89,7 @@ def measure(programs: list[tuple[str, JudgingProgram]]) -> Measurements:
                         m.implied_min_per_dog.append((gap / a.block.entries).minutes)
                         m.block_published_minutes.append(gap.minutes)
             m.judge_work_minutes.append(Duration.total(sb.block.duration for sb in seq).minutes)
-        for ring, seq in by_ring.items():
+        for _ring, seq in by_ring.items():
             m.final_segment_entries.append(seq[-1].block.entries)
             for sb in seq[:-1]:
                 block = sb.block
@@ -190,7 +190,7 @@ def render(m: Measurements) -> str:
         "",
         "## Groups",
         "",
-        f"- judging starts: " + ", ".join(sorted({str(t) for t in m.judging_start})),
+        "- judging starts: " + ", ".join(sorted({str(t) for t in m.judging_start})),
         f"- first group published: {dist(m.group_start, '{:.0f}')} — "
         + (f"earliest {_clock(min(m.group_start))}, latest {_clock(max(m.group_start))}" if m.group_start else ""),
         f"- group ring(s) free before groups (group start − last breed block end in group rings), minutes: {dist(m.group_ring_slack, '{:.0f}')}",
@@ -216,7 +216,7 @@ def render(m: Measurements) -> str:
     ]
     for code in sorted(set(m.violations) | set(m.violations_strict)):
         L.append(f"| {code} | {m.violations[code]} | {m.shows_with[code]}/{len(m.shows)} | {m.violations_strict[code]} |")
-    return "\n".join(x for x in L if x is not None) + "\n"
+    return wrap("\n".join(x for x in L if x is not None)) + "\n"
 
 
 def load_all() -> list[tuple[str, JudgingProgram]]:

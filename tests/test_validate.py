@@ -4,8 +4,18 @@ import pytest
 
 from optdog.breeds import default_catalog
 from optdog.domain import (
-    Block, Break, Duration, Group, GroupsPlan, JudgingEvent, JudgingProgram, Judge, Ring, ScheduledBlock,
-    Show, TimeOfDay,
+    Block,
+    Break,
+    Duration,
+    Group,
+    GroupsPlan,
+    Judge,
+    JudgingEvent,
+    JudgingProgram,
+    Ring,
+    ScheduledBlock,
+    Show,
+    TimeOfDay,
 )
 from optdog.params import ShowParameters
 from optdog.validate import validate

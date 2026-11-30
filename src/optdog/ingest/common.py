@@ -10,9 +10,7 @@ from __future__ import annotations
 
 import re
 from collections import defaultdict
-from dataclasses import dataclass, field
-
-from dataclasses import replace
+from dataclasses import dataclass, field, replace
 from pathlib import Path
 
 from optdog.breeds import BreedCatalog
@@ -22,9 +20,9 @@ from optdog.domain import (
     EntryCounts,
     Group,
     GroupsPlan,
+    Judge,
     JudgingEvent,
     JudgingProgram,
-    Judge,
     Ring,
     ScheduledBlock,
     Show,

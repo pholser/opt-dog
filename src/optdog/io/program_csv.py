@@ -21,22 +21,22 @@ import csv
 from pathlib import Path
 
 from optdog.breeds import BreedCatalog, default_catalog
-from optdog.io.entries_csv import entries_of, read_entry_table, write_entries
 from optdog.domain import (
     Block,
     Break,
     Duration,
     Group,
     GroupsPlan,
+    Judge,
     JudgingEvent,
     JudgingProgram,
-    Judge,
     Ring,
     RingSize,
     ScheduledBlock,
     Show,
     TimeOfDay,
 )
+from optdog.io.entries_csv import entries_of, read_entry_table, write_entries
 
 SCHEDULE_FIELDS = ["ring", "judge", "block_start", "position", "event", "breed", "group"]
 

@@ -25,20 +25,20 @@ import csv
 from pathlib import Path
 
 from optdog.breeds import BreedCatalog, default_catalog
-from optdog.io.entries_csv import entries_of, read_entry_table, write_entries
-from optdog.io.program_csv import parse_window
 from optdog.domain import (
     Block,
     Duration,
     Group,
-    JudgingEvent,
     Judge,
+    JudgingEvent,
     Ring,
     RingSize,
     ScheduledBlock,
     Show,
     TimeOfDay,
 )
+from optdog.io.entries_csv import entries_of, read_entry_table, write_entries
+from optdog.io.program_csv import parse_window
 
 EVENT_FIELDS = ("judge", "event", "breed", "pin_ring", "pin_start")
 

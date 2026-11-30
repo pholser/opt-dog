@@ -28,7 +28,7 @@ def event_line(e: JudgingEvent, start: TimeOfDay, counts: bool = True) -> str:
         tags.append("ramp")
     tag = f"  [{', '.join(tags)}]" if tags else ""
     c = f"{_counts(e.counts):<14}" if counts else ""
-    return f"      {str(start):>8}  {e.entries:>3}  {e.name:<38} {c}{tag}".rstrip()
+    return f"      {start!s:>8}  {e.entries:>3}  {e.name:<38} {c}{tag}".rstrip()
 
 
 def render_text(program: JudgingProgram, params: ShowParameters | None = None,
@@ -77,10 +77,10 @@ def render_text(program: JudgingProgram, params: ShowParameters | None = None,
         for s in res.timeline.groups:
             judge = show.group_judges.get(s.group)
             wait = f"   waits {s.wait.minutes:.0f} min" if s.wait.minutes > 0.5 else ""
-            out.append(f"  {str(s.start):>8} – {str(s.end):>8}  {s.group.value:<13} "
+            out.append(f"  {s.start!s:>8} – {s.end!s:>8}  {s.group.value:<13} "
                        f"{show.group_entrants(s.group):>2} entrants  {judge.name if judge else ''}{wait}")
         bis = show.bis_judge.name if show.bis_judge else ""
-        out.append(f"  {str(res.timeline.bis_start):>8} – {str(res.timeline.bis_end):>8}  "
+        out.append(f"  {res.timeline.bis_start!s:>8} – {res.timeline.bis_end!s:>8}  "
                    f"{'Best in Show':<13} {show.bis_entrants():>2} entrants  {bis}")
         out.append("")
 

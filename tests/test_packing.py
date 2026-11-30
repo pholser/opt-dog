@@ -1,7 +1,7 @@
 """Step 3c: breeds inside a run are ordered to pack into full blocks."""
 
 from optdog.breeds import default_catalog
-from optdog.domain import Duration, JudgingEvent, Judge
+from optdog.domain import Duration, Judge, JudgingEvent
 from optdog.solve.packing import items_of, pack_run
 
 CAT = default_catalog()

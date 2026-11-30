@@ -71,9 +71,9 @@ from optdog.domain import (
     Duration,
     Group,
     GroupsPlan,
+    Judge,
     JudgingEvent,
     JudgingProgram,
-    Judge,
     Ring,
     ScheduledBlock,
     Show,
@@ -103,7 +103,7 @@ class Segment:
 
 def _u(t: Duration | TimeOfDay) -> int:
     """A length or time in model units, rounded up (never shorter than planned)."""
-    return int(math.ceil(t.minutes * SCALE - 1e-6))
+    return math.ceil(t.minutes * SCALE - 1e-6)
 
 
 @dataclass(frozen=True)
@@ -187,7 +187,6 @@ def _free_cuts_of(chain: Chain, cap: Duration) -> list[Cut]:
     cuts: list[Cut] = [None] * len(chain)
     alone = [e.duration > cap for e in chain]
     for i in range(1, len(chain)):
-        a, b = chain[i - 1], chain[i]
         if alone[i - 1] or alone[i]:
             cuts[i] = True
     if chain and alone[0]:
@@ -295,7 +294,7 @@ def solve_ordering(show: Show, params: ShowParameters | None = None,
     return _solve(m, o, hint)
 
 
-def _solve(m: "_Model", o: PlacementOptions, hint_prog: JudgingProgram | None) -> PlacementResult:
+def _solve(m: _Model, o: PlacementOptions, hint_prog: JudgingProgram | None) -> PlacementResult:
     """Runs the phases; raises ``NoSchedule`` if the first finds no schedule."""
     if o.hint and hint_prog is not None:
         m.hint(hint_prog)
@@ -585,7 +584,7 @@ class _Model:
 
         # ring intervals: one per fixed-contiguous run of events (blocks in step 1)
         self.run_end: dict[int, cp_model.LinearExprT] = {}
-        for ids, j in self.runs:
+        for ids, _j in self.runs:
             first, last = ids[0], ids[-1]
             size = sum(self.d[u] for u in ids)
             for r in rings:
@@ -664,9 +663,9 @@ class _Model:
                 else:
                     md.add_bool_or([bef[id(e)].negated() for e in events])
 
-        for r, ivs in ring_iv.items():
+        for ivs in ring_iv.values():
             md.add_no_overlap(ivs)
-        for j, ivs in judge_iv.items():
+        for ivs in judge_iv.values():
             md.add_no_overlap(ivs)
 
         # ------------------------------------------------------------------ groups
@@ -757,7 +756,7 @@ class _Model:
         # ------------------------------------------------------------------ soft costs of the structure
         # S2: a ring change costs `ring_change`, or `ring_change_at_lunch` when it happens at lunch
         chg_all, chg_off = [], []
-        for j, u, chg in changes:
+        for _j, u, chg in changes:
             chg_all.append(chg)
             if u in at_lunch:
                 off = md.new_bool_var(f"chg_off_{u}")
@@ -803,7 +802,7 @@ class _Model:
         self.short_blocks = sum(self.short_flags)
 
         def iw(x: float) -> int:
-            return int(round(x * WSCALE))
+            return round(x * WSCALE)
 
         self.cost_terms = {
             "ring_changes": sum(chg_all),
@@ -977,7 +976,7 @@ class _Model:
             arrs.append((sb, {first.equipment: 1}, ring, sf, sf + _u(first.duration)))
             deps.append((sb, {last.equipment: 1}, ring, sl, sl + _u(last.duration)))
         for (od, kd, xd, sd, ed) in deps:
-            for (oa, ka, xa, sa, ea) in arrs:
+            for (oa, ka, xa, sa, _ea) in arrs:
                 if od is oa:
                     continue
                 if isinstance(od, ScheduledBlock) and isinstance(oa, ScheduledBlock):

@@ -7,14 +7,22 @@ from pathlib import Path
 import pytest
 
 from optdog.breeds import default_catalog
+from optdog.conflicts import registered_window_pairs
 from optdog.domain import (
-    VARIETY_GROUPS, Block, Group, JudgingEvent, Judge, Ring, RingSize, ScheduledBlock, Show,
+    VARIETY_GROUPS,
+    Block,
+    Group,
+    Judge,
+    JudgingEvent,
+    Ring,
+    RingSize,
+    ScheduledBlock,
+    Show,
     TimeOfDay,
 )
 from optdog.instance import instance_from_program
-from optdog.io.problem_csv import ProblemFormatError, read_problem, write_problem
-from optdog.conflicts import registered_window_pairs
 from optdog.io.entries_csv import read_entries
+from optdog.io.problem_csv import ProblemFormatError, read_problem, write_problem
 from optdog.io.program_csv import read_program, write_program
 from optdog.params import ShowParameters
 from optdog.plan import Issue, check_problem, main
@@ -106,7 +114,7 @@ def test_a_bad_reference_names_the_file_and_the_problem(tmp_path):
     write_problem(small(), tmp_path)
     text = (tmp_path / "events.csv").read_text().replace("Mr. B", "Mr. Nobody")
     (tmp_path / "events.csv").write_text(text)
-    with pytest.raises(ProblemFormatError, match="Mr. Nobody"):
+    with pytest.raises(ProblemFormatError, match=r"Mr\. Nobody"):
         read_problem(tmp_path)
 
 
@@ -114,7 +122,7 @@ def test_a_problem_needs_a_start_time(tmp_path):
     write_problem(small(), tmp_path)
     text = (tmp_path / "show.csv").read_text().replace("start,08:00", "start,")
     (tmp_path / "show.csv").write_text(text)
-    with pytest.raises(ProblemFormatError, match="show.csv: no start"):
+    with pytest.raises(ProblemFormatError, match=r"show\.csv: no start"):
         read_problem(tmp_path)
 
 

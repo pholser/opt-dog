@@ -36,8 +36,8 @@ from dataclasses import dataclass, field
 from optdog.domain import (
     Duration,
     GroupTimeline,
-    JudgingProgram,
     Judge,
+    JudgingProgram,
     ScheduledBlock,
     TimeOfDay,
 )
@@ -136,7 +136,7 @@ def validate(program: JudgingProgram, params: ShowParameters | None = None) -> V
     # ---------------------------------------------------------------- H1 block size; S8 final segment
     final_excess = 0
     pinned = {id(sb) for sb in program.show.pinned}
-    for ring, seq in by_ring.items():
+    for _ring, seq in by_ring.items():
         for i, sb in enumerate(seq):
             b = sb.block
             if id(sb) in pinned:
@@ -156,7 +156,7 @@ def validate(program: JudgingProgram, params: ShowParameters | None = None) -> V
                 )
 
     # ---------------------------------------------------------------- H3 ring overlap
-    for ring, seq in by_ring.items():
+    for _ring, seq in by_ring.items():
         for a, b in zip(seq, seq[1:]):
             over = a.end - b.start
             if over > p.overlap_tolerance:
@@ -259,7 +259,7 @@ def validate(program: JudgingProgram, params: ShowParameters | None = None) -> V
         return False
 
     equipment_switches = 0
-    for ring, seq in by_ring.items():
+    for _ring, seq in by_ring.items():
         last_kind, last_judge, last_end, ring_idle, t = None, None, TimeOfDay.MIDNIGHT, Duration.ZERO, None
         for sb in seq:
             for e, off in sb.block.offsets():
@@ -277,7 +277,7 @@ def validate(program: JudgingProgram, params: ShowParameters | None = None) -> V
 
     # ---------------------------------------------------------------- S4 group switches per judge
     extra_group_switches = 0
-    for judge, seq in by_judge.items():
+    for seq in by_judge.values():
         groups = [e.group for sb in seq for e in sb.block.events if e.group is not None]
         switches = sum(1 for x, y in zip(groups, groups[1:]) if x != y)
         extra_group_switches += max(0, switches - (len(set(groups)) - 1))
@@ -285,7 +285,7 @@ def validate(program: JudgingProgram, params: ShowParameters | None = None) -> V
     # ---------------------------------------------------------------- S9 short blocks
     # dogs each block falls short of `short_block_dogs`; a judge with fewer dogs in all is exempt
     short_dogs = short_blocks = 0
-    for judge, seq in by_judge.items():
+    for seq in by_judge.values():
         if sum(sb.block.entries for sb in seq) < p.short_block_dogs:
             continue
         for sb in seq:

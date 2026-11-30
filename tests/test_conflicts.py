@@ -4,8 +4,19 @@ from pathlib import Path
 from optdog.breeds import default_catalog
 from optdog.conflicts import exhibitor_conflicts
 from optdog.domain import (
-    Block, Duration, EntryCounts, Entry, EntryStatus, Exhibitor, JudgingEvent, JudgingProgram, Judge, Ring,
-    ScheduledBlock, Show, TimeOfDay,
+    Block,
+    Duration,
+    Entry,
+    EntryCounts,
+    EntryStatus,
+    Exhibitor,
+    Judge,
+    JudgingEvent,
+    JudgingProgram,
+    Ring,
+    ScheduledBlock,
+    Show,
+    TimeOfDay,
 )
 from optdog.io.entries_csv import read_entries, write_entries
 from optdog.io.program_csv import read_program
@@ -132,7 +143,7 @@ def test_entries_csv_round_trip(tmp_path):
     entries = generate(p.show)
     write_entries(entries, tmp_path)
     back = read_entries(tmp_path, p.show.events)
-    key = lambda e: (e.dog, e.exhibitor, e.status, e.sex, id(e.event))  # noqa: E731
+    key = lambda e: (e.dog, e.exhibitor, e.status, e.sex, id(e.event))
     assert sorted(map(key, back)) == sorted(map(key, entries))
 
 

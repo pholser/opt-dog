@@ -18,10 +18,10 @@ from datetime import date
 from pathlib import Path
 
 from optdog.domain import GroupsPlan, GroupTimeline, JudgingProgram, TimeOfDay
-from optdog.params import ShowParameters
 from optdog.io.csv_dataset import CsvDataset
-from optdog.sources import solved_day
+from optdog.params import ShowParameters
 from optdog.solve.greedy import greedy_program
+from optdog.sources import solved_day
 from optdog.validate import lunch_ends, validate
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -142,7 +142,7 @@ def _ticks(lo: float, hi: float, steps=(1, 2, 5, 10, 20, 30, 50, 60, 100, 120, 2
     span = max(hi - lo, 1)
     step = next((s for s in steps if span / s <= 6), steps[-1])
     first = math.floor(lo / step) * step
-    return [first + i * step for i in range(int(math.ceil((hi - first) / step)) + 1)]
+    return [first + i * step for i in range(math.ceil((hi - first) / step) + 1)]
 
 
 def dot_chart(rows: list[tuple[str, dict[str, float]]], names: dict[str, tuple[str, str]], fmt, ticks: list[float],

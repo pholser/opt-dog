@@ -41,7 +41,7 @@ SCALE = 10
 
 def _f(t: Duration | TimeOfDay) -> int:
     """A length or time in tenths of a minute, rounded down (never longer than planned)."""
-    return int(math.floor(t.minutes * SCALE + 1e-6))
+    return math.floor(t.minutes * SCALE + 1e-6)
 
 
 @dataclass(frozen=True)

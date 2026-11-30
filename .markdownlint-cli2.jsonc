@@ -1,0 +1,18 @@
+{
+  // markdownlint-cli2: `npm run lint:md` (or `npx markdownlint-cli2`)
+  "config": {
+    "default": true,
+    // prose is wrapped near 100–120 characters; tables and code blocks run as long as they need
+    "MD013": { "line_length": 120, "tables": false, "code_blocks": false, "headings": false },
+    // tables are written compact (`| a | b |`), not padded into aligned columns
+    "MD060": false
+  },
+  "globs": ["**/*.md"],
+  "ignores": [
+    "node_modules/**",
+    ".venv/**",
+    // per-day parser reports, written by optdog.ingest.build_dataset
+    "data/parsed/**",
+    "data/solved/**"
+  ]
+}

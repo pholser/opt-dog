@@ -6,7 +6,7 @@ requires-python = ">=3.12"
 dependencies = ["pdfplumber>=0.11", "ortools>=9.15"]
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "mypy>=1.13"]
+dev = ["pytest>=8", "mypy>=1.13", "ruff>=0.17"]
 
 [build-system]
 requires = ["setuptools>=68"]
@@ -17,6 +17,35 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "E", "W",   # pycodestyle
+    "F",        # pyflakes
+    "I",        # import order
+    "UP",       # pyupgrade
+    "B",        # bugbear
+    "SIM",      # simplify
+    "RUF",      # ruff's own
+]
+ignore = [
+    "E501",     # line length: left to the formatter, which the code has not adopted
+    "E731",     # a named lambda is fine for a one-line key or default
+    "E741",     # `I = re.I` in the parsers
+    "B905",     # zip(strict=): `zip(seq, seq[1:])` pairs neighbours on purpose
+    "RUF001", "RUF002", "RUF003",  # en dashes, × and ≤ in prose are intended
+    "RUF005",   # [*a, *b] over a + b is taste
+    "RUF007",   # itertools.pairwise over zip(seq, seq[1:]) is taste
+    "RUF009",   # Duration(...) dataclass defaults: Duration is an immutable value
+    "SIM102",   # nested ifs can carry a comment for each condition
+    "SIM108",   # a ternary is not always clearer than an if/else block
+    "SIM905",   # "A B C".split() reads better than a long list literal
+]
 
 [tool.mypy]
 python_version = "3.12"

@@ -7,8 +7,16 @@ import pytest
 from optdog.breeds import default_catalog
 from optdog.conflicts import exhibitor_conflicts, registered_window_pairs
 from optdog.domain import (
-    VARIETY_GROUPS, Duration, Entry, EntryStatus, Exhibitor, Judge, JudgingEvent,
-    Ring, Show, TimeOfDay,
+    VARIETY_GROUPS,
+    Duration,
+    Entry,
+    EntryStatus,
+    Exhibitor,
+    Judge,
+    JudgingEvent,
+    Ring,
+    Show,
+    TimeOfDay,
 )
 from optdog.params import ShowParameters
 from optdog.solve.cpsat import solve_ordering

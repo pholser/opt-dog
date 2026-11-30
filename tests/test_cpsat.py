@@ -7,16 +7,23 @@ import pytest
 
 from optdog.breeds import default_catalog
 from optdog.domain import (
-    VARIETY_GROUPS, Block, Duration, Judge, JudgingEvent, Ring, ScheduledBlock, Show,
+    VARIETY_GROUPS,
+    Block,
+    Duration,
+    Judge,
+    JudgingEvent,
+    Ring,
+    ScheduledBlock,
+    Show,
     TimeOfDay,
 )
 from optdog.instance import instance_from_program
 from optdog.io.program_csv import read_program
 from optdog.params import ShowParameters
 from optdog.solve.bounds import finish_lower_bound
-from optdog.solve.relaxation import relaxed_lower_bound
 from optdog.solve.cpsat import PlacementOptions, solve_formation, solve_ordering, solve_packing, solve_placement
 from optdog.solve.greedy import greedy_program
+from optdog.solve.relaxation import relaxed_lower_bound
 from optdog.validate import validate
 
 CAT = default_catalog()

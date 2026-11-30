@@ -20,9 +20,10 @@ from __future__ import annotations
 
 import math
 from collections import defaultdict
+from collections.abc import Iterable, Iterator
 from dataclasses import dataclass, field
 from enum import Enum, IntEnum
-from typing import ClassVar, Iterable, Iterator
+from typing import ClassVar
 
 # --------------------------------------------------------------------------- time
 
@@ -229,7 +230,7 @@ class RingSize(IntEnum):
     XL = 4  # 48 × 64: specialty shows; here, group rings ("enlarged or combined", §3 "Group Rings")
 
 
-def default_min_ring(group: "Group | None", examination: Examination) -> RingSize:
+def default_min_ring(group: Group | None, examination: Examination) -> RingSize:
     """The smallest ring a breed needs, by rule: Toy breeds S; otherwise breeds examined on a table
     or ramp M and breeds examined on the ground L (U, 2026-11-08). The Show Manual sizes rings by
     group and gives Terrier, Hound and Non-Sporting "larger breeds" more length without saying which
@@ -422,7 +423,7 @@ class Entry:
     """
 
     dog: str
-    event: "JudgingEvent"
+    event: JudgingEvent
     exhibitor: Exhibitor | None
     status: EntryStatus
     sex: Sex | None = None

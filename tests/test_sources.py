@@ -1,14 +1,13 @@
 """Data sources: saved results load back as the same schedule, on the show's own objects, from
 any backend."""
 
-from pathlib import Path
 
 import pytest
 
 from optdog.domain import TimeOfDay
 from optdog.instance import instance_from_program
 from optdog.io.csv_dataset import CsvDataset
-from optdog.solve.cpsat import PlacementResult, PhaseStats
+from optdog.solve.cpsat import PhaseStats, PlacementResult
 from optdog.solve.greedy import greedy_program
 from optdog.solve.relaxation import RelaxedBound
 from optdog.sources import STEPS, MemoryDataset, ShowKey, published_day, result_on, solved_day

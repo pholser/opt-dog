@@ -52,7 +52,7 @@ class BreedCatalog:
         return b
 
     @classmethod
-    def load(cls, path: str | Path = CATALOG_PATH) -> "BreedCatalog":
+    def load(cls, path: str | Path = CATALOG_PATH) -> BreedCatalog:
         breeds: list[Breed] = []
         aliases: dict[str, Breed] = {}
         with open(path, newline="") as f:

@@ -45,7 +45,6 @@ from optdog.ingest.common import (
     assemble,
     clock,
     cross_check_index,
-    norm_name,
     parse_counts,
 )
 from optdog.ingest.pdftext import extract_columns

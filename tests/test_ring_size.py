@@ -6,8 +6,18 @@ import pytest
 
 from optdog.breeds import BreedCatalog, default_catalog
 from optdog.domain import (
-    VARIETY_GROUPS, Block, Duration, GroupsPlan, Judge, JudgingEvent, JudgingProgram,
-    Ring, RingSize, ScheduledBlock, Show, TimeOfDay,
+    VARIETY_GROUPS,
+    Block,
+    Duration,
+    GroupsPlan,
+    Judge,
+    JudgingEvent,
+    JudgingProgram,
+    Ring,
+    RingSize,
+    ScheduledBlock,
+    Show,
+    TimeOfDay,
 )
 from optdog.io.program_csv import read_program, write_program
 from optdog.params import ShowParameters

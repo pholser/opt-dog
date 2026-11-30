@@ -1,6 +1,6 @@
 # AKC source documents
 
-Downloaded 2026-11-03 from https://www.akc.org/rules/ . `.txt` files are pdfplumber text extractions for grepping.
+Downloaded 2026-11-03 from <https://www.akc.org/rules/> . `.txt` files are pdfplumber text extractions for grepping.
 
 | File | Document | Scheduling-relevant parts |
 |---|---|---|

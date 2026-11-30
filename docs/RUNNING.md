@@ -10,7 +10,8 @@ Python 3.12 or later. From the repository root:
 
 ```sh
 python3 -m venv .venv
-.venv/bin/pip install -e '.[dev]'     # ortools, pdfplumber; pytest and mypy for development
+.venv/bin/pip install -e '.[dev]'     # ortools, pdfplumber; pytest, mypy and ruff for development
+npm install                           # markdownlint-cli2, for the Markdown checks (Node.js)
 ```
 
 Every command below runs from the repository root as `.venv/bin/python -m <module>`; the
@@ -218,7 +219,15 @@ table under each figure, so it opens offline. Writes `docs/figures.html`. Needs 
 ```sh
 .venv/bin/python -m pytest      # the test suite (about six minutes; the solver tests dominate)
 .venv/bin/mypy                  # type-check src/optdog
+.venv/bin/ruff check            # lint src and tests (rules in pyproject.toml)
+npm run lint:md                 # lint the Markdown (rules in .markdownlint-cli2.jsonc)
 ```
+
+Ruff's rule set and the reasons for each rule it leaves out are in `pyproject.toml`. The code
+has not adopted `ruff format`, so line length (E501) is not checked. markdownlint wraps prose at
+120 characters and leaves tables and code blocks alone; it skips the per-day reports under
+`data/parsed/` and `data/solved/`. `docs/calibration.md` and `docs/baseline.md` are generated, and
+their generators wrap their prose to pass it (`optdog.analysis.markdown`).
 
 ## Where the data lives
 
@@ -226,7 +235,7 @@ All data access goes through `optdog.sources` (the interfaces) and
 `optdog.io.csv_dataset.CsvDataset` (the directory layout below); see those modules to read the
 data from code or to add a source in another format.
 
-```
+```text
 data/raw/<superintendent>/          published PDFs and manifest.csv           (input)
 data/reference/akc_breeds.csv       breed catalog: group, examination, ring-size override (input)
 data/parsed/<source>/<show>/        a published program as CSV, and report.md  (step 1)

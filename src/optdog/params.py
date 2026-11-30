@@ -88,7 +88,7 @@ class ShowParameters:
 
     weights: ObjectiveWeights = field(default_factory=ObjectiveWeights)
 
-    def for_show(self, show: "Show") -> "ShowParameters":
+    def for_show(self, show: Show) -> ShowParameters:
         """These parameters with the show's own inputs (e.g. its lunch window) taking precedence."""
         if show.lunch_window is not None and show.lunch_window != self.lunch_window:
             return replace(self, lunch_window=show.lunch_window)

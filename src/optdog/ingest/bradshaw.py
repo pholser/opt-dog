@@ -39,11 +39,10 @@ from optdog.breeds import BreedCatalog, default_catalog
 from optdog.domain import (
     Block,
     Break,
-    Group,
     GroupsPlan,
+    Judge,
     JudgingEvent,
     JudgingProgram,
-    Judge,
     Ring,
     ScheduledBlock,
     Show,
@@ -62,7 +61,6 @@ from optdog.ingest.common import (
     parse_time,
 )
 from optdog.ingest.pdftext import extract_columns
-
 
 RE_SECTION_START = re.compile(r"^Total Dogs in Show:\s*(\d+)")
 RE_SECTION_END = re.compile(r"^Total Dog Entries in Show:\s*(\d+)")

@@ -6,12 +6,12 @@ import pytest
 
 from optdog.analysis import baseline, figures
 from optdog.domain import Duration
-from optdog.params import ShowParameters
 from optdog.io.csv_dataset import CsvDataset
+from optdog.params import ShowParameters
 from optdog.sources import solved_day
+from optdog.validate import validate
 
 DATA = CsvDataset()
-from optdog.validate import validate
 
 
 def test_figures_page_covers_every_day_and_states_the_data():

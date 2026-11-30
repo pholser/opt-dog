@@ -10,10 +10,11 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from optdog.params import ShowParameters
+from optdog.analysis.markdown import wrap
 from optdog.io.csv_dataset import CsvDataset
-from optdog.sources import solved_day
+from optdog.params import ShowParameters
 from optdog.solve.greedy import greedy_program
+from optdog.sources import solved_day
 from optdog.validate import validate
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -66,7 +67,7 @@ def render(params: ShowParameters | None = None) -> str:
     lines.append("|" + "---|" * (lines[-1].count("|") - 1))
     gaps_h, gaps_g, gaps_c, gaps_f, gaps_o, gaps_k = [], [], [], [], [], []
     s1 = {k: 0.0 for k in ("human", "greedy", "CP", "3a", "3b", "3c")}
-    for name, bound, human, rh, greedy, rg, cp, rc, fm, rf, ob, ro, pk, rk in rows(p):
+    for name, bound, _human, rh, _greedy, rg, cp, rc, fm, rf, ob, ro, pk, rk in rows(p):
         lb = bound.value
         fh, fg = rh.timeline.finish, rg.timeline.finish
         gaps_h.append((fh - lb).minutes)
@@ -115,7 +116,7 @@ def render(params: ShowParameters | None = None) -> str:
         "Hard-constraint codes are those of SPEC §4. V1 (a judge over 175 entries) is an input problem that no schedule can fix.",
         "",
     ]
-    return "\n".join(lines)
+    return wrap("\n".join(lines))
 
 
 def main() -> None:

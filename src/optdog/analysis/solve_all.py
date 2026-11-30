@@ -16,9 +16,16 @@ import time
 
 from optdog.io.csv_dataset import CsvDataset
 from optdog.params import ShowParameters
-from optdog.sources import STEPS, published_day
-from optdog.solve.cpsat import NoSchedule, PlacementOptions, solve_formation, solve_ordering, solve_packing, solve_placement
+from optdog.solve.cpsat import (
+    NoSchedule,
+    PlacementOptions,
+    solve_formation,
+    solve_ordering,
+    solve_packing,
+    solve_placement,
+)
 from optdog.solve.relaxation import relaxed_lower_bound
+from optdog.sources import STEPS, published_day
 from optdog.validate import validate
 
 
