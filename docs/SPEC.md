@@ -355,7 +355,11 @@ Those before the "Group judges" entry predate the parser fix, and judge idle fig
   play no part (U 2026-11-13). `check` reports input
   errors and warnings, `solve` runs 3c and writes a program and optional HTML, and `extract`
   strips a published program down to a problem. Del Sur 5/1 extracted and planned this way
-  reaches the same finish as the saved 3c (5:00 PM, proven optimal, equal to the bound).
+  reaches the same finish as the saved 3c (5:00 PM, proven optimal, equal to the bound). On
+  2026-12-02 all 33 days were run through `extract` (with the seed-0 synthetic exhibitors),
+  `check` and `solve`: no input errors, no hard-rule violations, the same breed events as the
+  instance, and every finish equal to the saved 3c's. Sir Francis Drake 9/12 and 9/13 end
+  unproven where the saved runs were proven; conflicts total 10,284 minutes against 10,194.
 - **Exhibitor conflicts (S1)** are a solver phase after structure and before judge idle, for
   exhibitors signed up for the conflict-resolution program. The variables are added only when
   that phase runs. One pair of windows per pair of events sharing a registered exhibitor (a

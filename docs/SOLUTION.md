@@ -284,6 +284,14 @@ Limiting ring sizes barely moved the finish, but cost ring changes and idle time
 are rough, because the last phase runs out of time on these runs, and they predate the change that
 counts any wait beyond a lunch's length as idle, so they understate it.
 
+**From scratch.** Planning each of the 33 days with `python -m optdog.plan` (`extract` with the
+seed-0 synthetic exhibitors, then `check` and `solve`) passes every input check, breaks no hard
+rule, keeps the same breed events and reaches the saved 3c finish on every day, in 23 seconds to
+10 minutes a day. 29 days end proven optimal; Palm Springs 1/5 and Coeur d'Alene 5/25 end
+unproven as before, and both Sir Francis Drake days end unproven though the saved runs proved them (same finish, which on 9/12
+equals the bound). Exhibitor conflicts total 10,284 minutes against the saved 10,194, within the
+conflict phase's run-to-run noise.
+
 **Tests.** All 454 pass, in about 7 minutes. The solver tests use short time limits, so they
 should run with nothing else competing for CPU.
 
@@ -335,7 +343,7 @@ literals use, which OR-Tools' type stubs cannot express.
 
 | Item | Detail |
 |---|---|
-| From-scratch CP-SAT | Run end to end on one day only (Del Sur 5/1). Input round-trips and the greedy path are tested on all 11 |
+| From-scratch CP-SAT | Run end to end on all 33 days (`extract`, `check`, `solve`; 2026-12-02), each matching the saved 3c finish. These are published shows stripped to inputs, not a show planned from a superintendent's own files |
 | Ring sizes | No real ring layout has been tested. The experiment covers three days with invented layouts |
 | Few data sources | Bradshaw (11 days, California and Arizona), Rau (3 days, New Jersey and Maryland), MB-F (2 days, North Carolina and Michigan) Onofrio (5 days, Iowa and Texas) and Baray (12 days, Wisconsin, Oregon, Washington and Idaho) are parsed and solved. The Mid-Kentucky excerpt is in `data/raw/` without a parser. MB-F and Onofrio post only the current year's programs, so more days mean collecting them as they appear |
 | Validator coverage | It does not independently check H5, H10, H11 or H15. Those hold by construction in the solver |
