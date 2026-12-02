@@ -1,0 +1,898 @@
+dog,sex,status,exhibitor,judge,event
+D00002,D,champion,O0001,Mr. Lloyd Graser Jr.,Pointers
+D00004,B,champion,O0002,Mr. Lloyd Graser Jr.,Retrievers (Curly-Coated)
+D00005,D,class,O0003,Mr. Lloyd Graser Jr.,Weimaraners
+D00006,D,class,O0001,Mr. Lloyd Graser Jr.,Weimaraners
+D00008,B,class,O0001,Mr. Lloyd Graser Jr.,Retrievers (Flat-Coated)
+D00013,D,class,O0006,Mr. Lloyd Graser Jr.,Vizslas
+D00015,D,class,O0007,Mr. Lloyd Graser Jr.,Vizslas
+D00016,B,class,O0008,Mr. Lloyd Graser Jr.,Vizslas
+D00017,B,class,O0009,Mr. Lloyd Graser Jr.,Vizslas
+D00018,B,class,O0009,Mr. Lloyd Graser Jr.,Vizslas
+D00019,B,class,O0011,Mr. Lloyd Graser Jr.,Vizslas
+D00020,B,class,O0012,Mr. Lloyd Graser Jr.,Vizslas
+D00021,B,class,O0013,Mr. Lloyd Graser Jr.,Vizslas
+D00022,B,class,O0014,Mr. Lloyd Graser Jr.,Vizslas
+D00024,D,champion,O0015,Mr. Lloyd Graser Jr.,Vizslas
+D00027,B,class,O0001,Mr. Lloyd Graser Jr.,Setters (Irish)
+D00028,B,class,O0017,Mr. Lloyd Graser Jr.,Setters (Irish)
+D00029,B,class,O0017,Mr. Lloyd Graser Jr.,Setters (Irish)
+D00031,D,champion,O0019,Mr. Lloyd Graser Jr.,Setters (Irish)
+D00032,D,champion,O0020,Mr. Lloyd Graser Jr.,Setters (Irish)
+D00037,B,champion,O0021,Mr. Lloyd Graser Jr.,Setters (Irish)
+D00038,B,champion,O0021,Mr. Lloyd Graser Jr.,Setters (Irish)
+D00039,D,class,O0023,Mr. Lloyd Graser Jr.,Setters (English)
+D00040,D,class,O0024,Mr. Lloyd Graser Jr.,Setters (English)
+D00041,D,class,O0025,Mr. Lloyd Graser Jr.,Setters (English)
+D00042,B,class,O0026,Mr. Lloyd Graser Jr.,Setters (English)
+D00043,B,class,O0026,Mr. Lloyd Graser Jr.,Setters (English)
+D00044,B,class,O0008,Mr. Lloyd Graser Jr.,Setters (English)
+D00045,B,class,O0029,Mr. Lloyd Graser Jr.,Setters (English)
+D00046,B,class,O0030,Mr. Lloyd Graser Jr.,Setters (English)
+D00047,B,class,O0031,Mr. Lloyd Graser Jr.,Setters (English)
+D00048,B,class,O0032,Mr. Lloyd Graser Jr.,Setters (English)
+D00050,D,champion,O0032,Mr. Lloyd Graser Jr.,Setters (English)
+D00051,D,champion,O0034,Mr. Lloyd Graser Jr.,Setters (English)
+D00054,D,champion,O0034,Mr. Lloyd Graser Jr.,Setters (English)
+D00058,D,class,O0036,Mr. Lloyd Graser Jr.,Old English Sheepdogs
+D00060,B,class,O0036,Mr. Lloyd Graser Jr.,Old English Sheepdogs
+D00061,D,champion,O0036,Mr. Lloyd Graser Jr.,Old English Sheepdogs
+D00062,D,class,O0039,Mr. Lloyd Graser Jr.,Pembroke Welsh Corgis
+D00064,B,class,O0040,Mr. Lloyd Graser Jr.,Pembroke Welsh Corgis
+D00065,B,class,O0040,Mr. Lloyd Graser Jr.,Pembroke Welsh Corgis
+D00066,B,class,O0042,Mr. Lloyd Graser Jr.,Pembroke Welsh Corgis
+D00070,D,class,O0043,Mr. Lloyd Graser Jr.,Spaniels (English Cocker)
+D00071,B,class,O0043,Mr. Lloyd Graser Jr.,Spaniels (English Cocker)
+D00072,B,class,O0045,Mr. Lloyd Graser Jr.,Spaniels (English Cocker)
+D00073,B,class,O0046,Mr. Lloyd Graser Jr.,Spaniels (English Cocker)
+D00076,B,champion,O0047,Mr. Lloyd Graser Jr.,Spaniels (English Cocker)
+D00078,D,class,O0048,Mr. Lloyd Graser Jr.,Pomeranians
+D00079,D,class,O0049,Mr. Lloyd Graser Jr.,Pomeranians
+D00081,B,class,O0050,Mr. Lloyd Graser Jr.,Pomeranians
+D00082,B,class,O0051,Mr. Lloyd Graser Jr.,Pomeranians
+D00083,B,class,O0051,Mr. Lloyd Graser Jr.,Pomeranians
+D00086,D,class,O0053,Mr. Lloyd Graser Jr.,Spaniels (Welsh Springer)
+D00087,D,class,O0015,Mr. Lloyd Graser Jr.,Spaniels (Welsh Springer)
+D00089,B,class,O0015,Mr. Lloyd Graser Jr.,Spaniels (Welsh Springer)
+D00090,D,class,O0056,Mr. Lloyd Graser Jr.,Spaniels (Clumber)
+D00092,D,champion,O0056,Mr. Lloyd Graser Jr.,Spaniels (Clumber)
+D00093,B,champion,O0058,Mr. Lloyd Graser Jr.,Spaniels (Clumber)
+D00094,D,class,O0059,Mr. Lloyd Graser Jr.,Norwegian Buhunds
+D00095,B,class,O0060,Mr. Lloyd Graser Jr.,Norwegian Buhunds
+D00097,D,champion,O0060,Mr. Lloyd Graser Jr.,Norwegian Buhunds
+D00101,D,champion,O0062,Mrs. Jo Ann Pavey,Australian Cattle Dogs
+D00103,D,champion,O0063,Mrs. Jo Ann Pavey,Australian Cattle Dogs
+D00105,D,champion,O0063,Mrs. Jo Ann Pavey,Australian Cattle Dogs
+D00107,B,class,O0065,Mrs. Jo Ann Pavey,Beaucerons
+D00108,D,champion,O0065,Mrs. Jo Ann Pavey,Beaucerons
+D00112,B,class,O0067,Mrs. Jo Ann Pavey,Belgian Malinois
+D00114,B,champion,O0068,Mrs. Jo Ann Pavey,Belgian Malinois
+D00115,B,champion,O0069,Mrs. Jo Ann Pavey,Belgian Malinois
+D00116,B,champion,O0069,Mrs. Jo Ann Pavey,Belgian Malinois
+D00117,D,class,O0071,Mrs. Jo Ann Pavey,Berger Picards
+D00119,D,class,O0072,Mrs. Jo Ann Pavey,Border Collies
+D00121,B,class,O0073,Mrs. Jo Ann Pavey,Collies (Smooth)
+D00123,D,champion,O0074,Mrs. Jo Ann Pavey,Collies (Smooth)
+D00124,D,champion,O0075,Mrs. Jo Ann Pavey,Belgian Sheepdogs
+D00125,B,class,O0076,Mrs. Jo Ann Pavey,Belgian Tervuren
+D00127,D,champion,O0077,Mrs. Jo Ann Pavey,Bouviers des Flandres
+D00128,B,champion,O0078,Mrs. Jo Ann Pavey,Bouviers des Flandres
+D00131,D,class,O0079,Mrs. Jo Ann Pavey,Collies (Rough)
+D00132,B,class,O0080,Mrs. Jo Ann Pavey,Collies (Rough)
+D00133,B,class,O0081,Mrs. Jo Ann Pavey,Collies (Rough)
+D00135,D,champion,O0081,Mrs. Jo Ann Pavey,Collies (Rough)
+D00136,B,champion,O0083,Mrs. Jo Ann Pavey,Collies (Rough)
+D00137,D,class,O0084,Mrs. Jo Ann Pavey,Australian Shepherds
+D00138,D,class,O0084,Mrs. Jo Ann Pavey,Australian Shepherds
+D00139,D,class,O0086,Mrs. Jo Ann Pavey,Australian Shepherds
+D00140,D,class,O0086,Mrs. Jo Ann Pavey,Australian Shepherds
+D00142,D,class,O0086,Mrs. Jo Ann Pavey,Australian Shepherds
+D00143,B,class,O0089,Mrs. Jo Ann Pavey,Australian Shepherds
+D00144,B,class,O0090,Mrs. Jo Ann Pavey,Australian Shepherds
+D00145,B,class,O0091,Mrs. Jo Ann Pavey,Australian Shepherds
+D00146,B,class,O0040,Mrs. Jo Ann Pavey,Australian Shepherds
+D00148,B,champion,O0093,Mrs. Jo Ann Pavey,Australian Shepherds
+D00149,B,champion,O0094,Mrs. Jo Ann Pavey,Australian Shepherds
+D00151,D,class,O0030,Mrs. Jo Ann Pavey,Borzois
+D00152,D,class,O0030,Mrs. Jo Ann Pavey,Borzois
+D00153,B,class,O0030,Mrs. Jo Ann Pavey,Borzois
+D00155,B,class,O0030,Mrs. Jo Ann Pavey,Borzois
+D00156,B,class,O0099,Mrs. Jo Ann Pavey,Borzois
+D00160,B,champion,O0100,Mrs. Jo Ann Pavey,Borzois
+D00161,D,class,O0101,Mrs. Jo Ann Pavey,Miniature Pinschers
+D00163,D,class,O0102,Mrs. Jo Ann Pavey,Miniature Pinschers
+D00164,D,class,O0048,Mrs. Jo Ann Pavey,Miniature Pinschers
+D00165,B,class,O0104,Mrs. Jo Ann Pavey,Miniature Pinschers
+D00166,B,class,O0105,Mrs. Jo Ann Pavey,Miniature Pinschers
+D00167,B,class,O0105,Mrs. Jo Ann Pavey,Miniature Pinschers
+D00168,B,class,O0107,Mrs. Jo Ann Pavey,Miniature Pinschers
+D00173,B,champion,O0108,Mrs. Jo Ann Pavey,Miniature Pinschers
+D00175,D,class,O0109,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00176,D,class,O0109,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00177,D,class,O0109,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00178,D,class,O0112,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00180,D,class,O0112,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00181,B,class,O0114,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00183,B,class,O0114,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00184,B,class,O0089,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00185,B,class,O0117,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00186,B,class,O0118,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00190,B,class,O0119,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00191,B,class,O0120,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00192,B,class,O0120,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00193,B,class,O0122,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00194,B,class,O0123,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00195,B,class,O0124,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00196,B,class,O0125,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00198,B,champion,O0125,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00199,D,class,O0127,Mark R Kennedy,Dalmatians
+D00200,D,class,O0128,Mark R Kennedy,Dalmatians
+D00201,B,class,O0129,Mark R Kennedy,Dalmatians
+D00203,B,class,O0130,Mark R Kennedy,Dalmatians
+D00204,D,champion,O0130,Mark R Kennedy,Dalmatians
+D00208,D,class,O0132,Mark R Kennedy,Chow Chows
+D00209,D,class,O0133,Mark R Kennedy,Bulldogs
+D00210,D,class,O0134,Mark R Kennedy,Bulldogs
+D00211,D,class,O0128,Mark R Kennedy,Bulldogs
+D00212,D,class,O0136,Mark R Kennedy,Bulldogs
+D00213,D,class,O0136,Mark R Kennedy,Bulldogs
+D00214,D,class,O0136,Mark R Kennedy,Bulldogs
+D00215,B,class,O0139,Mark R Kennedy,Bulldogs
+D00216,B,class,O0139,Mark R Kennedy,Bulldogs
+D00217,B,class,O0141,Mark R Kennedy,Bulldogs
+D00218,B,class,O0142,Mark R Kennedy,Bulldogs
+D00219,B,class,O0129,Mark R Kennedy,Bulldogs
+D00222,D,champion,O0144,Mark R Kennedy,Bulldogs
+D00224,D,champion,O0145,Mark R Kennedy,Bulldogs
+D00229,D,class,O0146,Mark R Kennedy,Boston Terriers
+D00230,B,class,O0141,Mark R Kennedy,Boston Terriers
+D00232,B,class,O0141,Mark R Kennedy,Boston Terriers
+D00234,B,class,O0149,Mark R Kennedy,Boston Terriers
+D00238,B,champion,O0150,Mark R Kennedy,Boston Terriers
+D00240,D,champion,O0151,Mark R Kennedy,Bichons Frises
+D00245,B,champion,O0152,Patricia A Sosa,Mastiffs
+D00247,B,class,O0153,Patricia A Sosa,Rottweilers
+D00248,B,class,O0154,Patricia A Sosa,Rottweilers
+D00249,B,class,O0154,Patricia A Sosa,Rottweilers
+D00250,B,class,O0156,Patricia A Sosa,Rottweilers
+D00252,D,class,O0157,Patricia A Sosa,Siberian Huskies
+D00258,D,class,O0158,Patricia A Sosa,Leonbergers
+D00259,D,class,O0159,Patricia A Sosa,Leonbergers
+D00260,D,class,O0160,Patricia A Sosa,Leonbergers
+D00262,B,class,O0161,Patricia A Sosa,Leonbergers
+D00264,B,class,O0162,Patricia A Sosa,Leonbergers
+D00267,D,class,O0163,Patricia A Sosa,Schipperkes
+D00271,D,class,O0164,Patricia A Sosa,Poodles (Miniature)
+D00272,D,class,O0165,Patricia A Sosa,Shiba Inu
+D00273,D,class,O0166,Patricia A Sosa,Shiba Inu
+D00274,B,class,O0167,Patricia A Sosa,Shiba Inu
+D00276,B,class,O0168,Patricia A Sosa,Shiba Inu
+D00278,B,class,O0168,Patricia A Sosa,Shiba Inu
+D00282,D,champion,O0170,Patricia A Sosa,Shiba Inu
+D00283,D,class,O0171,Patricia A Sosa,Samoyeds
+D00284,D,champion,O0172,Patricia A Sosa,Samoyeds
+D00287,B,class,O0173,Patricia A Sosa,Poodles (Standard)
+D00288,B,class,O0174,Patricia A Sosa,Poodles (Standard)
+D00289,B,class,O0175,Patricia A Sosa,Poodles (Standard)
+D00290,B,class,O0175,Patricia A Sosa,Poodles (Standard)
+D00291,B,class,O0175,Patricia A Sosa,Poodles (Standard)
+D00292,B,class,O0178,Patricia A Sosa,Poodles (Standard)
+D00295,B,class,O0179,Patricia A Sosa,Standard Schnauzers
+D00296,B,champion,O0180,Patricia A Sosa,Standard Schnauzers
+D00299,D,class,O0181,Ms. Emily Fish,German Shepherd Dogs
+D00300,D,class,O0182,Ms. Emily Fish,German Shepherd Dogs
+D00301,B,class,O0182,Ms. Emily Fish,German Shepherd Dogs
+D00302,B,class,O0184,Ms. Emily Fish,German Shepherd Dogs
+D00304,B,class,O0185,Ms. Emily Fish,German Shepherd Dogs
+D00305,B,class,O0185,Ms. Emily Fish,German Shepherd Dogs
+D00307,B,class,O0171,Ms. Emily Fish,Cardigan Welsh Corgis
+D00308,B,class,O0188,Ms. Emily Fish,Cardigan Welsh Corgis
+D00309,B,class,O0189,Ms. Emily Fish,Cardigan Welsh Corgis
+D00312,D,class,O0190,Ms. Emily Fish,Miniature American Shepherds
+D00313,D,class,O0190,Ms. Emily Fish,Miniature American Shepherds
+D00314,D,class,O0192,Ms. Emily Fish,Miniature American Shepherds
+D00315,D,class,O0193,Ms. Emily Fish,Miniature American Shepherds
+D00316,B,class,O0194,Ms. Emily Fish,Miniature American Shepherds
+D00319,D,champion,O0195,Ms. Emily Fish,Miniature American Shepherds
+D00320,B,champion,O0196,Ms. Emily Fish,Miniature American Shepherds
+D00325,D,champion,O0197,Ms. Emily Fish,Chihuahuas (Smooth Coat)
+D00327,D,champion,O0198,Ms. Emily Fish,Japanese Chin
+D00328,D,champion,O0198,Ms. Emily Fish,Japanese Chin
+D00329,D,champion,O0200,Ms. Emily Fish,Silky Terriers
+D00331,D,class,O0201,Ms. Emily Fish,Affenpinschers
+D00332,D,class,O0202,Ms. Emily Fish,Biewer Terriers
+D00333,D,champion,O0203,Ms. Emily Fish,Biewer Terriers
+D00335,B,class,O0185,Ms. Emily Fish,Finnish Lapphunds
+D00337,B,class,O0185,Ms. Emily Fish,Finnish Lapphunds
+D00338,B,class,O0206,Ms. Emily Fish,Finnish Lapphunds
+D00339,D,champion,O0068,Ms. Emily Fish,Finnish Lapphunds
+D00340,B,champion,O0208,Ms. Emily Fish,Finnish Lapphunds
+D00342,B,class,O0209,Mr. Wood Wornall,Retrievers (Labrador)
+D00343,B,class,O0210,Mr. Wood Wornall,Retrievers (Labrador)
+D00344,B,class,O0211,Mr. Wood Wornall,Retrievers (Labrador)
+D00345,B,class,O0212,Mr. Wood Wornall,Retrievers (Labrador)
+D00346,B,champion,O0017,Mr. Wood Wornall,Retrievers (Chesapeake Bay)
+D00348,B,class,O0214,Mr. Wood Wornall,Setters (Gordon)
+D00349,D,champion,O0215,Mr. Wood Wornall,Setters (Gordon)
+D00350,D,class,O0216,Mr. Wood Wornall,Pointers (German Shorthaired)
+D00351,B,class,O0217,Mr. Wood Wornall,Pointers (German Shorthaired)
+D00352,B,class,O0218,Mr. Wood Wornall,Pointers (German Shorthaired)
+D00353,B,class,O0219,Mr. Wood Wornall,Pointers (German Shorthaired)
+D00355,B,class,O0023,Mr. Wood Wornall,Pointers (German Shorthaired)
+D00356,B,class,O0221,Mr. Wood Wornall,Pointers (German Shorthaired)
+D00357,B,class,O0222,Mr. Wood Wornall,Pointers (German Shorthaired)
+D00359,D,champion,O0222,Mr. Wood Wornall,Pointers (German Shorthaired)
+D00361,B,champion,O0224,Mr. Wood Wornall,Pointers (German Shorthaired)
+D00364,B,champion,O0225,Mr. Wood Wornall,Pointers (German Shorthaired)
+D00365,B,champion,O0049,Mr. Wood Wornall,Pointers (German Shorthaired)
+D00366,D,class,O0001,Mr. Wood Wornall,Retrievers (Golden)
+D00367,D,class,O0001,Mr. Wood Wornall,Retrievers (Golden)
+D00368,D,class,O0049,Mr. Wood Wornall,Retrievers (Golden)
+D00369,D,class,O0230,Mr. Wood Wornall,Retrievers (Golden)
+D00370,B,class,O0011,Mr. Wood Wornall,Retrievers (Golden)
+D00371,B,class,O0232,Mr. Wood Wornall,Retrievers (Golden)
+D00372,B,class,O0233,Mr. Wood Wornall,Retrievers (Golden)
+D00373,B,class,O0233,Mr. Wood Wornall,Retrievers (Golden)
+D00374,B,class,O0233,Mr. Wood Wornall,Retrievers (Golden)
+D00376,B,class,O0236,Mr. Wood Wornall,Retrievers (Golden)
+D00378,D,champion,O0236,Mr. Wood Wornall,Retrievers (Golden)
+D00380,D,champion,O0238,Mr. Wood Wornall,Retrievers (Golden)
+D00384,B,champion,O0238,Mr. Wood Wornall,Retrievers (Golden)
+D00385,B,champion,O0029,Mr. Wood Wornall,Retrievers (Golden)
+D00387,D,class,O0241,Mr. Wood Wornall,Spaniels (American Water)
+D00389,D,class,O0242,Mr. Wood Wornall,Retrievers (NSDT)
+D00391,D,class,O0243,Mr. Wood Wornall,Lagotto Romagnolo
+D00392,B,class,O0244,Mr. Wood Wornall,Lagotto Romagnolo
+D00394,B,champion,O0244,Mr. Wood Wornall,Lagotto Romagnolo
+D00395,B,class,O0246,Mr. Wood Wornall,Spaniels (Cocker) Black
+D00396,B,class,O0247,Mr. Wood Wornall,Spaniels (Cocker) Black
+D00397,D,class,O0248,Mr. Wood Wornall,Spaniels (Cocker) ASCOB
+D00398,D,class,O0249,Mr. Wood Wornall,Spaniels (Cocker) ASCOB
+D00400,D,champion,O0250,Mr. Wood Wornall,Spaniels (Cocker) ASCOB
+D00403,D,class,O0251,Mr. Wood Wornall,Spaniels (Cocker) Parti
+D00405,D,class,O0252,Mr. Wood Wornall,Spaniels (Cocker) Parti
+D00407,B,class,O0253,Mr. Wood Wornall,Spaniels (Cocker) Parti
+D00408,B,class,O0253,Mr. Wood Wornall,Spaniels (Cocker) Parti
+D00409,B,class,O0255,Mr. Wood Wornall,Spaniels (Cocker) Parti
+D00412,D,champion,O0256,Mrs. Lisa Graser,Miniature Bull Terriers
+D00416,D,class,O0257,Mrs. Lisa Graser,Staffordshire Bull Terriers
+D00417,D,class,O0258,Mrs. Lisa Graser,Staffordshire Bull Terriers
+D00418,D,class,O0259,Mrs. Lisa Graser,Staffordshire Bull Terriers
+D00419,B,class,O0260,Mrs. Lisa Graser,Staffordshire Bull Terriers
+D00420,B,class,O0261,Mrs. Lisa Graser,Staffordshire Bull Terriers
+D00421,D,champion,O0262,Mrs. Lisa Graser,Staffordshire Bull Terriers
+D00423,B,champion,O0263,Mrs. Lisa Graser,Staffordshire Bull Terriers
+D00425,B,champion,O0264,Mrs. Lisa Graser,Staffordshire Bull Terriers
+D00426,B,champion,O0264,Mrs. Lisa Graser,Staffordshire Bull Terriers
+D00427,D,class,O0266,Mrs. Lisa Graser,Manchester Terriers (Standard)
+D00428,D,champion,O0247,Mrs. Lisa Graser,Rat Terriers
+D00429,B,class,O0268,Mrs. Lisa Graser,Norfolk Terriers
+D00430,D,class,O0269,Mrs. Lisa Graser,Parson Russell Terriers
+D00432,D,champion,O0270,Mrs. Lisa Graser,Fox Terriers (Smooth)
+D00434,D,champion,O0271,Mrs. Lisa Graser,Russell Terriers
+D00438,D,class,O0272,Mrs. Lisa Graser,Norwich Terriers
+D00439,D,class,O0273,Mrs. Lisa Graser,Norwich Terriers
+D00440,B,class,O0273,Mrs. Lisa Graser,Norwich Terriers
+D00441,D,champion,O0275,Mrs. Lisa Graser,Norwich Terriers
+D00445,B,class,O0276,Mrs. Lisa Graser,Scottish Terriers
+D00446,B,class,O0276,Mrs. Lisa Graser,Scottish Terriers
+D00451,D,champion,O0276,Mrs. Lisa Graser,Scottish Terriers
+D00452,D,class,O0279,Mrs. Lisa Graser,Papillons
+D00453,D,class,O0280,Mrs. Lisa Graser,Papillons
+D00454,D,class,O0280,Mrs. Lisa Graser,Papillons
+D00456,B,class,O0280,Mrs. Lisa Graser,Papillons
+D00457,B,class,O0283,Mrs. Lisa Graser,Papillons
+D00458,B,class,O0283,Mrs. Lisa Graser,Papillons
+D00460,D,champion,O0285,Mrs. Lisa Graser,Papillons
+D00461,B,champion,O0285,Mrs. Lisa Graser,Papillons
+D00463,B,class,O0287,Mrs. Lisa Graser,Welsh Terriers
+D00465,D,champion,O0288,Mrs. Lisa Graser,Miniature Schnauzers
+D00468,D,class,O0289,Mrs. Lisa Graser,Chinese Crested
+D00470,D,class,O0290,Mrs. Lisa Graser,Chinese Crested
+D00471,B,class,O0290,Mrs. Lisa Graser,Chinese Crested
+D00472,B,class,O0292,Mrs. Lisa Graser,Chinese Crested
+D00474,B,class,O0292,Mrs. Lisa Graser,Chinese Crested
+D00475,D,champion,O0294,Mrs. Lisa Graser,Chinese Crested
+D00479,B,class,O0108,Mrs. Lisa Graser,Havanese
+D00481,B,class,O0296,Mrs. Lisa Graser,Havanese
+D00482,D,champion,O0296,Mrs. Lisa Graser,Havanese
+D00485,D,champion,O0296,Mrs. Lisa Graser,Havanese
+D00487,B,champion,O0299,Mrs. Lisa Graser,Havanese
+D00488,B,champion,O0300,Mrs. Lisa Graser,Havanese
+D00489,D,class,O0301,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00490,D,class,O0302,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00494,D,class,O0303,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00495,D,class,O0303,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00498,B,class,O0305,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00501,B,class,O0306,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00503,B,class,O0306,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00505,B,class,O0308,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00506,B,class,O0309,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00507,B,class,O0310,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00508,B,class,O0311,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00509,D,champion,O0312,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00510,D,champion,O0313,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00515,D,champion,O0313,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00516,B,champion,O0315,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00518,D,champion,O0316,Douglas A Johnson,American Staffordshire Terriers
+D00519,D,class,O0317,Douglas A Johnson,Basset Hounds
+D00520,D,class,O0318,Douglas A Johnson,Basset Hounds
+D00521,D,class,O0319,Douglas A Johnson,Basset Hounds
+D00523,D,champion,O0319,Douglas A Johnson,Basset Hounds
+D00525,D,class,O0321,Douglas A Johnson,Basenjis
+D00526,D,class,O0322,Douglas A Johnson,Basenjis
+D00527,B,class,O0323,Douglas A Johnson,Basenjis
+D00528,B,class,O0324,Douglas A Johnson,Basenjis
+D00529,B,class,O0030,Douglas A Johnson,Basenjis
+D00530,B,class,O0326,Douglas A Johnson,Basenjis
+D00531,B,class,O0327,Douglas A Johnson,Basenjis
+D00532,B,class,O0328,Douglas A Johnson,Basenjis
+D00533,D,champion,O0328,Douglas A Johnson,Basenjis
+D00536,D,class,O0330,Douglas A Johnson,Australian Terriers
+D00539,D,champion,O0331,Douglas A Johnson,Beagles (over 13 in.)
+D00543,B,champion,O0030,Douglas A Johnson,Beagles (over 13 in.)
+D00545,D,class,O0333,Douglas A Johnson,Bedlington Terriers
+D00546,B,class,O0333,Douglas A Johnson,Bedlington Terriers
+D00547,,nonregular,O0335,Douglas A Johnson,Bedlington Terriers
+D00551,B,champion,O0336,Douglas A Johnson,Bedlington Terriers
+D00552,D,class,O0337,Douglas A Johnson,Border Terriers
+D00553,B,class,O0338,Douglas A Johnson,Border Terriers
+D00554,B,class,O0338,Douglas A Johnson,Border Terriers
+D00555,B,class,O0340,Douglas A Johnson,Border Terriers
+D00556,D,champion,O0340,Douglas A Johnson,Border Terriers
+D00557,D,champion,O0342,Douglas A Johnson,Border Terriers
+D00559,D,champion,O0342,Douglas A Johnson,Border Terriers
+D00561,B,champion,O0342,Douglas A Johnson,Border Terriers
+D00565,D,class,O0345,Douglas A Johnson,Cairn Terriers
+D00567,D,class,O0346,Douglas A Johnson,Cairn Terriers
+D00568,D,class,O0346,Douglas A Johnson,Cairn Terriers
+D00569,B,class,O0348,Douglas A Johnson,Cairn Terriers
+D00570,B,class,O0349,Douglas A Johnson,Cairn Terriers
+D00571,B,class,O0350,Douglas A Johnson,Cairn Terriers
+D00572,B,class,O0350,Douglas A Johnson,Cairn Terriers
+D00573,B,class,O0352,Douglas A Johnson,Cairn Terriers
+D00574,B,class,O0352,Douglas A Johnson,Cairn Terriers
+D00575,B,class,O0354,Douglas A Johnson,Cairn Terriers
+D00581,B,champion,O0355,Douglas A Johnson,Cairn Terriers
+D00583,B,champion,O0356,Douglas A Johnson,Cairn Terriers
+D00587,D,class,O0357,Douglas A Johnson,Bull Terriers (Colored)
+D00590,D,class,O0358,Douglas A Johnson,Azawakhs
+D00593,B,class,O0359,Douglas A Johnson,Azawakhs
+D00594,B,class,O0360,Douglas A Johnson,Azawakhs
+D00596,B,champion,O0355,Douglas A Johnson,Azawakhs
+D00597,D,class,O0362,Douglas A Johnson,Black and Tan Coonhounds
+D00598,B,class,O0362,Douglas A Johnson,Black and Tan Coonhounds
+D00599,B,class,O0358,Douglas A Johnson,Black and Tan Coonhounds
+D00603,B,champion,O0365,Douglas A Johnson,Black and Tan Coonhounds
+D00604,B,champion,O0366,Douglas A Johnson,Black and Tan Coonhounds
+D00605,D,class,O0367,Douglas A Johnson,Airedale Terriers
+D00606,D,class,O0368,Douglas A Johnson,Airedale Terriers
+D00607,D,class,O0368,Douglas A Johnson,Airedale Terriers
+D00608,D,class,O0368,Douglas A Johnson,Airedale Terriers
+D00610,B,class,O0368,Douglas A Johnson,Airedale Terriers
+D00611,B,class,O0372,Douglas A Johnson,Airedale Terriers
+D00614,B,class,O0373,Douglas A Johnson,Airedale Terriers
+D00615,D,champion,O0374,Douglas A Johnson,Airedale Terriers
+D00616,D,champion,O0374,Douglas A Johnson,Airedale Terriers
+D00617,D,champion,O0086,Douglas A Johnson,Airedale Terriers
+D00618,D,champion,O0377,Douglas A Johnson,Airedale Terriers
+D00621,B,champion,O0276,Douglas A Johnson,Airedale Terriers
+D00622,B,champion,O0379,Douglas A Johnson,Airedale Terriers
+D00623,B,champion,O0380,Douglas A Johnson,Airedale Terriers
+D00625,D,class,O0017,Mrs. Christie Martinez,Dogues de Bordeaux
+D00626,B,class,O0382,Mrs. Christie Martinez,Boerboels
+D00628,D,class,O0383,Mrs. Christie Martinez,Boxers
+D00629,D,class,O0384,Mrs. Christie Martinez,Boxers
+D00630,B,class,O0385,Mrs. Christie Martinez,Boxers
+D00631,B,champion,O0385,Mrs. Christie Martinez,Boxers
+D00633,B,class,O0387,Mrs. Christie Martinez,Bullmastiffs
+D00634,B,class,O0388,Mrs. Christie Martinez,Bullmastiffs
+D00635,B,class,O0388,Mrs. Christie Martinez,Bullmastiffs
+D00636,B,class,O0390,Mrs. Christie Martinez,Bullmastiffs
+D00637,B,class,O0390,Mrs. Christie Martinez,Bullmastiffs
+D00638,D,champion,O0390,Mrs. Christie Martinez,Bullmastiffs
+D00639,D,champion,O0393,Mrs. Christie Martinez,Bullmastiffs
+D00641,D,class,O0394,Mrs. Christie Martinez,Cane Corso
+D00642,D,class,O0395,Mrs. Christie Martinez,Cane Corso
+D00643,B,class,O0395,Mrs. Christie Martinez,Cane Corso
+D00644,B,class,O0397,Mrs. Christie Martinez,Cane Corso
+D00651,D,class,O0398,Mrs. Christie Martinez,Newfoundlands
+D00653,D,class,O0154,Mrs. Christie Martinez,Newfoundlands
+D00654,D,class,O0400,Mrs. Christie Martinez,Newfoundlands
+D00658,B,class,O0394,Mrs. Christie Martinez,Newfoundlands
+D00659,B,class,O0402,Mrs. Christie Martinez,Newfoundlands
+D00660,B,class,O0403,Mrs. Christie Martinez,Newfoundlands
+D00661,B,class,O0403,Mrs. Christie Martinez,Newfoundlands
+D00665,D,champion,O0405,Mrs. Christie Martinez,Newfoundlands
+D00666,D,champion,O0406,Mrs. Christie Martinez,Newfoundlands
+D00667,D,champion,O0407,Mrs. Christie Martinez,Newfoundlands
+D00668,D,champion,O0407,Mrs. Christie Martinez,Newfoundlands
+D00670,D,champion,O0407,Mrs. Christie Martinez,Newfoundlands
+D00676,D,class,O0410,Mrs. Christie Martinez,Great Danes
+D00677,B,class,O0411,Mrs. Christie Martinez,Great Danes
+D00678,D,champion,O0412,Mrs. Christie Martinez,Great Danes
+D00679,B,champion,O0413,Mrs. Christie Martinez,Great Danes
+D00680,B,champion,O0414,Mrs. Christie Martinez,Great Danes
+D00681,B,champion,O0415,Mrs. Christie Martinez,Great Danes
+D00682,D,class,O0416,Mrs. Christie Martinez,Greater Swiss Mountain Dogs
+D00683,B,class,O0417,Mrs. Christie Martinez,Greater Swiss Mountain Dogs
+D00684,B,class,O0418,Mrs. Christie Martinez,Greater Swiss Mountain Dogs
+D00685,B,class,O0418,Mrs. Christie Martinez,Greater Swiss Mountain Dogs
+D00686,B,class,O0418,Mrs. Christie Martinez,Greater Swiss Mountain Dogs
+D00688,D,class,O0421,Mrs. Christie Martinez,Bernese Mountain Dogs
+D00689,B,class,O0422,Mrs. Christie Martinez,Bernese Mountain Dogs
+D00690,B,class,O0423,Mrs. Christie Martinez,Bernese Mountain Dogs
+D00691,B,class,O0424,Mrs. Christie Martinez,Bernese Mountain Dogs
+D00692,B,class,O0179,Mrs. Christie Martinez,Bernese Mountain Dogs
+D00696,D,class,O0426,Mrs. Christie Martinez,Doberman Pinschers
+D00697,B,class,O0426,Mrs. Christie Martinez,Doberman Pinschers
+D00698,B,class,O0428,Mrs. Christie Martinez,Doberman Pinschers
+D00699,B,class,O0031,Mrs. Christie Martinez,Doberman Pinschers
+D00700,B,class,O0031,Mrs. Christie Martinez,Doberman Pinschers
+D00704,D,champion,O0431,Mrs. Christie Martinez,Akitas
+D00706,B,class,O0432,Mrs. Christie Martinez,Giant Schnauzers
+D00710,B,class,O0433,Mrs. Christie Martinez,Alaskan Malamutes
+D00711,B,class,O0434,Mrs. Christie Martinez,Alaskan Malamutes
+D00714,D,champion,O0434,Mrs. Christie Martinez,Alaskan Malamutes
+D00715,B,champion,O0434,Mrs. Christie Martinez,Alaskan Malamutes
+D00716,B,champion,O0434,Mrs. Christie Martinez,Alaskan Malamutes
+D00718,D,class,O0438,Mrs. Christie Martinez,Pharaoh Hounds
+D00720,D,champion,O0439,Mrs. Christie Martinez,Pharaoh Hounds
+D00721,D,champion,O0440,Mrs. Christie Martinez,Pharaoh Hounds
+D00723,B,champion,O0441,Mrs. Christie Martinez,Pharaoh Hounds
+D00725,D,class,O0442,Mrs. Christie Martinez,German Pinschers
+D00726,D,class,O0443,Mrs. Christie Martinez,German Pinschers
+D00727,D,champion,O0444,Mrs. Christie Martinez,German Pinschers
+D00731,D,class,O0367,Mrs. Christie Martinez,Cirnechi dell’Etna
+D00732,D,class,O0446,Mrs. Christie Martinez,Cirnechi dell’Etna
+D00733,B,class,O0446,Mrs. Christie Martinez,Cirnechi dell’Etna
+D00734,D,champion,O0448,Mrs. Christie Martinez,Cirnechi dell’Etna
+D00736,D,class,O0449,Mrs. Christie Martinez,Whippets
+D00737,B,class,O0450,Mrs. Christie Martinez,Whippets
+D00738,B,class,O0451,Mrs. Christie Martinez,Whippets
+D00739,B,class,O0318,Mrs. Christie Martinez,Whippets
+D00747,B,class,O0453,Mrs. Christie Martinez,Portuguese Podengo Pequenos
+D00748,D,class,O0454,Mrs. Christie Martinez,Salukis
+D00749,B,class,O0455,Mrs. Christie Martinez,Salukis
+D00750,B,champion,O0455,Mrs. Christie Martinez,Salukis
+D00752,D,class,O0457,Mrs. Christie Martinez,Greyhounds
+D00754,B,class,O0458,Mrs. Christie Martinez,Greyhounds
+D00757,D,champion,O0458,Mrs. Christie Martinez,Greyhounds
+D00758,B,champion,O0460,Mrs. Christie Martinez,Greyhounds
+D00760,D,class,O0461,Mr. Jose Homem De Mello,French Bulldogs
+D00761,D,class,O0462,Mr. Jose Homem De Mello,French Bulldogs
+D00763,D,class,O0463,Mr. Jose Homem De Mello,French Bulldogs
+D00765,D,class,O0464,Mr. Jose Homem De Mello,French Bulldogs
+D00767,B,class,O0464,Mr. Jose Homem De Mello,French Bulldogs
+D00769,B,class,O0466,Mr. Jose Homem De Mello,French Bulldogs
+D00773,B,class,O0466,Mr. Jose Homem De Mello,French Bulldogs
+D00774,B,class,O0468,Mr. Jose Homem De Mello,French Bulldogs
+D00775,B,class,O0469,Mr. Jose Homem De Mello,French Bulldogs
+D00776,B,class,O0470,Mr. Jose Homem De Mello,French Bulldogs
+D00778,B,class,O0471,Mr. Jose Homem De Mello,French Bulldogs
+D00779,B,class,O0471,Mr. Jose Homem De Mello,French Bulldogs
+D00782,D,champion,O0473,Mr. Jose Homem De Mello,French Bulldogs
+D00785,D,champion,O0473,Mr. Jose Homem De Mello,French Bulldogs
+D00787,B,champion,O0473,Mr. Jose Homem De Mello,French Bulldogs
+D00788,D,class,O0476,Mr. Jose Homem De Mello,Dachshunds (Smooth)
+D00789,D,class,O0477,Mr. Jose Homem De Mello,Dachshunds (Smooth)
+D00790,D,class,O0478,Mr. Jose Homem De Mello,Dachshunds (Smooth)
+D00791,B,class,O0479,Mr. Jose Homem De Mello,Dachshunds (Smooth)
+D00792,B,class,O0480,Mr. Jose Homem De Mello,Dachshunds (Smooth)
+D00793,B,class,O0481,Mr. Jose Homem De Mello,Dachshunds (Smooth)
+D00794,D,champion,O0481,Mr. Jose Homem De Mello,Dachshunds (Smooth)
+D00795,D,class,O0483,Mr. Jose Homem De Mello,Dachshunds (Longhaired)
+D00796,D,class,O0484,Mr. Jose Homem De Mello,Dachshunds (Longhaired)
+D00799,B,class,O0484,Mr. Jose Homem De Mello,Dachshunds (Longhaired)
+D00800,B,class,O0486,Mr. Jose Homem De Mello,Dachshunds (Longhaired)
+D00801,B,class,O0487,Mr. Jose Homem De Mello,Dachshunds (Longhaired)
+D00803,B,class,O0487,Mr. Jose Homem De Mello,Dachshunds (Longhaired)
+D00804,B,class,O0489,Mr. Jose Homem De Mello,Dachshunds (Longhaired)
+D00809,D,champion,O0489,Mr. Jose Homem De Mello,Dachshunds (Longhaired)
+D00811,B,champion,O0489,Mr. Jose Homem De Mello,Dachshunds (Longhaired)
+D00812,B,champion,O0489,Mr. Jose Homem De Mello,Dachshunds (Longhaired)
+D00815,B,class,O0493,Mr. Jose Homem De Mello,Dachshunds (Wirehaired)
+D00817,B,class,O0493,Mr. Jose Homem De Mello,Dachshunds (Wirehaired)
+D00818,B,class,O0495,Mr. Jose Homem De Mello,Dachshunds (Wirehaired)
+D00819,D,champion,O0496,Mr. Jose Homem De Mello,Dachshunds (Wirehaired)
+D00820,D,champion,O0497,Mr. Jose Homem De Mello,Dachshunds (Wirehaired)
+D00821,D,champion,O0497,Mr. Jose Homem De Mello,Dachshunds (Wirehaired)
+D00822,B,champion,O0499,Mr. Jose Homem De Mello,Dachshunds (Wirehaired)
+D00823,B,champion,O0500,Mr. Jose Homem De Mello,Dachshunds (Wirehaired)
+D00824,D,champion,O0501,Mr. Jose Homem De Mello,Pugs
+D00826,B,champion,O0501,Mr. Jose Homem De Mello,Pugs
+D00829,D,class,O0503,Mr. Jose Homem De Mello,Yorkshire Terriers
+D00831,B,class,O0504,Mr. Jose Homem De Mello,Yorkshire Terriers
+D00832,B,class,O0505,Mr. Jose Homem De Mello,Yorkshire Terriers
+D00833,D,champion,O0506,Mr. Jose Homem De Mello,Yorkshire Terriers
+D00835,B,class,O0471,Mr. Jose Homem De Mello,Lhasa Apsos
+D00836,B,champion,O0471,Mr. Jose Homem De Mello,Lhasa Apsos
+D00838,D,class,O0509,Mr. Jose Homem De Mello,Great Pyrenees
+D00839,D,class,O0510,Mr. Jose Homem De Mello,Great Pyrenees
+D00841,D,class,O0511,Mr. Jose Homem De Mello,Great Pyrenees
+D00843,B,class,O0512,Mr. Jose Homem De Mello,Great Pyrenees
+D00846,D,champion,O0512,Mr. Jose Homem De Mello,Great Pyrenees
+D00847,B,champion,O0514,Mr. Jose Homem De Mello,Great Pyrenees
+D00848,D,class,O0515,Mr. Jose Homem De Mello,Brittanys
+D00850,B,class,O0516,Mr. Jose Homem De Mello,Brittanys
+D00851,B,class,O0516,Mr. Jose Homem De Mello,Brittanys
+D00852,B,class,O0043,Mr. Jose Homem De Mello,Brittanys
+D00853,B,class,O0043,Mr. Jose Homem De Mello,Brittanys
+D00854,B,class,O0520,Mr. Jose Homem De Mello,Brittanys
+D00855,B,class,O0521,Mr. Jose Homem De Mello,Brittanys
+D00856,D,champion,O0522,Mr. Jose Homem De Mello,Brittanys
+D00857,D,champion,O0523,Mr. Jose Homem De Mello,Brittanys
+D00859,B,champion,O0524,Mr. Jose Homem De Mello,Brittanys
+D00861,B,champion,O0525,Mr. Jose Homem De Mello,Brittanys
+D00863,D,class,O0526,Mr. Jose Homem De Mello,Rhodesian Ridgebacks
+D00864,D,class,O0527,Mr. Jose Homem De Mello,Rhodesian Ridgebacks
+D00865,B,class,O0527,Mr. Jose Homem De Mello,Rhodesian Ridgebacks
+D00866,B,class,O0529,Mr. Jose Homem De Mello,Rhodesian Ridgebacks
+D00867,B,class,O0529,Mr. Jose Homem De Mello,Rhodesian Ridgebacks
+D00868,B,class,O0340,Mr. Jose Homem De Mello,Rhodesian Ridgebacks
+D00869,D,champion,O0340,Mr. Jose Homem De Mello,Rhodesian Ridgebacks
+D00870,D,champion,O0533,Mr. Jose Homem De Mello,Rhodesian Ridgebacks
+D00876,D,class,O0469,Mr. Jose Homem De Mello,Keeshonden
+D00877,D,class,O0471,Mr. Jose Homem De Mello,Keeshonden
+D00878,D,class,O0471,Mr. Jose Homem De Mello,Keeshonden
+D00881,D,class,O0537,Mr. Jose Homem De Mello,Keeshonden
+D00882,B,class,O0538,Mr. Jose Homem De Mello,Keeshonden
+D00883,B,class,O0539,Mr. Jose Homem De Mello,Keeshonden
+D00885,B,class,O0540,Mr. Jose Homem De Mello,Keeshonden
+D00886,B,class,O0541,Mr. Jose Homem De Mello,Keeshonden
+D00888,,nonregular,O0542,Mr. Jose Homem De Mello,Keeshonden
+D00890,D,champion,O0542,Mr. Jose Homem De Mello,Keeshonden
+D00892,D,champion,O0542,Mr. Jose Homem De Mello,Keeshonden
+D00897,B,champion,O0545,Mr. Jose Homem De Mello,Keeshonden
+D00862,B,champion,P001,Mr. Jose Homem De Mello,Brittanys
+D00645,B,class,P001,Mrs. Christie Martinez,Cane Corso
+D00537,D,champion,P001,Douglas A Johnson,Australian Terriers
+D00544,D,class,P001,Douglas A Johnson,Bedlington Terriers
+D00578,D,champion,P001,Douglas A Johnson,Cairn Terriers
+D00449,D,champion,P001,Mrs. Lisa Graser,Scottish Terriers
+D00437,D,champion,P001,Mrs. Lisa Graser,Skye Terriers
+D00478,B,class,P001,Mrs. Lisa Graser,Havanese
+D00147,D,champion,P001,Mrs. Jo Ann Pavey,Australian Shepherds
+D00068,B,champion,P001,Mr. Lloyd Graser Jr.,Pembroke Welsh Corgis
+D00197,B,champion,P001,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00014,D,class,P002,Mr. Lloyd Graser Jr.,Vizslas
+D00534,B,champion,P002,Douglas A Johnson,Basenjis
+D00612,B,class,P002,Douglas A Johnson,Airedale Terriers
+D00620,D,champion,P002,Douglas A Johnson,Airedale Terriers
+D00431,B,champion,P002,Mrs. Lisa Graser,Parson Russell Terriers
+D00447,B,class,P002,Mrs. Lisa Graser,Scottish Terriers
+D00424,B,champion,P002,Mrs. Lisa Graser,Staffordshire Bull Terriers
+D00286,D,class,P002,Patricia A Sosa,Poodles (Standard)
+D00106,B,class,P002-A1,Mrs. Jo Ann Pavey,Beaucerons
+D00109,B,champion,P002-A1,Mrs. Jo Ann Pavey,Beaucerons
+D00310,B,class,P002-A1,Ms. Emily Fish,Cardigan Welsh Corgis
+D00129,D,class,P002-A1,Mrs. Jo Ann Pavey,Collies (Rough)
+D00130,D,class,P002-A1,Mrs. Jo Ann Pavey,Collies (Rough)
+D00306,B,champion,P002-A1,Ms. Emily Fish,German Shepherd Dogs
+D00096,B,class,P002-A1,Mr. Lloyd Graser Jr.,Norwegian Buhunds
+D00098,B,champion,P002-A1,Mr. Lloyd Graser Jr.,Norwegian Buhunds
+D00858,D,champion,P003,Mr. Jose Homem De Mello,Brittanys
+D00362,B,champion,P003,Mr. Wood Wornall,Pointers (German Shorthaired)
+D00009,D,champion,P003,Mr. Lloyd Graser Jr.,Retrievers (Flat-Coated)
+D00410,D,champion,P003,Mr. Wood Wornall,Spaniels (Cocker) Parti
+D00411,B,champion,P003,Mr. Wood Wornall,Spaniels (Cocker) Parti
+D00074,D,champion,P003,Mr. Lloyd Graser Jr.,Spaniels (English Cocker)
+D00001,D,champion,P003,Mr. Lloyd Graser Jr.,Spinoni Italiani
+D00023,B,class,P003,Mr. Lloyd Graser Jr.,Vizslas
+D00591,D,class,P003-A1,Douglas A Johnson,Azawakhs
+D00694,D,champion,P003-A1,Mrs. Christie Martinez,Bernese Mountain Dogs
+D00640,B,champion,P003-A1,Mrs. Christie Martinez,Bullmastiffs
+D00703,D,champion,P003-A1,Mrs. Christie Martinez,Chinooks
+D00673,B,champion,P003-A1,Mrs. Christie Martinez,Newfoundlands
+D00294,D,champion,P003-A1,Patricia A Sosa,Portuguese Water Dogs
+D00251,D,champion,P003-A1,Patricia A Sosa,Rottweilers
+D00566,D,class,P003-A1,Douglas A Johnson,Cairn Terriers
+D00744,B,champion,P004,Mrs. Christie Martinez,Whippets
+D00548,D,champion,P004,Douglas A Johnson,Bedlington Terriers
+D00562,B,champion,P004,Douglas A Johnson,Border Terriers
+D00433,D,champion,P004,Mrs. Lisa Graser,Fox Terriers (Smooth)
+D00413,B,champion,P004,Mrs. Lisa Graser,Irish Terriers
+D00466,D,champion,P004,Mrs. Lisa Graser,Lakeland Terriers
+D00442,D,champion,P004,Mrs. Lisa Graser,Norwich Terriers
+D00443,D,champion,P004,Mrs. Lisa Graser,Norwich Terriers
+D00497,D,class,P004,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00513,D,champion,P004,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00480,B,class,P004-A1,Mrs. Lisa Graser,Havanese
+D00483,D,champion,P004-A1,Mrs. Lisa Graser,Havanese
+D00484,D,champion,P004-A1,Mrs. Lisa Graser,Havanese
+D00084,D,champion,P004-A1,Mr. Lloyd Graser Jr.,Pomeranians
+D00825,D,champion,P004-A1,Mr. Jose Homem De Mello,Pugs
+D00330,D,champion,P004-A1,Ms. Emily Fish,Silky Terriers
+D00830,D,class,P004-A1,Mr. Jose Homem De Mello,Yorkshire Terriers
+D00650,B,champion,P005,Mrs. Christie Martinez,Cane Corso
+D00844,D,champion,P005,Mr. Jose Homem De Mello,Great Pyrenees
+D00657,B,class,P005,Mrs. Christie Martinez,Newfoundlands
+D00663,D,champion,P005,Mrs. Christie Martinez,Newfoundlands
+D00664,D,champion,P005,Mrs. Christie Martinez,Newfoundlands
+D00246,D,class,P005,Patricia A Sosa,Rottweilers
+D00254,B,class,P005,Patricia A Sosa,Siberian Huskies
+D00624,B,champion,P005-A1,Douglas A Johnson,Airedale Terriers
+D00549,D,champion,P005-A1,Douglas A Johnson,Bedlington Terriers
+D00550,B,champion,P005-A1,Douglas A Johnson,Bedlington Terriers
+D00580,D,champion,P005-A1,Douglas A Johnson,Cairn Terriers
+D00414,B,class,P005-A1,Mrs. Lisa Graser,Kerry Blue Terriers
+D00162,D,class,P005-A1,Mrs. Jo Ann Pavey,Miniature Pinschers
+D00207,D,champion,P005-A1,Mark R Kennedy,Dalmatians
+D00030,D,champion,P006,Mr. Lloyd Graser Jr.,Setters (Irish)
+D00406,B,class,P006,Mr. Wood Wornall,Spaniels (Cocker) Parti
+D00712,D,champion,P006,Mrs. Christie Martinez,Alaskan Malamutes
+D00713,D,champion,P006,Mrs. Christie Martinez,Alaskan Malamutes
+D00646,,nonregular,P006,Mrs. Christie Martinez,Cane Corso
+D00842,B,class,P006,Mr. Jose Homem De Mello,Great Pyrenees
+D00613,B,class,P006,Douglas A Johnson,Airedale Terriers
+D00558,D,champion,P006,Douglas A Johnson,Border Terriers
+D00577,D,champion,P006,Douglas A Johnson,Cairn Terriers
+D00120,B,champion,P006,Mrs. Jo Ann Pavey,Border Collies
+D00188,B,class,P006,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00586,D,champion,P007,Douglas A Johnson,American Foxhounds
+D00542,B,champion,P007,Douglas A Johnson,Beagles (over 13 in.)
+D00602,D,champion,P007,Douglas A Johnson,Black and Tan Coonhounds
+D00154,B,class,P007,Mrs. Jo Ann Pavey,Borzois
+D00814,D,class,P007,Mr. Jose Homem De Mello,Dachshunds (Wirehaired)
+D00729,B,class,P007,Mrs. Christie Martinez,Norwegian Elkhounds
+D00872,D,champion,P007,Mr. Jose Homem De Mello,Rhodesian Ridgebacks
+D00874,B,champion,P007,Mr. Jose Homem De Mello,Rhodesian Ridgebacks
+D00741,D,champion,P007,Mrs. Christie Martinez,Whippets
+D00171,B,champion,P007,Mrs. Jo Ann Pavey,Miniature Pinschers
+D00080,D,class,P007,Mr. Lloyd Graser Jr.,Pomeranians
+D00592,B,class,P008,Douglas A Johnson,Azawakhs
+D00595,B,class,P008,Douglas A Johnson,Azawakhs
+D00538,B,champion,P008,Douglas A Johnson,Beagles (13 in. and under)
+D00601,D,champion,P008,Douglas A Johnson,Black and Tan Coonhounds
+D00722,B,champion,P008,Mrs. Christie Martinez,Pharaoh Hounds
+D00871,D,champion,P008,Mr. Jose Homem De Mello,Rhodesian Ridgebacks
+D00751,B,champion,P008,Mrs. Christie Martinez,Salukis
+D00740,D,champion,P008-A1,Mrs. Christie Martinez,Whippets
+D00493,D,class,P008-A1,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00499,B,class,P008-A1,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00172,B,champion,P008-A1,Mrs. Jo Ann Pavey,Miniature Pinschers
+D00462,B,champion,P008-A1,Mrs. Lisa Graser,Papillons
+D00585,B,class,P008-A1,Douglas A Johnson,Dutch Shepherds
+D00522,D,champion,P009,Douglas A Johnson,Basset Hounds
+D00540,D,champion,P009,Douglas A Johnson,Beagles (over 13 in.)
+D00541,B,champion,P009,Douglas A Johnson,Beagles (over 13 in.)
+D00150,D,class,P009,Mrs. Jo Ann Pavey,Borzois
+D00157,D,champion,P009,Mrs. Jo Ann Pavey,Borzois
+D00797,D,class,P009,Mr. Jose Homem De Mello,Dachshunds (Longhaired)
+D00798,D,class,P009,Mr. Jose Homem De Mello,Dachshunds (Longhaired)
+D00806,D,champion,P009,Mr. Jose Homem De Mello,Dachshunds (Longhaired)
+D00807,D,champion,P009,Mr. Jose Homem De Mello,Dachshunds (Longhaired)
+D00816,B,class,P009,Mr. Jose Homem De Mello,Dachshunds (Wirehaired)
+D00753,B,class,P009,Mrs. Christie Martinez,Greyhounds
+D00759,B,champion,P009,Mrs. Christie Martinez,Greyhounds
+D00708,B,class,P009-A1,Mrs. Christie Martinez,Irish Wolfhounds
+D00693,D,champion,P009-A1,Mrs. Christie Martinez,Bernese Mountain Dogs
+D00627,B,class,P009-A1,Mrs. Christie Martinez,Boerboels
+D00707,B,champion,P009-A1,Mrs. Christie Martinez,Giant Schnauzers
+D00265,D,champion,P009-A1,Patricia A Sosa,Leonbergers
+D00266,B,champion,P009-A1,Patricia A Sosa,Leonbergers
+D00256,D,champion,P009-A1,Patricia A Sosa,Siberian Huskies
+D00257,D,champion,P009-A1,Patricia A Sosa,Siberian Huskies
+D00228,D,champion,P009-A1,Mark R Kennedy,American Eskimo Dogs
+D00237,B,champion,P009-A1,Mark R Kennedy,Boston Terriers
+D00386,B,champion,P010,Mr. Wood Wornall,Nederlandse Kooikerhondjes
+D00379,D,champion,P010,Mr. Wood Wornall,Retrievers (Golden)
+D00383,B,champion,P010,Mr. Wood Wornall,Retrievers (Golden)
+D00390,B,class,P010,Mr. Wood Wornall,Retrievers (NSDT)
+D00052,D,champion,P010,Mr. Lloyd Graser Jr.,Setters (English)
+D00091,D,champion,P010,Mr. Lloyd Graser Jr.,Spaniels (Clumber)
+D00401,D,champion,P010,Mr. Wood Wornall,Spaniels (Cocker) ASCOB
+D00404,D,class,P010,Mr. Wood Wornall,Spaniels (Cocker) Parti
+D00085,D,champion,P010,Mr. Lloyd Graser Jr.,Spaniels (English Springer)
+D00025,D,champion,P010-A1,Mr. Lloyd Graser Jr.,Vizslas
+D00600,D,champion,P010-A1,Douglas A Johnson,Black and Tan Coonhounds
+D00159,B,champion,P010-A1,Mrs. Jo Ann Pavey,Borzois
+D00104,D,champion,P010-A1,Mrs. Jo Ann Pavey,Australian Cattle Dogs
+D00110,D,class,P010-A1,Mrs. Jo Ann Pavey,Belgian Malinois
+D00298,D,champion,P010-A1,Ms. Emily Fish,Canaan Dogs
+D00134,D,champion,P010-A1,Mrs. Jo Ann Pavey,Collies (Rough)
+D00122,D,champion,P010-A1,Mrs. Jo Ann Pavey,Collies (Smooth)
+D00336,B,class,P010-A1,Ms. Emily Fish,Finnish Lapphunds
+D00303,B,class,P010-A2,Ms. Emily Fish,German Shepherd Dogs
+D00063,D,class,P010-A2,Mr. Lloyd Graser Jr.,Pembroke Welsh Corgis
+D00067,D,champion,P010-A2,Mr. Lloyd Graser Jr.,Pembroke Welsh Corgis
+D00179,D,class,P010-A2,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00182,B,class,P010-A2,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00187,B,class,P010-A2,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00189,B,class,P010-A2,Mrs. Jo Ann Pavey,Shetland Sheepdogs
+D00388,D,champion,P011,Mr. Wood Wornall,Spaniels (American Water)
+D00728,B,champion,P011,Mrs. Christie Martinez,German Pinschers
+D00652,D,class,P011,Mrs. Christie Martinez,Newfoundlands
+D00656,D,class,P011,Mrs. Christie Martinez,Newfoundlands
+D00669,D,champion,P011,Mrs. Christie Martinez,Newfoundlands
+D00297,B,champion,P011,Patricia A Sosa,Standard Schnauzers
+D00563,D,class,P011,Douglas A Johnson,Cairn Terriers
+D00511,D,champion,P011-A1,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00514,D,champion,P011-A1,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00322,D,champion,P011-A1,Ms. Emily Fish,Chihuahuas (Long Coat)
+D00467,D,champion,P011-A1,Mrs. Lisa Graser,Maltese
+D00169,D,champion,P011-A1,Mrs. Jo Ann Pavey,Miniature Pinschers
+D00827,B,champion,P011-A1,Mr. Jose Homem De Mello,Pugs
+D00111,D,class,P011-A1,Mrs. Jo Ann Pavey,Belgian Malinois
+D00158,D,champion,P012,Mrs. Jo Ann Pavey,Borzois
+D00873,B,champion,P012,Mr. Jose Homem De Mello,Rhodesian Ridgebacks
+D00334,D,champion,P012,Ms. Emily Fish,Biewer Terriers
+D00242,D,champion,P012,Mark R Kennedy,Bichons Frises
+D00244,B,champion,P012,Mark R Kennedy,Bichons Frises
+D00223,D,champion,P012,Mark R Kennedy,Bulldogs
+D00226,D,champion,P012,Mark R Kennedy,Bulldogs
+D00770,B,class,P012-A1,Mr. Jose Homem De Mello,French Bulldogs
+D00771,B,class,P012-A1,Mr. Jose Homem De Mello,French Bulldogs
+D00772,B,class,P012-A1,Mr. Jose Homem De Mello,French Bulldogs
+D00879,D,class,P012-A1,Mr. Jose Homem De Mello,Keeshonden
+D00893,B,champion,P012-A1,Mr. Jose Homem De Mello,Keeshonden
+D00269,D,champion,P012-A1,Patricia A Sosa,Xoloitzcuintli
+D00810,D,champion,P013,Mr. Jose Homem De Mello,Dachshunds (Longhaired)
+D00504,B,class,P013,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00512,D,champion,P013,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00476,B,champion,P013,Mrs. Lisa Graser,Chinese Crested
+D00477,D,class,P013,Mrs. Lisa Graser,Havanese
+D00486,D,champion,P013,Mrs. Lisa Graser,Havanese
+D00099,B,class,P013,Mrs. Jo Ann Pavey,Australian Cattle Dogs
+D00100,D,champion,P013,Mrs. Jo Ann Pavey,Australian Cattle Dogs
+D00102,D,champion,P013,Mrs. Jo Ann Pavey,Australian Cattle Dogs
+D00113,B,champion,P013,Mrs. Jo Ann Pavey,Belgian Malinois
+D00118,B,champion,P013,Mrs. Jo Ann Pavey,Berger Picards
+D00317,B,class,P013,Ms. Emily Fish,Miniature American Shepherds
+D00056,B,champion,P014,Mr. Lloyd Graser Jr.,Setters (English)
+D00735,B,champion,P014,Mrs. Christie Martinez,Cirnechi dell’Etna
+D00805,D,champion,P014,Mr. Jose Homem De Mello,Dachshunds (Longhaired)
+D00719,D,champion,P014,Mrs. Christie Martinez,Pharaoh Hounds
+D00743,D,champion,P014,Mrs. Christie Martinez,Whippets
+D00746,B,champion,P014,Mrs. Christie Martinez,Whippets
+D00717,B,champion,P014,Mrs. Christie Martinez,Alaskan Malamutes
+D00845,D,champion,P014,Mr. Jose Homem De Mello,Great Pyrenees
+D00687,D,champion,P014-A1,Mrs. Christie Martinez,Greater Swiss Mountain Dogs
+D00671,B,champion,P014-A1,Mrs. Christie Martinez,Newfoundlands
+D00674,B,champion,P014-A1,Mrs. Christie Martinez,Newfoundlands
+D00422,D,champion,P014-A1,Mrs. Lisa Graser,Staffordshire Bull Terriers
+D00323,B,champion,P014-A1,Ms. Emily Fish,Chihuahuas (Long Coat)
+D00277,B,class,P014-A1,Patricia A Sosa,Shiba Inu
+D00059,B,class,P014-A1,Mr. Lloyd Graser Jr.,Old English Sheepdogs
+D00341,B,champion,P015,Mr. Wood Wornall,Bracchi Italiani
+D00849,D,class,P015,Mr. Jose Homem De Mello,Brittanys
+D00358,D,champion,P015,Mr. Wood Wornall,Pointers (German Shorthaired)
+D00360,D,champion,P015,Mr. Wood Wornall,Pointers (German Shorthaired)
+D00347,B,champion,P015,Mr. Wood Wornall,Retrievers (Chesapeake Bay)
+D00033,D,champion,P015,Mr. Lloyd Graser Jr.,Setters (Irish)
+D00069,D,class,P015,Mr. Lloyd Graser Jr.,Spaniels (English Cocker)
+D00075,D,champion,P015,Mr. Lloyd Graser Jr.,Spaniels (English Cocker)
+D00834,B,champion,P015,Mr. Jose Homem De Mello,Yorkshire Terriers
+D00243,B,champion,P015-A1,Mark R Kennedy,Bichons Frises
+D00233,B,class,P015-A1,Mark R Kennedy,Boston Terriers
+D00239,B,champion,P015-A1,Mark R Kennedy,Boston Terriers
+D00220,B,class,P015-A1,Mark R Kennedy,Bulldogs
+D00221,B,class,P015-A1,Mark R Kennedy,Bulldogs
+D00764,D,class,P015-A1,Mr. Jose Homem De Mello,French Bulldogs
+D00777,B,class,P015-A1,Mr. Jose Homem De Mello,French Bulldogs
+D00786,D,champion,P015-A1,Mr. Jose Homem De Mello,French Bulldogs
+D00875,D,class,P015-A1,Mr. Jose Homem De Mello,Keeshonden
+D00889,D,champion,P015-A1,Mr. Jose Homem De Mello,Keeshonden
+D00896,B,champion,P015-A1,Mr. Jose Homem De Mello,Keeshonden
+D00837,B,champion,P015-A2,Mr. Jose Homem De Mello,Lhasa Apsos
+D00268,D,champion,P015-A2,Patricia A Sosa,Schipperkes
+D00279,D,champion,P015-A2,Patricia A Sosa,Shiba Inu
+D00280,D,champion,P015-A2,Patricia A Sosa,Shiba Inu
+D00281,D,champion,P015-A2,Patricia A Sosa,Shiba Inu
+D00270,D,champion,P015-A2,Patricia A Sosa,Xoloitzcuintli
+D00860,B,champion,P016,Mr. Jose Homem De Mello,Brittanys
+D00393,D,champion,P016,Mr. Wood Wornall,Lagotto Romagnolo
+D00003,B,champion,P016,Mr. Lloyd Graser Jr.,Pointers
+D00381,B,champion,P016,Mr. Wood Wornall,Retrievers (Golden)
+D00055,B,champion,P016,Mr. Lloyd Graser Jr.,Setters (English)
+D00035,B,champion,P016,Mr. Lloyd Graser Jr.,Setters (Irish)
+D00036,B,champion,P016,Mr. Lloyd Graser Jr.,Setters (Irish)
+D00399,B,class,P016,Mr. Wood Wornall,Spaniels (Cocker) ASCOB
+D00088,D,class,P016,Mr. Lloyd Graser Jr.,Spaniels (Welsh Springer)
+D00702,B,champion,P016,Mrs. Christie Martinez,Doberman Pinschers
+D00444,B,champion,P016,Mrs. Lisa Graser,Norwich Terriers
+D00492,D,class,P016,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00241,D,champion,P016-A1,Mark R Kennedy,Bichons Frises
+D00231,B,class,P016-A1,Mark R Kennedy,Boston Terriers
+D00225,D,champion,P016-A1,Mark R Kennedy,Bulldogs
+D00227,B,champion,P016-A1,Mark R Kennedy,Bulldogs
+D00202,B,class,P016-A1,Mark R Kennedy,Dalmatians
+D00205,D,champion,P016-A1,Mark R Kennedy,Dalmatians
+D00766,B,class,P016-A1,Mr. Jose Homem De Mello,French Bulldogs
+D00784,D,champion,P016-A1,Mr. Jose Homem De Mello,French Bulldogs
+D00887,B,class,P016-A1,Mr. Jose Homem De Mello,Keeshonden
+D00894,B,champion,P016-A1,Mr. Jose Homem De Mello,Keeshonden
+D00293,B,champion,P016-A1,Patricia A Sosa,Poodles (Standard)
+D00141,D,class,P016-A1,Mrs. Jo Ann Pavey,Australian Shepherds
+D00709,B,class,P017,Mrs. Christie Martinez,Alaskan Malamutes
+D00632,B,class,P017,Mrs. Christie Martinez,Bullmastiffs
+D00647,D,champion,P017,Mrs. Christie Martinez,Cane Corso
+D00263,B,class,P017,Patricia A Sosa,Leonbergers
+D00285,D,champion,P017,Patricia A Sosa,Samoyeds
+D00253,B,class,P017,Patricia A Sosa,Siberian Huskies
+D00619,D,champion,P017,Douglas A Johnson,Airedale Terriers
+D00560,D,champion,P017,Douglas A Johnson,Border Terriers
+D00579,D,champion,P017,Douglas A Johnson,Cairn Terriers
+D00762,D,class,P017,Mr. Jose Homem De Mello,French Bulldogs
+D00354,B,class,P018,Mr. Wood Wornall,Pointers (German Shorthaired)
+D00363,B,champion,P018,Mr. Wood Wornall,Pointers (German Shorthaired)
+D00010,D,champion,P018,Mr. Lloyd Graser Jr.,Retrievers (Flat-Coated)
+D00011,D,champion,P018,Mr. Lloyd Graser Jr.,Retrievers (Flat-Coated)
+D00012,B,champion,P018,Mr. Lloyd Graser Jr.,Retrievers (Flat-Coated)
+D00382,B,champion,P018,Mr. Wood Wornall,Retrievers (Golden)
+D00049,D,champion,P018,Mr. Lloyd Graser Jr.,Setters (English)
+D00053,D,champion,P018,Mr. Lloyd Graser Jr.,Setters (English)
+D00026,D,class,P018,Mr. Lloyd Graser Jr.,Setters (Irish)
+D00034,B,champion,P018,Mr. Lloyd Graser Jr.,Setters (Irish)
+D00402,B,champion,P018,Mr. Wood Wornall,Spaniels (Cocker) ASCOB
+D00077,B,champion,P018-A1,Mr. Lloyd Graser Jr.,Spaniels (English Cocker)
+D00007,B,champion,P018-A1,Mr. Lloyd Graser Jr.,Weimaraners
+D00808,D,champion,P018-A1,Mr. Jose Homem De Mello,Dachshunds (Longhaired)
+D00648,D,champion,P018-A1,Mrs. Christie Martinez,Cane Corso
+D00649,B,champion,P018-A1,Mrs. Christie Martinez,Cane Corso
+D00496,D,class,P018-A1,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00469,D,class,P018-A1,Mrs. Lisa Graser,Chinese Crested
+D00473,B,class,P018-A1,Mrs. Lisa Graser,Chinese Crested
+D00275,B,class,P018-A1,Patricia A Sosa,Shiba Inu
+D00318,D,champion,P018-A1,Ms. Emily Fish,Miniature American Shepherds
+D00524,D,class,P019,Douglas A Johnson,Basenjis
+D00701,B,champion,P019,Mrs. Christie Martinez,Doberman Pinschers
+D00840,D,class,P019,Mr. Jose Homem De Mello,Great Pyrenees
+D00261,B,class,P019,Patricia A Sosa,Leonbergers
+D00675,B,champion,P019,Mrs. Christie Martinez,Newfoundlands
+D00255,B,class,P019,Patricia A Sosa,Siberian Huskies
+D00564,D,class,P019,Douglas A Johnson,Cairn Terriers
+D00576,B,class,P019,Douglas A Johnson,Cairn Terriers
+D00582,B,champion,P019,Douglas A Johnson,Cairn Terriers
+D00464,D,champion,P019,Mrs. Lisa Graser,Fox Terriers (Wire)
+D00435,B,champion,P019,Mrs. Lisa Graser,Russell Terriers
+D00436,B,champion,P019,Mrs. Lisa Graser,Russell Terriers
+D00813,D,class,P020,Mr. Jose Homem De Mello,Dachshunds (Wirehaired)
+D00695,B,champion,P020,Mrs. Christie Martinez,Bernese Mountain Dogs
+D00655,D,class,P020,Mrs. Christie Martinez,Newfoundlands
+D00662,D,champion,P020,Mrs. Christie Martinez,Newfoundlands
+D00672,B,champion,P020,Mrs. Christie Martinez,Newfoundlands
+D00491,D,class,P020,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00500,B,class,P020,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00517,B,champion,P020,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00321,D,class,P020-A1,Ms. Emily Fish,Chihuahuas (Long Coat)
+D00324,B,champion,P020-A1,Ms. Emily Fish,Chihuahuas (Long Coat)
+D00326,D,class,P020-A1,Ms. Emily Fish,Japanese Chin
+D00170,D,champion,P020-A1,Mrs. Jo Ann Pavey,Miniature Pinschers
+D00174,B,champion,P020-A1,Mrs. Jo Ann Pavey,Miniature Pinschers
+D00459,D,champion,P020-A1,Mrs. Lisa Graser,Papillons
+D00828,B,champion,P020-A1,Mr. Jose Homem De Mello,Pugs
+D00126,D,champion,P020-A1,Mrs. Jo Ann Pavey,Bouviers des Flandres
+D00375,B,class,P021,Mr. Wood Wornall,Retrievers (Golden)
+D00377,D,champion,P021,Mr. Wood Wornall,Retrievers (Golden)
+D00057,B,champion,P021,Mr. Lloyd Graser Jr.,Setters (English)
+D00588,B,class,P021,Douglas A Johnson,Afghan Hounds
+D00589,D,champion,P021,Douglas A Johnson,Afghan Hounds
+D00535,B,champion,P021,Douglas A Johnson,Basenjis
+D00802,B,class,P021,Mr. Jose Homem De Mello,Dachshunds (Longhaired)
+D00755,D,champion,P021,Mrs. Christie Martinez,Greyhounds
+D00756,D,champion,P021,Mrs. Christie Martinez,Greyhounds
+D00730,D,champion,P021-A1,Mrs. Christie Martinez,Norwegian Elkhounds
+D00724,B,champion,P021-A1,Mrs. Christie Martinez,Pharaoh Hounds
+D00742,D,champion,P021-A1,Mrs. Christie Martinez,Whippets
+D00745,B,champion,P021-A1,Mrs. Christie Martinez,Whippets
+D00235,D,champion,P021-A1,Mark R Kennedy,Boston Terriers
+D00236,D,champion,P021-A1,Mark R Kennedy,Boston Terriers
+D00206,D,champion,P021-A1,Mark R Kennedy,Dalmatians
+D00768,B,class,P021-A1,Mr. Jose Homem De Mello,French Bulldogs
+D00780,D,champion,P021-A1,Mr. Jose Homem De Mello,French Bulldogs
+D00781,D,champion,P021-A1,Mr. Jose Homem De Mello,French Bulldogs
+D00783,D,champion,P021-A1,Mr. Jose Homem De Mello,French Bulldogs
+D00880,D,class,P021-A2,Mr. Jose Homem De Mello,Keeshonden
+D00884,B,class,P021-A2,Mr. Jose Homem De Mello,Keeshonden
+D00891,D,champion,P021-A2,Mr. Jose Homem De Mello,Keeshonden
+D00895,B,champion,P021-A2,Mr. Jose Homem De Mello,Keeshonden
+D00311,D,champion,P021-A2,Ms. Emily Fish,Cardigan Welsh Corgis
+D00705,D,champion,P022,Mrs. Christie Martinez,Akitas
+D00609,D,class,P022,Douglas A Johnson,Airedale Terriers
+D00584,B,champion,P022,Douglas A Johnson,Cairn Terriers
+D00415,D,champion,P022,Mrs. Lisa Graser,Kerry Blue Terriers
+D00448,D,champion,P022,Mrs. Lisa Graser,Scottish Terriers
+D00450,D,champion,P022,Mrs. Lisa Graser,Scottish Terriers
+D00502,B,class,P022,Mrs. Lisa Graser,Cavalier King Charles Spaniels
+D00455,D,class,P022,Mrs. Lisa Graser,Papillons

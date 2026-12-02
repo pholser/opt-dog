@@ -1,0 +1,136 @@
+ring,judge,block_start,position,event,breed,group
+1,Nancy S Amburgey,08:30,0,Chinese Crested,Chinese Crested,Toy
+1,Nancy S Amburgey,08:30,1,Havanese,Havanese,Toy
+1,Nancy S Amburgey,08:30,2,Japanese Chin,Japanese Chin,Toy
+1,Nancy S Amburgey,08:30,3,Manchester Terriers (Toy),Manchester Terrier (Toy),Toy
+1,Nancy S Amburgey,09:35,0,Papillons,Papillon,Toy
+1,Nancy S Amburgey,09:35,1,Pekingese,Pekingese,Toy
+1,Nancy S Amburgey,09:35,2,Pugs,Pug,Toy
+1,Nancy S Amburgey,10:35,0,Russian Tsvetnaya Bolonkas,Russian Tsvetnaya Bolonka,Toy
+1,Nancy S Amburgey,10:35,1,Shih Tzu,Shih Tzu,Toy
+1,Nancy S Amburgey,10:35,2,Silky Terriers,Silky Terrier,Toy
+1,Nancy S Amburgey,10:35,3,Yorkshire Terriers,Yorkshire Terrier,Toy
+1,Nancy S Amburgey,10:35,4,American Eskimo Dogs,American Eskimo Dog,Non-Sporting
+1,Nancy S Amburgey,10:35,5,Chinese Shar-Pei,Chinese Shar-Pei,Non-Sporting
+1,Nancy S Amburgey,10:35,6,Chow Chows,Chow Chow,Non-Sporting
+1,Nancy S Amburgey,10:35,7,Dalmatians,Dalmatian,Non-Sporting
+2,Mr. Sidney L Marx,08:30,0,Bull Terriers (Colored),Bull Terrier (Colored),Terrier
+2,Mr. Sidney L Marx,08:30,1,Miniature Bull Terriers,Miniature Bull Terrier,Terrier
+2,Mr. Sidney L Marx,08:30,2,Soft Coated Wheaten Terriers,Soft Coated Wheaten Terrier,Terrier
+2,Mr. Sidney L Marx,08:30,3,American Hairless Terriers,American Hairless Terrier,Terrier
+2,Mr. Sidney L Marx,08:30,4,Bedlington Terriers,Bedlington Terrier,Terrier
+2,Mr. Sidney L Marx,08:30,5,Border Terriers,Border Terrier,Terrier
+2,Mr. Sidney L Marx,09:35,0,Rat Terriers,Rat Terrier,Terrier
+2,Mr. Sidney L Marx,09:35,1,Russell Terriers,Russell Terrier,Terrier
+2,Mr. Sidney L Marx,09:35,2,Scottish Terriers,Scottish Terrier,Terrier
+2,Mr. Sidney L Marx,09:35,3,Skye Terriers,Skye Terrier,Terrier
+2,Mr. Sidney L Marx,09:35,4,West Highland White Terriers,West Highland White Terrier,Terrier
+2,Mrs. Jean Pero,10:40,0,Chihuahuas (Long Coat),Chihuahua (Long Coat),Toy
+2,Mrs. Jean Pero,10:40,1,Chihuahuas (Smooth Coat),Chihuahua (Smooth Coat),Toy
+2,Mrs. Jean Pero,10:40,2,Rottweilers,Rottweiler,Working
+3,Mr. Rick Gschwender,09:10,0,Manchester Terriers (Standard),Manchester Terrier (Standard),Terrier
+3,Mr. Rick Gschwender,09:10,1,Affenpinschers,Affenpinscher,Toy
+3,Mr. Rick Gschwender,09:10,2,Biewer Terriers,Biewer Terrier,Toy
+3,Mr. Rick Gschwender,09:10,3,Brussels Griffons,Brussels Griffon,Toy
+3,Mr. Rick Gschwender,09:50,0,Cavalier King Chas Span,Cavalier King Charles Spaniel,Toy
+3,Mr. Rick Gschwender,11:25,0,Pomeranians,Pomeranian,Toy
+3,Mr. Rick Gschwender,11:25,1,Boston Terriers,Boston Terrier,Non-Sporting
+3,Mr. Rick Gschwender,12:05,0,French Bulldogs,French Bulldog,Non-Sporting
+3,Mr. Rick Gschwender,13:05,0,Schipperkes,Schipperke,Non-Sporting
+3,Mr. Rick Gschwender,13:05,1,Tibetan Spaniels,Tibetan Spaniel,Non-Sporting
+3,Mr. Rick Gschwender,13:05,2,Xoloitzcuintli,Xoloitzcuintli,Non-Sporting
+3,Mr. Rick Gschwender,13:45,0,Bulldogs,Bulldog,Non-Sporting
+3,Mr. Rick Gschwender,13:45,1,Keeshonden,Keeshond,Non-Sporting
+3,Mr. Rick Gschwender,13:45,2,Samoyeds,Samoyed,Working
+4,Mrs. Donna J Buxton,08:40,0,Spanish Water Dogs,Spanish Water Dog,Herding
+4,Mrs. Donna J Buxton,08:40,1,Cardigan Welsh Corgis,Cardigan Welsh Corgi,Herding
+4,Mrs. Donna J Buxton,08:40,2,Pembroke Welsh Corgis,Pembroke Welsh Corgi,Herding
+4,Mrs. Donna J Buxton,09:10,0,Shetland Sheepdogs,Shetland Sheepdog,Herding
+4,Mrs. Donna J Buxton,10:35,0,Swedish Vallhunds,Swedish Vallhund,Herding
+4,Mrs. Donna J Buxton,10:35,1,Australian Cattle Dogs,Australian Cattle Dog,Herding
+4,Mrs. Donna J Buxton,10:35,2,Australian Shepherds,Australian Shepherd,Herding
+4,Mrs. Donna J Buxton,10:35,3,Bearded Collies,Bearded Collie,Herding
+4,Mrs. Donna J Buxton,10:35,4,Beaucerons,Beauceron,Herding
+4,Mrs. Donna J Buxton,11:15,0,Belgian Sheepdogs,Belgian Sheepdog,Herding
+4,Mrs. Donna J Buxton,11:15,1,Belgian Tervuren,Belgian Tervuren,Herding
+4,Mrs. Donna J Buxton,11:15,2,Berger Picards,Berger Picard,Herding
+4,Mrs. Donna J Buxton,11:15,3,Border Collies,Border Collie,Herding
+4,Mrs. Donna J Buxton,12:25,0,Bouviers des Flandres,Bouvier des Flandres,Herding
+4,Mrs. Donna J Buxton,12:25,1,Briards,Briard,Herding
+4,Mrs. Donna J Buxton,12:25,2,Norwegian Buhunds,Norwegian Buhund,Herding
+4,Mrs. Donna J Buxton,12:25,3,Old English Sheepdogs,Old English Sheepdog,Herding
+5,Mr. Kenneth A Buxton,08:30,0,Weimaraners,Weimaraner,Sporting
+5,Mr. Kenneth A Buxton,08:30,1,Akitas,Akita,Working
+5,Mr. Kenneth A Buxton,08:30,2,Alaskan Malamutes,Alaskan Malamute,Working
+5,Mr. Kenneth A Buxton,08:30,3,Bullmastiffs,Bullmastiff,Working
+5,Mr. Kenneth A Buxton,09:35,0,Cane Corso,Cane Corso,Working
+5,Mr. Kenneth A Buxton,09:35,1,Doberman Pinschers,Doberman Pinscher,Working
+5,Mrs. Chris A Levy,10:45,0,Mudik,Mudi,Herding
+5,Mrs. Chris A Levy,10:45,1,Poodles (Standard),Poodle (Standard),Non-Sporting
+5,Mrs. Chris A Levy,10:45,2,Poodles (Miniature),Poodle (Miniature),Non-Sporting
+5,Mrs. Chris A Levy,10:45,3,Shiba Inu,Shiba Inu,Non-Sporting
+5,Mrs. Chris A Levy,10:45,4,Poodles (Toy),Poodle (Toy),Toy
+5,Mr. Kenneth A Buxton,11:50,0,German Pinschers,German Pinscher,Working
+5,Mr. Kenneth A Buxton,11:50,1,Great Danes,Great Dane,Working
+5,Mr. Kenneth A Buxton,11:50,2,Mastiffs,Mastiff,Working
+5,Mr. Kenneth A Buxton,12:40,0,Newfoundlands,Newfoundland,Working
+5,Mr. Kenneth A Buxton,12:40,1,Collies (Rough),Collie (Rough),Herding
+5,Mr. Kenneth A Buxton,13:45,0,Collies (Smooth),Collie (Smooth),Herding
+5,Mr. Kenneth A Buxton,13:45,1,German Shepherd Dogs,German Shepherd Dog,Herding
+5,Mr. Kenneth A Buxton,13:45,2,Icelandic Sheepdogs,Icelandic Sheepdog,Herding
+5,Mr. Kenneth A Buxton,14:40,0,Miniature American Shepherds,Miniature American Shepherd,Herding
+6,Mrs. Debra Long Gschwender,09:00,0,Miniature Schnauzers,Miniature Schnauzer,Terrier
+6,Mrs. Debra Long Gschwender,09:00,1,Norwich Terriers,Norwich Terrier,Terrier
+6,Mrs. Debra Long Gschwender,09:00,2,Fox Terriers (Smooth),Smooth Fox Terrier,Terrier
+6,Mrs. Debra Long Gschwender,09:00,3,Fox Terriers (Wire),Wire Fox Terrier,Terrier
+6,Mrs. Debra Long Gschwender,09:00,4,Irish Terriers,Irish Terrier,Terrier
+6,Mrs. Debra Long Gschwender,09:00,5,Bernese Mountain Dogs,Bernese Mountain Dog,Working
+6,Mrs. Debra Long Gschwender,09:00,6,Black Russian Terriers,Black Russian Terrier,Working
+6,Mrs. Debra Long Gschwender,09:45,0,Boxers,Boxer,Working
+6,Mrs. Debra Long Gschwender,09:45,1,Great Pyrenees,Great Pyrenees,Working
+6,Mrs. Debra Long Gschwender,09:45,2,Greater Swiss Mountain Dogs,Greater Swiss Mountain Dog,Working
+6,Mrs. Debra Long Gschwender,10:35,0,Leonbergers,Leonberger,Working
+6,Mrs. Debra Long Gschwender,10:35,1,Siberian Huskies,Siberian Husky,Working
+6,Mrs. Debra Long Gschwender,11:35,0,Retrievers (Labrador),Labrador Retriever,Sporting
+7,Jan K Schreiber,08:55,0,Brittanys,Brittany,Sporting
+7,Jan K Schreiber,08:55,1,Pointers (German Shorthaired),German Shorthaired Pointer,Sporting
+7,Jan K Schreiber,08:55,2,Vizslas,Vizsla,Sporting
+7,Jan K Schreiber,09:45,0,Wirehaired Pointing Griffons,Wirehaired Pointing Griffon,Sporting
+7,Jan K Schreiber,09:45,1,Spaniels (Clumber),Clumber Spaniel,Sporting
+7,Jan K Schreiber,09:45,2,Basset Hounds,Basset Hound,Hound
+7,Jan K Schreiber,09:45,3,Cirnechi dell’Etna,Cirneco dell'Etna,Hound
+7,Jan K Schreiber,09:45,4,Afghan Hounds,Afghan Hound,Hound
+7,Jan K Schreiber,09:45,5,American Foxhounds,American Foxhound,Hound
+7,Jan K Schreiber,09:45,6,Basset Fauve de Bretagnes,Basset Fauve de Bretagne,Hound
+7,Jan K Schreiber,09:45,7,Black and Tan Coonhounds,Black and Tan Coonhound,Hound
+7,Jan K Schreiber,09:45,8,Borzois,Borzoi,Hound
+7,Jan K Schreiber,09:45,9,Greyhounds,Greyhound,Hound
+7,Jan K Schreiber,09:45,10,Harriers,Harrier,Hound
+7,Jan K Schreiber,09:45,11,Otterhounds,Otterhound,Hound
+7,Jan K Schreiber,10:45,0,Pharaoh Hounds,Pharaoh Hound,Hound
+7,Jan K Schreiber,10:45,1,Redbone Coonhounds,Redbone Coonhound,Hound
+7,Jan K Schreiber,10:45,2,Rhodesian Ridgebacks,Rhodesian Ridgeback,Hound
+7,Jan K Schreiber,10:45,3,Whippets,Whippet,Hound
+7,Jan K Schreiber,11:30,0,Beagles (13 in. and under),Beagle (13 Inch),Hound
+7,Jan K Schreiber,11:30,1,Beagles (over 13 in.),Beagle (15 Inch),Hound
+7,Jan K Schreiber,12:30,0,Dachshunds (Longhaired),Dachshund (Longhaired),Hound
+7,Jan K Schreiber,12:30,1,Dachshunds (Smooth),Dachshund (Smooth),Hound
+7,Jan K Schreiber,12:30,2,Dachshunds (Wirehaired),Dachshund (Wirehaired),Hound
+7,Jan K Schreiber,12:30,3,Petits Bassets Griffons Vendeens,Petit Basset Griffon Vendeen,Hound
+8,Ms. Annella Cooper,08:30,0,Spaniels (Cocker) ASCOB,Cocker Spaniel (ASCOB),Sporting
+8,Ms. Annella Cooper,08:30,1,Spaniels (Cocker) Black,Cocker Spaniel (Black),Sporting
+8,Ms. Annella Cooper,08:30,2,Spaniels (English Cocker),English Cocker Spaniel,Sporting
+8,Ms. Annella Cooper,08:30,3,Spaniels (American Water),American Water Spaniel,Sporting
+8,Ms. Annella Cooper,09:15,0,Bracchi Italiani,Bracco Italiano,Sporting
+8,Ms. Annella Cooper,09:15,1,Retrievers (Chesapeake Bay),Chesapeake Bay Retriever,Sporting
+8,Ms. Annella Cooper,09:15,2,Setters (English),English Setter,Sporting
+8,Ms. Annella Cooper,09:15,3,Spaniels (Field),Field Spaniel,Sporting
+8,Ms. Annella Cooper,09:15,4,Retrievers (Flat-Coated),Flat-Coated Retriever,Sporting
+8,Ms. Annella Cooper,09:15,5,Pointers (German Wirehaired),German Wirehaired Pointer,Sporting
+8,Ms. Annella Cooper,10:05,0,Retrievers (Golden),Golden Retriever,Sporting
+8,Ms. Annella Cooper,11:40,0,Setters (Irish),Irish Setter,Sporting
+8,Ms. Annella Cooper,11:40,1,Retrievers (NSDT),Nova Scotia Duck Tolling Retriever,Sporting
+8,Ms. Annella Cooper,11:40,2,Pointers,Pointer,Sporting
+8,Ms. Annella Cooper,11:40,3,Spaniels (Welsh Springer),Welsh Springer Spaniel,Sporting
+8,Ms. Annella Cooper,11:40,4,Spaniels (English Springer),English Springer Spaniel,Sporting
+8,Ms. Annella Cooper,11:40,5,Spaniels (Sussex),Sussex Spaniel,Sporting

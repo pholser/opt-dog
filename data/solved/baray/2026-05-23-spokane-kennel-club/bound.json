@@ -1,0 +1,8 @@
+{
+ "value": 1000.8,
+ "relaxation": 1000.8,
+ "combinatorial": 997.2,
+ "relaxed_finish": 1000.8,
+ "status": "OPTIMAL",
+ "seconds": 1.7003028309845831
+}

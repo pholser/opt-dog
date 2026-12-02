@@ -1,5 +1,5 @@
 name,group,examination,variety_of,min_ring,aliases
-American Water Spaniel,Sporting,ground_or_ramp,,,
+American Water Spaniel,Sporting,ground_or_ramp,,,Spaniel (American Water)
 Barbet,Sporting,ground,,,
 Boykin Spaniel,Sporting,ground_or_ramp,,,Spaniel (Boykin)
 Bracco Italiano,Sporting,ground,,,Bracchi Italiani
@@ -8,7 +8,7 @@ Chesapeake Bay Retriever,Sporting,ground,,,Retriever (Chesapeake Bay)
 Clumber Spaniel,Sporting,ramp,,,Spaniel (Clumber)
 Cocker Spaniel (Black),Sporting,table,Cocker Spaniel,,Spaniel (Cocker) Black
 Cocker Spaniel (ASCOB),Sporting,table,Cocker Spaniel,,Spaniel (Cocker) A.S.C.O.B.
-Cocker Spaniel (Parti-Color),Sporting,table,Cocker Spaniel,,Spaniel (Cocker) Parti-Color
+Cocker Spaniel (Parti-Color),Sporting,table,Cocker Spaniel,,Spaniel (Cocker) Parti-Color|Spaniel (Cocker) Parti
 Curly-Coated Retriever,Sporting,ground,,,Retriever (Curly-Coated)
 Drentsche Patrijshond,,ground,,,
 English Cocker Spaniel,Sporting,table,,,Spaniel (English Cocker)
@@ -16,7 +16,7 @@ English Setter,Sporting,ground,,,Setter (English)
 English Springer Spaniel,Sporting,ramp,,,Spaniel (English Springer)
 Field Spaniel,Sporting,ground_or_ramp,,,Spaniel (Field)
 Flat-Coated Retriever,Sporting,ground,,,Retriever (Flat-Coated)
-German Shorthaired Pointer,Sporting,ground,,,Pointer (German Shorthaired)
+German Shorthaired Pointer,Sporting,ground,,,Pointer (German Shorthaired)|Pointer (Ger Shorthaired)
 German Wirehaired Pointer,Sporting,ground,,,Pointer (German Wirehaired)
 Golden Retriever,Sporting,ground,,,Retriever (Golden)
 Gordon Setter,Sporting,ground,,,Setter (Gordon)
@@ -26,7 +26,7 @@ Irish Water Spaniel,Sporting,ground,,,Spaniel (Irish Water)
 Labrador Retriever,Sporting,ground,,,Retriever (Labrador)
 Lagotto Romagnolo,Sporting,ramp,,,Lagotti Romagnoli
 Nederlandse Kooikerhondje,Sporting,table,,,
-Nova Scotia Duck Tolling Retriever,Sporting,ground_or_ramp,,,Retriever (Nova Scotia Duck Tolling)|Retriever (Nova Scotia Duck Toll)|Retriever (Nova Scotia Duck)|Ret (Nova Scotia Duck Tolling)|Retriever (NS Duck Tolling)|Retriever (Nova Scotia Duck T)
+Nova Scotia Duck Tolling Retriever,Sporting,ground_or_ramp,,,Retriever (Nova Scotia Duck Tolling)|Retriever (Nova Scotia Duck Toll)|Retriever (Nova Scotia Duck)|Ret (Nova Scotia Duck Tolling)|Retriever (NS Duck Tolling)|Retriever (Nova Scotia Duck T)|Retriever (NSDT)
 Pointer,Sporting,ground,,,
 Spinone Italiano,Sporting,ground,,,Spinoni Italiani
 Sussex Spaniel,Sporting,ramp,,,Spaniel (Sussex)
@@ -118,7 +118,7 @@ Glen of Imaal Terrier,Terrier,table,,,
 Irish Terrier,Terrier,ground_or_ramp,,,
 Kerry Blue Terrier,Terrier,ramp,,,
 Lakeland Terrier,Terrier,table,,,
-Manchester Terrier (Standard),Terrier,table,Manchester Terrier,,
+Manchester Terrier (Standard),Terrier,table,Manchester Terrier,,Manchester Terrier (Std)
 Miniature Bull Terrier,Terrier,any,,,
 Miniature Schnauzer,Terrier,table,,,
 Norfolk Terrier,Terrier,table,,,
@@ -131,7 +131,7 @@ Sealyham Terrier,Terrier,table,,,
 Skye Terrier,Terrier,table,,,
 Smooth Fox Terrier,Terrier,table,,,Fox Terrier (Smooth)
 Soft Coated Wheaten Terrier,Terrier,ramp,,,Soft Coated Wheaton Terrier
-Staffordshire Bull Terrier,Terrier,ground_or_ramp,,,
+Staffordshire Bull Terrier,Terrier,ground_or_ramp,,,Staffordshire Bull Terr
 Teddy Roosevelt Terrier,Terrier,table,,,
 Welsh Terrier,Terrier,table,,,
 West Highland White Terrier,Terrier,table,,,
@@ -139,11 +139,11 @@ Wire Fox Terrier,Terrier,table,,,Fox Terrier (Wire)
 Affenpinscher,Toy,table,,,
 Biewer Terrier,Toy,table,,,
 Brussels Griffon,Toy,table,,,
-Cavalier King Charles Spaniel,Toy,table,,,
+Cavalier King Charles Spaniel,Toy,table,,,Cavalier King Charles Span|Cavalier King Chas Span
 Chihuahua (Long Coat),Toy,table,Chihuahua,,
 Chihuahua (Smooth Coat),Toy,table,Chihuahua,,
 Chinese Crested,Toy,table,,,
-English Toy Spaniel (B&PC),Toy,table,English Toy Spaniel,,English Toy Spaniel (B & PC)
+English Toy Spaniel (B&PC),Toy,table,English Toy Spaniel,,"English Toy Spaniel (B & PC)|English Toy Spaniel (BL&PC)|English Toy Spaniel, BL&PC"
 English Toy Spaniel (KC&R),Toy,table,English Toy Spaniel,,English Toy Spaniel (KC & R)
 Havanese,Toy,table,,,
 Italian Greyhound,Toy,table,,,

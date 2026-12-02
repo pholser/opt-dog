@@ -1,0 +1,144 @@
+ring,judge,block_start,position,event,breed,group
+3,Mr. Jose Homem De Mello,08:00,0,Portuguese Podengo Pequenos,Portuguese Podengo Pequeno,Hound
+3,Mr. Jose Homem De Mello,08:00,1,Swedish Vallhunds,Swedish Vallhund,Herding
+3,Mr. Jose Homem De Mello,08:00,2,Australian Terriers,Australian Terrier,Terrier
+3,Mr. Jose Homem De Mello,08:00,3,Bedlington Terriers,Bedlington Terrier,Terrier
+3,Mr. Jose Homem De Mello,08:00,4,Border Terriers,Border Terrier,Terrier
+3,Mr. Jose Homem De Mello,08:00,5,American Staffordshire Terriers,American Staffordshire Terrier,Terrier
+3,Mr. Jose Homem De Mello,08:00,6,German Pinschers,German Pinscher,Working
+3,Mr. Jose Homem De Mello,08:00,7,Norwegian Elkhounds,Norwegian Elkhound,Hound
+3,Mr. Jose Homem De Mello,08:00,8,Spanish Water Dogs,Spanish Water Dog,Herding
+3,Mr. Jose Homem De Mello,09:00,0,Norwegian Buhunds,Norwegian Buhund,Herding
+3,Mr. Jose Homem De Mello,09:00,1,Cirnechi dell’Etna,Cirneco dell'Etna,Hound
+3,Mr. Jose Homem De Mello,09:00,2,Whippets,Whippet,Hound
+3,Mr. Jose Homem De Mello,10:00,0,Pharaoh Hounds,Pharaoh Hound,Hound
+3,Mr. Jose Homem De Mello,10:00,1,Airedale Terriers,Airedale Terrier,Terrier
+3,Mr. Jose Homem De Mello,11:00,0,Collies (Smooth),Collie (Smooth),Herding
+3,Mr. Jose Homem De Mello,11:00,1,Collies (Rough),Collie (Rough),Herding
+3,Mr. Jose Homem De Mello,11:00,2,Pointers (German Shorthaired),German Shorthaired Pointer,Sporting
+3,Mr. Jose Homem De Mello,12:45,0,Irish Wolfhounds,Irish Wolfhound,Hound
+3,Mr. Jose Homem De Mello,12:45,1,Giant Schnauzers,Giant Schnauzer,Working
+3,Mr. Jose Homem De Mello,12:45,2,Salukis,Saluki,Hound
+3,Mr. Jose Homem De Mello,12:45,3,Old English Sheepdogs,Old English Sheepdog,Herding
+3,Mr. Jose Homem De Mello,12:45,4,Greyhounds,Greyhound,Hound
+3,Mr. Jose Homem De Mello,12:45,5,Doberman Pinschers,Doberman Pinscher,Working
+3,Mr. Jose Homem De Mello,13:45,0,Borzois,Borzoi,Hound
+3,Mr. Jose Homem De Mello,13:45,1,Greater Swiss Mountain Dogs,Greater Swiss Mountain Dog,Working
+3,Mr. Jose Homem De Mello,13:45,2,Great Danes,Great Dane,Working
+3,Mr. Jose Homem De Mello,14:30,0,Cairn Terriers,Cairn Terrier,Terrier
+4,Mark R Kennedy,10:30,0,French Bulldogs,French Bulldog,Non-Sporting
+4,Mark R Kennedy,12:45,0,Keeshonden,Keeshond,Non-Sporting
+4,Mark R Kennedy,12:45,1,Pugs,Pug,Toy
+4,Mark R Kennedy,13:45,0,Japanese Chin,Japanese Chin,Toy
+4,Mark R Kennedy,13:45,1,Yorkshire Terriers,Yorkshire Terrier,Toy
+4,Mark R Kennedy,13:45,2,Papillons,Papillon,Toy
+4,Mark R Kennedy,14:45,0,Maltese,Maltese,Toy
+4,Mark R Kennedy,14:45,1,Silky Terriers,Silky Terrier,Toy
+4,Mark R Kennedy,14:45,2,Pomeranians,Pomeranian,Toy
+4,Mark R Kennedy,14:45,3,Miniature Pinschers,Miniature Pinscher,Toy
+5,Mrs. Christie Martinez,08:00,0,Dachshunds (Smooth),Dachshund (Smooth),Hound
+5,Mrs. Christie Martinez,08:00,1,Dachshunds (Wirehaired),Dachshund (Wirehaired),Hound
+5,Mrs. Christie Martinez,08:45,0,Dachshunds (Longhaired),Dachshund (Longhaired),Hound
+5,Mrs. Christie Martinez,08:45,1,Beagles (over 13 in.),Beagle (15 Inch),Hound
+5,Mrs. Christie Martinez,08:45,2,Basset Hounds,Basset Hound,Hound
+5,Mrs. Christie Martinez,09:45,0,Basenjis,Basenji,Hound
+5,Mrs. Christie Martinez,09:45,1,American Foxhounds,American Foxhound,Hound
+5,Mrs. Christie Martinez,09:45,2,Black and Tan Coonhounds,Black and Tan Coonhound,Hound
+5,Mrs. Christie Martinez,09:45,3,Rhodesian Ridgebacks,Rhodesian Ridgeback,Hound
+5,Mrs. Christie Martinez,09:45,4,Afghan Hounds,Afghan Hound,Hound
+5,Mrs. Christie Martinez,09:45,5,Azawakhs,Azawakh,Hound
+6,Mrs. Shelah Ricco,09:30,0,Retrievers (Labrador),Labrador Retriever,Sporting
+6,Patricia A Sosa,10:30,0,Dutch Shepherds,Dutch Shepherd,Miscellaneous
+6,Patricia A Sosa,10:30,1,Boxers,Boxer,Working
+6,Patricia A Sosa,10:30,2,Boerboels,Boerboel,Working
+6,Patricia A Sosa,10:30,3,Akitas,Akita,Working
+6,Patricia A Sosa,10:30,4,Bullmastiffs,Bullmastiff,Working
+6,Patricia A Sosa,10:30,5,Bernese Mountain Dogs,Bernese Mountain Dog,Working
+6,Patricia A Sosa,10:30,6,Dalmatians,Dalmatian,Non-Sporting
+6,Patricia A Sosa,11:45,0,Alaskan Malamutes,Alaskan Malamute,Working
+6,Patricia A Sosa,11:45,1,Bichons Frises,Bichon Frise,Non-Sporting
+6,Patricia A Sosa,11:45,2,Boston Terriers,Boston Terrier,Non-Sporting
+7,Mr. Wood Wornall,08:00,0,Rat Terriers,Rat Terrier,Terrier
+7,Mr. Wood Wornall,08:00,1,Russell Terriers,Russell Terrier,Terrier
+7,Mr. Wood Wornall,08:00,2,Norfolk Terriers,Norfolk Terrier,Terrier
+7,Mr. Wood Wornall,08:00,3,Norwich Terriers,Norwich Terrier,Terrier
+7,Mr. Wood Wornall,08:00,4,Parson Russell Terriers,Parson Russell Terrier,Terrier
+7,Mr. Wood Wornall,08:00,5,Fox Terriers (Smooth),Smooth Fox Terrier,Terrier
+7,Mr. Wood Wornall,08:00,6,Fox Terriers (Wire),Wire Fox Terrier,Terrier
+7,Mr. Wood Wornall,08:00,7,Skye Terriers,Skye Terrier,Terrier
+7,Mr. Wood Wornall,08:00,8,Welsh Terriers,Welsh Terrier,Terrier
+7,Mr. Wood Wornall,08:00,9,Miniature Schnauzers,Miniature Schnauzer,Terrier
+7,Mr. Wood Wornall,08:00,10,Lakeland Terriers,Lakeland Terrier,Terrier
+7,Mr. Wood Wornall,08:00,11,Scottish Terriers,Scottish Terrier,Terrier
+7,Mr. Wood Wornall,09:00,0,Miniature Bull Terriers,Miniature Bull Terrier,Terrier
+7,Mr. Wood Wornall,09:00,1,Staffordshire Bull Terriers,Staffordshire Bull Terrier,Terrier
+7,Mr. Wood Wornall,09:00,2,Irish Terriers,Irish Terrier,Terrier
+7,Mr. Wood Wornall,09:00,3,Kerry Blue Terriers,Kerry Blue Terrier,Terrier
+7,Mr. Wood Wornall,09:00,4,Spinoni Italiani,Spinone Italiano,Sporting
+7,Mr. Wood Wornall,09:00,5,Vizslas,Vizsla,Sporting
+7,Mr. Wood Wornall,10:00,0,Weimaraners,Weimaraner,Sporting
+7,Mr. Wood Wornall,10:00,1,Cavalier King Charles Spaniels,Cavalier King Charles Spaniel,Toy
+7,Mr. Wood Wornall,11:00,0,Poodles (Miniature),Poodle (Miniature),Non-Sporting
+7,Mr. Wood Wornall,11:00,1,Chihuahuas (Long Coat),Chihuahua (Long Coat),Toy
+7,Mr. Wood Wornall,11:00,2,Chihuahuas (Smooth Coat),Chihuahua (Smooth Coat),Toy
+7,Mr. Wood Wornall,11:00,3,Affenpinschers,Affenpinscher,Toy
+7,Mr. Wood Wornall,11:00,4,Schipperkes,Schipperke,Non-Sporting
+7,Mr. Wood Wornall,11:00,5,Tibetan Spaniels,Tibetan Spaniel,Non-Sporting
+7,Mr. Wood Wornall,11:00,6,Shiba Inu,Shiba Inu,Non-Sporting
+7,Mr. Wood Wornall,11:00,7,Poodles (Standard),Poodle (Standard),Non-Sporting
+8,Mr. Lloyd Graser Jr.,08:00,0,Canaan Dogs,Canaan Dog,Herding
+8,Mr. Lloyd Graser Jr.,08:00,1,Mastiffs,Mastiff,Working
+8,Mr. Lloyd Graser Jr.,08:00,2,Chinooks,Chinook,Working
+8,Mr. Lloyd Graser Jr.,08:00,3,Rottweilers,Rottweiler,Working
+8,Mr. Lloyd Graser Jr.,08:00,4,Cane Corso,Cane Corso,Working
+8,Mr. Lloyd Graser Jr.,08:00,5,Berger Picards,Berger Picard,Herding
+8,Mr. Lloyd Graser Jr.,08:00,6,Border Collies,Border Collie,Herding
+8,Mr. Lloyd Graser Jr.,08:00,7,Belgian Malinois,Belgian Malinois,Herding
+8,Mr. Lloyd Graser Jr.,09:00,0,Belgian Sheepdogs,Belgian Sheepdog,Herding
+8,Mr. Lloyd Graser Jr.,09:00,1,Beaucerons,Beauceron,Herding
+8,Mr. Lloyd Graser Jr.,09:00,2,Leonbergers,Leonberger,Working
+8,Mr. Lloyd Graser Jr.,09:00,3,German Shepherd Dogs,German Shepherd Dog,Herding
+8,Mr. Lloyd Graser Jr.,09:00,4,Australian Shepherds,Australian Shepherd,Herding
+8,Mr. Lloyd Graser Jr.,10:00,0,Belgian Tervuren,Belgian Tervuren,Herding
+8,Mr. Lloyd Graser Jr.,10:00,1,Samoyeds,Samoyed,Working
+8,Mr. Lloyd Graser Jr.,10:00,2,Siberian Huskies,Siberian Husky,Working
+8,Mr. Lloyd Graser Jr.,10:00,3,Bouviers des Flandres,Bouvier des Flandres,Herding
+8,Mr. Lloyd Graser Jr.,10:45,0,Newfoundlands,Newfoundland,Working
+8,Mr. Lloyd Graser Jr.,11:45,0,Cardigan Welsh Corgis,Cardigan Welsh Corgi,Herding
+8,Mr. Lloyd Graser Jr.,11:45,1,Miniature American Shepherds,Miniature American Shepherd,Herding
+8,Mr. Lloyd Graser Jr.,11:45,2,Portuguese Water Dogs,Portuguese Water Dog,Working
+8,Mr. Lloyd Graser Jr.,11:45,3,Finnish Lapphunds,Finnish Lapphund,Herding
+8,Mr. Lloyd Graser Jr.,11:45,4,Standard Schnauzers,Standard Schnauzer,Working
+8,Mr. Lloyd Graser Jr.,11:45,5,Australian Cattle Dogs,Australian Cattle Dog,Herding
+9,Mrs. Jo Ann Pavey,08:00,0,Setters (Gordon),Gordon Setter,Sporting
+9,Mrs. Jo Ann Pavey,08:00,1,Brittanys,Brittany,Sporting
+9,Mrs. Jo Ann Pavey,09:00,0,Setters (English),English Setter,Sporting
+9,Mrs. Jo Ann Pavey,09:00,1,Setters (Irish),Irish Setter,Sporting
+9,Mrs. Jo Ann Pavey,10:30,0,Spaniels (American Water),American Water Spaniel,Sporting
+9,Mrs. Jo Ann Pavey,10:30,1,Spaniels (Clumber),Clumber Spaniel,Sporting
+9,Mrs. Jo Ann Pavey,10:30,2,Spaniels (English Springer),English Springer Spaniel,Sporting
+9,Mrs. Jo Ann Pavey,10:30,3,Spaniels (Welsh Springer),Welsh Springer Spaniel,Sporting
+9,Mrs. Jo Ann Pavey,10:30,4,Spaniels (English Cocker),English Cocker Spaniel,Sporting
+9,Mrs. Jo Ann Pavey,10:30,5,Spaniels (Cocker) ASCOB,Cocker Spaniel (ASCOB),Sporting
+9,Mrs. Jo Ann Pavey,11:30,0,Spaniels (Cocker) Black,Cocker Spaniel (Black),Sporting
+9,Mrs. Jo Ann Pavey,11:30,1,Spaniels (Cocker) Parti,Cocker Spaniel (Parti-Color),Sporting
+9,Mrs. Jo Ann Pavey,12:45,0,Biewer Terriers,Biewer Terrier,Toy
+9,Mrs. Jo Ann Pavey,12:45,1,Chinese Crested,Chinese Crested,Toy
+9,Mrs. Jo Ann Pavey,12:45,2,Havanese,Havanese,Toy
+10,Mrs. Lisa Graser,08:00,0,Bulldogs,Bulldog,Non-Sporting
+10,Mrs. Lisa Graser,09:00,0,Bracchi Italiani,Bracco Italiano,Sporting
+10,Mrs. Lisa Graser,09:00,1,Retrievers (Flat-Coated),Flat-Coated Retriever,Sporting
+10,Mrs. Lisa Graser,09:00,2,Retrievers (Golden),Golden Retriever,Sporting
+10,Mrs. Lisa Graser,10:00,0,Pointers,Pointer,Sporting
+10,Mrs. Lisa Graser,10:00,1,Retrievers (Chesapeake Bay),Chesapeake Bay Retriever,Sporting
+10,Mrs. Lisa Graser,10:00,2,Retrievers (Curly-Coated),Curly-Coated Retriever,Sporting
+10,Mrs. Lisa Graser,10:00,3,Nederlandse Kooikerhondjes,Nederlandse Kooikerhondje,Sporting
+10,Mrs. Lisa Graser,10:00,4,American Eskimo Dogs,American Eskimo Dog,Non-Sporting
+10,Mrs. Lisa Graser,10:00,5,Xoloitzcuintli,Xoloitzcuintli,Non-Sporting
+10,Mrs. Lisa Graser,10:00,6,Pembroke Welsh Corgis,Pembroke Welsh Corgi,Herding
+10,Mrs. Lisa Graser,10:00,7,Lhasa Apsos,Lhasa Apso,Non-Sporting
+10,Mrs. Lisa Graser,11:00,0,Shetland Sheepdogs,Shetland Sheepdog,Herding
+10,Mrs. Lisa Graser,11:00,1,Retrievers (NSDT),Nova Scotia Duck Tolling Retriever,Sporting
+10,Mrs. Lisa Graser,11:00,2,Chow Chows,Chow Chow,Non-Sporting
+10,Mrs. Lisa Graser,11:00,3,Lagotto Romagnolo,Lagotto Romagnolo,Sporting
+11,Ms. Linda Whisenhunt,10:30,0,Great Pyrenees,Great Pyrenees,Working

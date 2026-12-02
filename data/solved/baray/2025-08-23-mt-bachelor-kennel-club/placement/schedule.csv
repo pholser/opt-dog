@@ -1,0 +1,106 @@
+ring,judge,block_start,position,event,breed,group
+1,Mr. Robert J Shreve,09:00,0,Akitas,Akita,Working
+1,Mr. Robert J Shreve,09:00,1,Bernese Mountain Dogs,Bernese Mountain Dog,Working
+1,Mr. Robert J Shreve,09:00,2,Boxers,Boxer,Working
+1,Mr. Robert J Shreve,09:00,3,Bullmastiffs,Bullmastiff,Working
+1,Mr. Robert J Shreve,09:00,4,Doberman Pinschers,Doberman Pinscher,Working
+1,Mr. Robert J Shreve,10:05,0,Dogues de Bordeaux,Dogue de Bordeaux,Working
+1,Mr. Robert J Shreve,10:05,1,German Pinschers,German Pinscher,Working
+1,Mr. Robert J Shreve,10:05,2,Giant Schnauzers,Giant Schnauzer,Working
+1,Mr. Robert J Shreve,10:05,3,Great Danes,Great Dane,Working
+1,Mr. Robert J Shreve,10:05,4,Great Pyrenees,Great Pyrenees,Working
+1,Mr. Robert J Shreve,10:05,5,Greater Swiss Mountain Dogs,Greater Swiss Mountain Dog,Working
+1,Mr. Robert J Shreve,10:05,6,Mastiffs,Mastiff,Working
+1,Mr. Robert J Shreve,10:05,7,Newfoundlands,Newfoundland,Working
+2,Allen L Odom,09:00,0,Australian Cattle Dogs,Australian Cattle Dog,Herding
+2,Allen L Odom,09:00,1,Australian Shepherds,Australian Shepherd,Herding
+2,Allen L Odom,09:00,2,Beaucerons,Beauceron,Herding
+2,Allen L Odom,09:00,3,Belgian Sheepdogs,Belgian Sheepdog,Herding
+2,Allen L Odom,09:00,4,Belgian Tervuren,Belgian Tervuren,Herding
+2,Andrea Bradford M.D.,10:05,0,Miniature Schnauzers,Miniature Schnauzer,Terrier
+2,Andrea Bradford M.D.,10:05,1,Norwich Terriers,Norwich Terrier,Terrier
+2,Andrea Bradford M.D.,10:05,2,Rat Terriers,Rat Terrier,Terrier
+2,Andrea Bradford M.D.,10:05,3,Russell Terriers,Russell Terrier,Terrier
+3,Mr. Raymond V Filburn Jr.,09:00,0,Dalmatians,Dalmatian,Non-Sporting
+3,Mr. Raymond V Filburn Jr.,09:00,1,Finnish Spitz,Finnish Spitz,Non-Sporting
+3,Mr. Raymond V Filburn Jr.,09:00,2,Poodles (Standard),Poodle (Standard),Non-Sporting
+3,Mr. Raymond V Filburn Jr.,09:00,3,Bulldogs,Bulldog,Non-Sporting
+3,Mr. Raymond V Filburn Jr.,09:00,4,Chinese Shar-Pei,Chinese Shar-Pei,Non-Sporting
+3,Mr. Raymond V Filburn Jr.,09:00,5,American Eskimo Dogs,American Eskimo Dog,Non-Sporting
+3,Mr. Raymond V Filburn Jr.,09:00,6,Boston Terriers,Boston Terrier,Non-Sporting
+3,Mr. Raymond V Filburn Jr.,10:00,0,French Bulldogs,French Bulldog,Non-Sporting
+3,Mr. Raymond V Filburn Jr.,10:00,1,Schipperkes,Schipperke,Non-Sporting
+3,Mr. Raymond V Filburn Jr.,10:00,2,Xoloitzcuintli,Xoloitzcuintli,Non-Sporting
+3,Carolyn A Herbel,10:50,0,Retrievers (Labrador),Labrador Retriever,Sporting
+3,Carolyn A Herbel,10:50,1,Pointers,Pointer,Sporting
+3,Carolyn A Herbel,10:50,2,Vizslas,Vizsla,Sporting
+3,Carolyn A Herbel,10:50,3,Wirehaired Pointing Griffons,Wirehaired Pointing Griffon,Sporting
+3,Carolyn A Herbel,10:50,4,Spaniels (Clumber),Clumber Spaniel,Sporting
+3,Carolyn A Herbel,10:50,5,Spaniels (Cocker) Parti,Cocker Spaniel (Parti-Color),Sporting
+3,Carolyn A Herbel,10:50,6,Spaniels (English Cocker),English Cocker Spaniel,Sporting
+3,Carolyn A Herbel,11:55,0,Nederlandse Kooikerhondjes,Nederlandse Kooikerhondje,Sporting
+3,Carolyn A Herbel,11:55,1,Saint Bernards,Saint Bernard,Working
+3,Mr. Joe C Walton,12:05,0,Chinese Crested,Chinese Crested,Toy
+3,Mr. Joe C Walton,12:05,1,English Toy Spaniels (BL&PC),English Toy Spaniel (B&PC),Toy
+3,Mr. Joe C Walton,12:05,2,Havanese,Havanese,Toy
+3,Mr. Joe C Walton,12:05,3,Miniature Pinschers,Miniature Pinscher,Toy
+3,Mr. Joe C Walton,12:05,4,Papillons,Papillon,Toy
+3,Mr. Joe C Walton,12:05,5,Pekingese,Pekingese,Toy
+3,Mr. Joe C Walton,12:05,6,Pomeranians,Pomeranian,Toy
+3,Mr. Joe C Walton,12:05,7,Poodles (Toy),Poodle (Toy),Toy
+3,Mr. Joe C Walton,13:10,0,Pugs,Pug,Toy
+3,Mr. Joe C Walton,13:10,1,Shih Tzu,Shih Tzu,Toy
+3,Mr. Joe C Walton,13:10,2,Silky Terriers,Silky Terrier,Toy
+3,Mr. Joe C Walton,13:10,3,Yorkshire Terriers,Yorkshire Terrier,Toy
+4,Mr. Joe C Walton,09:00,0,Black and Tan Coonhounds,Black and Tan Coonhound,Hound
+4,Mr. Joe C Walton,09:00,1,Borzois,Borzoi,Hound
+4,Mr. Joe C Walton,09:00,2,Greyhounds,Greyhound,Hound
+4,Mr. Joe C Walton,09:00,3,Harriers,Harrier,Hound
+4,Mr. Joe C Walton,09:00,4,Pharaoh Hounds,Pharaoh Hound,Hound
+4,Mr. Joe C Walton,09:00,5,Rhodesian Ridgebacks,Rhodesian Ridgeback,Hound
+4,Mr. Joe C Walton,09:00,6,Salukis,Saluki,Hound
+4,Mr. Joe C Walton,09:00,7,Whippets,Whippet,Hound
+4,Mr. Joe C Walton,10:05,0,Basset Hounds,Basset Hound,Hound
+4,Mr. Joe C Walton,10:05,1,Beagles (13 in. and under),Beagle (13 Inch),Hound
+4,Mr. Joe C Walton,10:05,2,Beagles (over 13 in.),Beagle (15 Inch),Hound
+4,Mr. Joe C Walton,10:05,3,Portuguese Podengo Pequenos,Portuguese Podengo Pequeno,Hound
+4,Mr. Joe C Walton,10:05,4,Biewer Terriers,Biewer Terrier,Toy
+4,Mr. Joe C Walton,10:05,5,Brussels Griffons,Brussels Griffon,Toy
+4,Mr. Joe C Walton,10:55,0,Cavalier King Charles Span,Cavalier King Charles Spaniel,Toy
+4,Mr. Joe C Walton,10:55,1,Chihuahuas (Long Coat),Chihuahua (Long Coat),Toy
+4,Mr. Joe C Walton,10:55,2,Chihuahuas (Smooth Coat),Chihuahua (Smooth Coat),Toy
+4,Mr. Robert J Shreve,12:00,0,Rottweilers,Rottweiler,Working
+4,Mr. Robert J Shreve,12:00,1,Samoyeds,Samoyed,Working
+4,Mr. Robert J Shreve,13:05,0,Siberian Huskies,Siberian Husky,Working
+4,Mr. Robert J Shreve,13:05,1,Standard Schnauzers,Standard Schnauzer,Working
+5,Andrea Bradford M.D.,09:00,0,Airedale Terriers,Airedale Terrier,Terrier
+5,Andrea Bradford M.D.,09:00,1,Irish Terriers,Irish Terrier,Terrier
+5,Andrea Bradford M.D.,09:00,2,Miniature Bull Terriers,Miniature Bull Terrier,Terrier
+5,Andrea Bradford M.D.,09:00,3,Staffordshire Bull Terr,Staffordshire Bull Terrier,Terrier
+5,Andrea Bradford M.D.,09:00,4,Border Terriers,Border Terrier,Terrier
+5,Andrea Bradford M.D.,09:00,5,Cairn Terriers,Cairn Terrier,Terrier
+5,Andrea Bradford M.D.,09:00,6,Glen of Imaal Terriers,Glen of Imaal Terrier,Terrier
+5,Carolyn A Herbel,09:50,0,Spaniels (American Water),American Water Spaniel,Sporting
+5,Carolyn A Herbel,09:50,1,Bracchi Italiani,Bracco Italiano,Sporting
+5,Carolyn A Herbel,09:50,2,Brittanys,Brittany,Sporting
+5,Carolyn A Herbel,09:50,3,Setters (English),English Setter,Sporting
+5,Carolyn A Herbel,09:50,4,Retrievers (Flat-Coated),Flat-Coated Retriever,Sporting
+5,Carolyn A Herbel,09:50,5,Pointers (German Shorthaired),German Shorthaired Pointer,Sporting
+5,Carolyn A Herbel,09:50,6,Pointers (German Wirehaired),German Wirehaired Pointer,Sporting
+5,Carolyn A Herbel,09:50,7,Retrievers (Golden),Golden Retriever,Sporting
+5,Carolyn A Herbel,09:50,8,Setters (Irish),Irish Setter,Sporting
+5,Allen L Odom,10:50,0,Berger Picards,Berger Picard,Herding
+5,Allen L Odom,10:50,1,Border Collies,Border Collie,Herding
+5,Allen L Odom,10:50,2,Bouviers des Flandres,Bouvier des Flandres,Herding
+5,Allen L Odom,10:50,3,Collies (Rough),Collie (Rough),Herding
+5,Allen L Odom,10:50,4,Collies (Smooth),Collie (Smooth),Herding
+5,Allen L Odom,10:50,5,Finnish Lapphunds,Finnish Lapphund,Herding
+5,Allen L Odom,10:50,6,German Shepherd Dogs,German Shepherd Dog,Herding
+5,Allen L Odom,10:50,7,Mudik,Mudi,Herding
+5,Allen L Odom,10:50,8,Norwegian Buhunds,Norwegian Buhund,Herding
+5,Allen L Odom,10:50,9,Old English Sheepdogs,Old English Sheepdog,Herding
+5,Allen L Odom,10:50,10,Pulik,Puli,Herding
+5,Allen L Odom,10:50,11,Cardigan Welsh Corgis,Cardigan Welsh Corgi,Herding
+5,Allen L Odom,11:55,0,Miniature American Shepherds,Miniature American Shepherd,Herding
+5,Allen L Odom,11:55,1,Pembroke Welsh Corgis,Pembroke Welsh Corgi,Herding
+5,Allen L Odom,11:55,2,Pumik,Pumi,Herding

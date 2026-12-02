@@ -21,7 +21,7 @@ soft costs are low.
 sweepstakes, Junior Showmanship, Beginner Puppy, FSS open shows, concurrent specialties,
 obedience and rally are read when published programs are parsed, for the parser's checks
 against printed totals, but not kept (`ingest/bradshaw.py`, `ingest/rau.py`, `ingest/mbf.py`,
-`ingest/onofrio.py`; each `report.md` counts them). Neither the domain model nor the program and
+`ingest/onofrio.py`, `ingest/baray.py`; each `report.md` counts them). Neither the domain model nor the program and
 problem formats can represent them.
 
 This is a constraint-programming / optimization problem: a scheduling problem with
@@ -205,8 +205,9 @@ From `docs/calibration.md`: the validator (`src/optdog/validate.py`) run on 11 p
 all-breed show days, 653–2,137 breed entries each. Timings assume 25 dogs/hr. The figures in this
 section and in §9 are from those 11 Bradshaw days (2022–2026). Three Rau days (2024, 399–759 breed
 entries) were added on 2026-11-20, two MB-F days (2026, 687 and 1,032) on 2026-11-21, and five
-Onofrio days (2026, 663–1,139) on 2026-11-29; `calibration.md` now covers all 21, and where a claim
-below was rechecked on them it says so.
+Onofrio days (2026, 663–1,139) on 2026-11-29, and twelve Baray days (2025–2026, 363–950) on
+2026-12-02; `calibration.md` now covers all 33, and where a claim below was rechecked on them it
+says so.
 
 - **Rate.** Superintendents schedule at 25 dogs/hr: the median published gap is exactly
   2.40 min/dog. Times are rounded to 5-minute marks, so a block is often 1–2 dogs over the hour.
@@ -244,10 +245,17 @@ below was rechecked on them it says so.
   groups at 11:10 AM–2:55 PM (median about noon); humans publish 1:15–2:30 PM. Best Practices
   asks for "the earliest possible opportunity". Whatever else holds humans back is not yet modeled.
   Candidates: exhibitors handling group dogs while breed judging continues, and convention.
-- **H14 holds.** On every parsed day (rechecked on all 21; Council Bluffs 11/21 prints no lunch
-  times) the first group starts after the last published lunch ends (last lunch ends 12:15–1:15 PM).
+- **H14 holds.** On every parsed day that times its lunches (rechecked on all 33; Council Bluffs
+  11/21 and the twelve Baray days print lunches without a time) the first group starts after the
+  last published lunch ends (last lunch ends 12:15–1:15 PM).
   Made a hard rule (U). With it, the greedy's groups start
   12:40–2:55 PM, still 15–75 min ahead of the humans on most days.
+- **Unpublished group order (Baray).** Baray programs say only that groups "will begin no earlier
+  than" a time in two rings, and that the "Group Order will be announced" about 30 minutes before.
+  To time such a published program, the validator runs the groups in the order they become ready
+  (their breeds done and their judge free), earliest first. For groups run back to back from a fixed
+  start, that order finishes earliest, so it gives the published program its best case and keeps the
+  comparison with the solver conservative (`ingest/baray.py`, `readiness_order`) (U 2026-12-02).
 
 ## 9. Validation plan and results
 

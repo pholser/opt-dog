@@ -137,8 +137,8 @@ Rau or MB-F day took 15–20 minutes (SOLUTION.md §4).
 
 Real programs are the evidence: the constraints are checked against them and the solver is
 compared with them. Each superintendent lays out programs differently and has its own parser:
-Jack Bradshaw (`ingest/bradshaw.py`), Rau Dog Shows (`ingest/rau.py`), MB-F (`ingest/mbf.py`) and Jack Onofrio
-(`ingest/onofrio.py`). This step parses each
+Jack Bradshaw (`ingest/bradshaw.py`), Rau Dog Shows (`ingest/rau.py`), MB-F (`ingest/mbf.py`), Jack Onofrio
+(`ingest/onofrio.py`) and Baray (`ingest/baray.py`). This step parses each
 PDF listed in `data/raw/<superintendent>/manifest.csv` (rows with `include` = 1; a row left out
 says why in its notes) and writes one directory per show day to
 `data/parsed/<superintendent>/<date>-<club>/`: the program as CSV, plus `report.md`, which records
@@ -152,8 +152,8 @@ python -m optdog.ingest.build_dataset          # every superintendent
 python -m optdog.ingest.build_dataset rau      # only these
 ```
 
-The Baray programs and the Mid-Kentucky excerpt in `data/raw/` (see `data/raw/SOURCES.md`) have
-no parser yet. The PDFs are untrusted input: they are parsed, never executed.
+The Mid-Kentucky excerpt in `data/raw/` (see `data/raw/SOURCES.md`) has no parser. The PDFs are
+untrusted input: they are parsed, never executed.
 
 ### Inspect a PDF: `optdog.ingest.pdftext`
 

@@ -1,0 +1,746 @@
+dog,sex,status,exhibitor,judge,event
+D00001,D,class,,Mrs. Donna J Buxton,Setters (English)
+D00002,D,class,,Mrs. Donna J Buxton,Setters (English)
+D00003,D,class,,Mrs. Donna J Buxton,Setters (English)
+D00004,D,class,,Mrs. Donna J Buxton,Setters (English)
+D00005,B,class,,Mrs. Donna J Buxton,Setters (English)
+D00006,B,class,,Mrs. Donna J Buxton,Setters (English)
+D00007,B,class,,Mrs. Donna J Buxton,Setters (English)
+D00008,D,champion,,Mrs. Donna J Buxton,Setters (English)
+D00009,D,champion,,Mrs. Donna J Buxton,Setters (English)
+D00010,D,champion,,Mrs. Donna J Buxton,Setters (English)
+D00011,D,class,,Mrs. Donna J Buxton,Spaniels (English Springer)
+D00012,D,class,,Mrs. Donna J Buxton,Spaniels (English Springer)
+D00013,D,class,,Mrs. Donna J Buxton,Spaniels (English Springer)
+D00014,D,class,,Mrs. Donna J Buxton,Spaniels (English Springer)
+D00015,D,class,,Mrs. Donna J Buxton,Spaniels (English Springer)
+D00016,D,class,,Mrs. Donna J Buxton,Spaniels (English Springer)
+D00017,B,class,,Mrs. Donna J Buxton,Spaniels (English Springer)
+D00018,B,class,,Mrs. Donna J Buxton,Spaniels (English Springer)
+D00019,B,class,,Mrs. Donna J Buxton,Spaniels (English Springer)
+D00020,B,class,,Mrs. Donna J Buxton,Spaniels (English Springer)
+D00021,B,class,,Mrs. Donna J Buxton,Spaniels (English Springer)
+D00022,D,champion,,Mrs. Donna J Buxton,Spaniels (English Springer)
+D00023,D,champion,,Mrs. Donna J Buxton,Spaniels (English Springer)
+D00024,D,champion,,Mrs. Donna J Buxton,Spaniels (English Springer)
+D00025,B,champion,,Mrs. Donna J Buxton,Spaniels (English Springer)
+D00026,B,champion,,Mrs. Donna J Buxton,Spaniels (English Springer)
+D00027,B,champion,,Mrs. Donna J Buxton,Spaniels (English Springer)
+D00028,D,class,,Mrs. Donna J Buxton,Spaniels (English Cocker)
+D00029,B,class,,Mrs. Donna J Buxton,Spaniels (English Cocker)
+D00030,B,class,,Mrs. Donna J Buxton,Spaniels (English Cocker)
+D00031,D,champion,,Mrs. Donna J Buxton,Spaniels (English Cocker)
+D00032,D,champion,,Mrs. Donna J Buxton,Spaniels (English Cocker)
+D00033,D,champion,,Mrs. Donna J Buxton,Spaniels (English Cocker)
+D00034,D,champion,,Mrs. Donna J Buxton,Spaniels (English Cocker)
+D00035,B,champion,,Mrs. Donna J Buxton,Spaniels (English Cocker)
+D00036,D,class,,Mr. Thomas Nesbitt,Pointers (German Shorthaired)
+D00037,B,class,,Mr. Thomas Nesbitt,Pointers (German Shorthaired)
+D00038,B,class,,Mr. Thomas Nesbitt,Pointers (German Shorthaired)
+D00039,B,class,,Mr. Thomas Nesbitt,Pointers (German Shorthaired)
+D00040,B,class,,Mr. Thomas Nesbitt,Pointers (German Shorthaired)
+D00041,D,champion,,Mr. Thomas Nesbitt,Pointers (German Shorthaired)
+D00042,D,champion,,Mr. Thomas Nesbitt,Pointers (German Shorthaired)
+D00043,D,champion,,Mr. Thomas Nesbitt,Pointers (German Shorthaired)
+D00044,B,champion,,Mr. Thomas Nesbitt,Pointers (German Shorthaired)
+D00045,B,champion,,Mr. Thomas Nesbitt,Pointers (German Shorthaired)
+D00046,B,champion,,Mr. Thomas Nesbitt,Pointers (German Shorthaired)
+D00047,D,class,,Mr. Thomas Nesbitt,Retrievers (Labrador)
+D00048,D,class,,Mr. Thomas Nesbitt,Retrievers (Labrador)
+D00049,D,class,,Mr. Thomas Nesbitt,Retrievers (Labrador)
+D00050,D,class,,Mr. Thomas Nesbitt,Retrievers (Labrador)
+D00051,D,class,,Mr. Thomas Nesbitt,Retrievers (Labrador)
+D00052,B,class,,Mr. Thomas Nesbitt,Retrievers (Labrador)
+D00053,B,class,,Mr. Thomas Nesbitt,Retrievers (Labrador)
+D00054,B,class,,Mr. Thomas Nesbitt,Retrievers (Labrador)
+D00055,B,class,,Mr. Thomas Nesbitt,Retrievers (Labrador)
+D00056,B,class,,Mr. Thomas Nesbitt,Retrievers (Labrador)
+D00057,B,class,,Mr. Thomas Nesbitt,Retrievers (Labrador)
+D00058,B,class,,Mr. Thomas Nesbitt,Retrievers (Labrador)
+D00059,,nonregular,,Mr. Thomas Nesbitt,Retrievers (Labrador)
+D00060,D,champion,,Mr. Thomas Nesbitt,Retrievers (Labrador)
+D00061,B,champion,,Mr. Thomas Nesbitt,Retrievers (Labrador)
+D00062,B,champion,,Mr. Thomas Nesbitt,Retrievers (Labrador)
+D00063,D,champion,,Mr. Thomas Nesbitt,Bracchi Italiani
+D00064,B,class,,Mr. Thomas Nesbitt,Retrievers (Curly-Coated)
+D00065,B,champion,,Mr. Thomas Nesbitt,Spinoni Italiani
+D00066,D,class,,Mr. Thomas Nesbitt,Retrievers (NSDT)
+D00067,D,class,,Mr. Thomas Nesbitt,Retrievers (NSDT)
+D00068,B,class,,Mr. Thomas Nesbitt,Retrievers (NSDT)
+D00069,D,class,,Mr. Thomas Nesbitt,Lagotti Romagnoli
+D00070,B,class,,Mr. Thomas Nesbitt,Lagotti Romagnoli
+D00071,B,champion,,Mr. Thomas Nesbitt,Lagotti Romagnoli
+D00072,D,class,,Mr. Thomas Nesbitt,Retrievers (Golden)
+D00073,D,class,,Mr. Thomas Nesbitt,Retrievers (Golden)
+D00074,D,class,,Mr. Thomas Nesbitt,Retrievers (Golden)
+D00075,D,class,,Mr. Thomas Nesbitt,Retrievers (Golden)
+D00076,D,class,,Mr. Thomas Nesbitt,Retrievers (Golden)
+D00077,D,class,,Mr. Thomas Nesbitt,Retrievers (Golden)
+D00078,D,class,,Mr. Thomas Nesbitt,Retrievers (Golden)
+D00079,B,class,,Mr. Thomas Nesbitt,Retrievers (Golden)
+D00080,B,class,,Mr. Thomas Nesbitt,Retrievers (Golden)
+D00081,B,class,,Mr. Thomas Nesbitt,Retrievers (Golden)
+D00082,B,class,,Mr. Thomas Nesbitt,Retrievers (Golden)
+D00083,B,class,,Mr. Thomas Nesbitt,Retrievers (Golden)
+D00084,B,class,,Mr. Thomas Nesbitt,Retrievers (Golden)
+D00085,B,class,,Mr. Thomas Nesbitt,Retrievers (Golden)
+D00086,B,class,,Mr. Thomas Nesbitt,Retrievers (Golden)
+D00087,B,class,,Mr. Thomas Nesbitt,Retrievers (Golden)
+D00088,B,champion,,Mr. Thomas Nesbitt,Retrievers (Golden)
+D00089,B,champion,,Mr. Thomas Nesbitt,Retrievers (Golden)
+D00090,D,champion,,Mr. Thomas Nesbitt,Pointers (German Wirehaired)
+D00091,B,class,,David B Swartwood,Spaniels (Irish Water)
+D00092,D,class,,David B Swartwood,Retrievers (Flat-Coated)
+D00093,B,class,,David B Swartwood,Retrievers (Flat-Coated)
+D00094,D,champion,,David B Swartwood,Retrievers (Flat-Coated)
+D00095,D,class,,David B Swartwood,Setters (Irish Red and White)
+D00096,D,champion,,David B Swartwood,Setters (Irish Red and White)
+D00097,D,champion,,David B Swartwood,Setters (Irish Red and White)
+D00098,B,champion,,David B Swartwood,Setters (Irish Red and White)
+D00099,D,class,,David B Swartwood,Retrievers (Chesapeake Bay)
+D00100,B,class,,David B Swartwood,Retrievers (Chesapeake Bay)
+D00101,B,class,,David B Swartwood,Retrievers (Chesapeake Bay)
+D00102,B,class,,David B Swartwood,Retrievers (Chesapeake Bay)
+D00103,B,class,,David B Swartwood,Retrievers (Chesapeake Bay)
+D00104,D,champion,,David B Swartwood,Retrievers (Chesapeake Bay)
+D00105,D,champion,,David B Swartwood,Retrievers (Chesapeake Bay)
+D00106,B,champion,,David B Swartwood,Retrievers (Chesapeake Bay)
+D00107,D,class,,David B Swartwood,Vizslas
+D00108,D,class,,David B Swartwood,Vizslas
+D00109,B,class,,David B Swartwood,Vizslas
+D00110,B,class,,David B Swartwood,Vizslas
+D00111,B,class,,David B Swartwood,Vizslas
+D00112,D,champion,,David B Swartwood,Vizslas
+D00113,B,champion,,David B Swartwood,Vizslas
+D00114,B,champion,,David B Swartwood,Vizslas
+D00115,B,champion,,David B Swartwood,Vizslas
+D00116,B,champion,,David B Swartwood,Vizslas
+D00117,B,champion,,David B Swartwood,Spaniels (Cocker) Black
+D00118,D,class,,David B Swartwood,Spaniels (Cocker) ASCOB
+D00119,D,class,,David B Swartwood,Spaniels (Cocker) ASCOB
+D00120,D,class,,David B Swartwood,Spaniels (Cocker) ASCOB
+D00121,D,class,,David B Swartwood,Spaniels (Cocker) ASCOB
+D00122,B,class,,David B Swartwood,Spaniels (Cocker) ASCOB
+D00123,B,class,,David B Swartwood,Spaniels (Cocker) ASCOB
+D00124,B,class,,David B Swartwood,Spaniels (Cocker) ASCOB
+D00125,D,class,,David B Swartwood,Spaniels (Field)
+D00126,D,class,,David B Swartwood,Spaniels (Field)
+D00127,B,class,,David B Swartwood,Spaniels (Field)
+D00128,B,class,,David B Swartwood,Spaniels (Field)
+D00129,B,class,,David B Swartwood,Spaniels (Field)
+D00130,D,champion,,David B Swartwood,Spaniels (Field)
+D00131,B,champion,,David B Swartwood,Spaniels (Field)
+D00132,D,class,,David B Swartwood,Setters (Irish)
+D00133,D,class,,David B Swartwood,Setters (Irish)
+D00134,B,class,,David B Swartwood,Setters (Irish)
+D00135,B,class,,David B Swartwood,Setters (Irish)
+D00136,B,class,,David B Swartwood,Setters (Irish)
+D00137,D,champion,,David B Swartwood,Setters (Irish)
+D00138,D,champion,,David B Swartwood,Setters (Irish)
+D00139,D,champion,,David B Swartwood,Setters (Irish)
+D00140,D,champion,,David B Swartwood,Setters (Irish)
+D00141,D,champion,,David B Swartwood,Setters (Irish)
+D00142,B,champion,,David B Swartwood,Setters (Irish)
+D00143,B,champion,,David B Swartwood,Setters (Irish)
+D00144,B,champion,,David B Swartwood,Setters (Irish)
+D00145,B,champion,,David B Swartwood,Setters (Irish)
+D00146,D,class,,David B Swartwood,Setters (Gordon)
+D00147,B,class,,David B Swartwood,Setters (Gordon)
+D00148,B,class,,David B Swartwood,Setters (Gordon)
+D00149,D,class,,Mrs. Shalisa D. Neely,Xoloitzcuintli
+D00150,D,champion,,Mrs. Shalisa D. Neely,Tibetan Spaniels
+D00151,D,champion,,Mrs. Shalisa D. Neely,Manchester Terriers (Toy)
+D00152,B,champion,,Mrs. Shalisa D. Neely,Toy Fox Terriers
+D00153,D,champion,,Mrs. Shalisa D. Neely,Schipperkes
+D00154,B,class,,Mrs. Shalisa D. Neely,Boston Terriers
+D00155,B,class,,Mrs. Shalisa D. Neely,Boston Terriers
+D00156,D,champion,,Mrs. Shalisa D. Neely,Boston Terriers
+D00157,D,champion,,Mrs. Shalisa D. Neely,Boston Terriers
+D00158,B,champion,,Mrs. Shalisa D. Neely,Boston Terriers
+D00159,D,class,,Mrs. Shalisa D. Neely,Russian Toys
+D00160,D,champion,,Mrs. Shalisa D. Neely,Russian Toys
+D00161,D,champion,,Mrs. Shalisa D. Neely,Russian Toys
+D00162,B,champion,,Mrs. Shalisa D. Neely,Russian Toys
+D00163,B,champion,,Mrs. Shalisa D. Neely,Russian Toys
+D00164,D,class,,Mrs. Shalisa D. Neely,Pugs
+D00165,B,class,,Mrs. Shalisa D. Neely,Pugs
+D00166,B,class,,Mrs. Shalisa D. Neely,Pugs
+D00167,B,class,,Mrs. Shalisa D. Neely,Pugs
+D00168,B,class,,Mrs. Shalisa D. Neely,Pugs
+D00169,B,class,,Mrs. Shalisa D. Neely,Pugs
+D00170,D,champion,,Mrs. Shalisa D. Neely,Pugs
+D00171,D,champion,,Mrs. Shalisa D. Neely,Pugs
+D00172,D,class,,Mrs. Shalisa D. Neely,Shiba Inu
+D00173,D,class,,Mrs. Shalisa D. Neely,Shiba Inu
+D00174,B,class,,Mrs. Shalisa D. Neely,Shiba Inu
+D00175,D,champion,,Mrs. Shalisa D. Neely,Shiba Inu
+D00176,D,class,,Mrs. Shalisa D. Neely,French Bulldogs
+D00177,D,class,,Mrs. Shalisa D. Neely,French Bulldogs
+D00178,D,class,,Mrs. Shalisa D. Neely,French Bulldogs
+D00179,D,class,,Mrs. Shalisa D. Neely,French Bulldogs
+D00180,D,class,,Mrs. Shalisa D. Neely,French Bulldogs
+D00181,B,class,,Mrs. Shalisa D. Neely,French Bulldogs
+D00182,B,class,,Mrs. Shalisa D. Neely,French Bulldogs
+D00183,B,class,,Mrs. Shalisa D. Neely,French Bulldogs
+D00184,B,class,,Mrs. Shalisa D. Neely,French Bulldogs
+D00185,D,champion,,Mrs. Shalisa D. Neely,French Bulldogs
+D00186,D,champion,,Mrs. Shalisa D. Neely,French Bulldogs
+D00187,B,champion,,Mrs. Shalisa D. Neely,French Bulldogs
+D00188,D,class,,Mrs. Shalisa D. Neely,Norwegian Lundehunds
+D00189,D,class,,Mrs. Shalisa D. Neely,Norwegian Lundehunds
+D00190,D,class,,Mrs. Shalisa D. Neely,Norwegian Lundehunds
+D00191,B,class,,Mrs. Shalisa D. Neely,Norwegian Lundehunds
+D00192,B,class,,Mrs. Shalisa D. Neely,Norwegian Lundehunds
+D00193,B,class,,Mrs. Shalisa D. Neely,Norwegian Lundehunds
+D00194,B,class,,Mrs. Shalisa D. Neely,Norwegian Lundehunds
+D00195,B,class,,Mrs. Shalisa D. Neely,Norwegian Lundehunds
+D00196,D,class,,Mrs. Shalisa D. Neely,Japanese Chin
+D00197,D,champion,,Mrs. Shalisa D. Neely,Japanese Chin
+D00198,B,champion,,Mrs. Shalisa D. Neely,American Eskimo Dogs
+D00199,D,class,,Mrs. Shalisa D. Neely,Coton de Tulear
+D00200,D,class,,Mrs. Shalisa D. Neely,Lowchen
+D00201,D,champion,,Mrs. Shalisa D. Neely,Lowchen
+D00202,B,champion,,Mrs. Shalisa D. Neely,Lowchen
+D00203,D,class,,Mrs. Shalisa D. Neely,Biewer Terriers
+D00204,B,class,,Mrs. Shalisa D. Neely,Havanese
+D00205,B,class,,Mrs. Shalisa D. Neely,Havanese
+D00206,D,champion,,Mrs. Shalisa D. Neely,Havanese
+D00207,D,champion,,Mrs. Shalisa D. Neely,Silky Terriers
+D00208,B,champion,,Mrs. Shalisa D. Neely,Silky Terriers
+D00209,D,class,,Mrs. Shalisa D. Neely,Yorkshire Terriers
+D00210,D,class,,Mrs. Shalisa D. Neely,Yorkshire Terriers
+D00211,B,class,,Mrs. Shalisa D. Neely,Lhasa Apsos
+D00212,B,class,,Mrs. Shalisa D. Neely,Lhasa Apsos
+D00213,B,champion,,Mrs. Shalisa D. Neely,Lhasa Apsos
+D00214,D,class,,Mrs. Shalisa D. Neely,Poodles (Miniature)
+D00215,B,class,,Mrs. Shalisa D. Neely,Poodles (Miniature)
+D00216,D,champion,,Mrs. Shalisa D. Neely,Poodles (Miniature)
+D00217,B,champion,,Mrs. Shalisa D. Neely,Poodles (Miniature)
+D00218,B,champion,,Mrs. Shalisa D. Neely,Poodles (Miniature)
+D00219,D,class,,Mrs. Shalisa D. Neely,Poodles (Toy)
+D00220,D,class,,Mrs. Shalisa D. Neely,Poodles (Toy)
+D00221,B,class,,Mrs. Shalisa D. Neely,Poodles (Toy)
+D00222,B,class,,Mrs. Shalisa D. Neely,Poodles (Toy)
+D00223,D,champion,,Mrs. Shalisa D. Neely,Poodles (Toy)
+D00224,D,champion,,Mrs. Shalisa D. Neely,Poodles (Toy)
+D00225,B,champion,,Mrs. Shalisa D. Neely,Tibetan Terriers
+D00226,B,class,,Mrs. Shalisa D. Neely,Bulldogs
+D00227,D,champion,,Mrs. Shalisa D. Neely,Chinese Shar-Pei
+D00228,B,champion,,Mrs. Shalisa D. Neely,Chinese Shar-Pei
+D00229,D,champion,,Mrs. Shalisa D. Neely,Chow Chows
+D00230,D,class,,Mrs. Shalisa D. Neely,Keeshonden
+D00231,D,class,,Mrs. Shalisa D. Neely,Keeshonden
+D00232,B,class,,Mrs. Shalisa D. Neely,Keeshonden
+D00233,B,class,,Mrs. Shalisa D. Neely,Keeshonden
+D00234,D,champion,,Mrs. Shalisa D. Neely,Keeshonden
+D00235,B,champion,,Mrs. Shalisa D. Neely,Keeshonden
+D00236,B,champion,,Mrs. Shalisa D. Neely,Dalmatians
+D00237,D,class,,Mrs. Shalisa D. Neely,Poodles (Standard)
+D00238,D,class,,Mrs. Shalisa D. Neely,Poodles (Standard)
+D00239,D,class,,Mrs. Shalisa D. Neely,Poodles (Standard)
+D00240,D,class,,Mrs. Shalisa D. Neely,Poodles (Standard)
+D00241,B,class,,Mrs. Shalisa D. Neely,Poodles (Standard)
+D00242,B,class,,Mrs. Shalisa D. Neely,Poodles (Standard)
+D00243,B,class,,Mrs. Shalisa D. Neely,Poodles (Standard)
+D00244,B,class,,Mrs. Shalisa D. Neely,Poodles (Standard)
+D00245,B,class,,Mrs. Shalisa D. Neely,Poodles (Standard)
+D00246,B,class,,Mrs. Shalisa D. Neely,Poodles (Standard)
+D00247,D,champion,,Mrs. Shalisa D. Neely,Poodles (Standard)
+D00248,D,champion,,Mrs. Shalisa D. Neely,Poodles (Standard)
+D00249,D,champion,,Mrs. Shalisa D. Neely,Poodles (Standard)
+D00250,B,champion,,Mrs. Shalisa D. Neely,Poodles (Standard)
+D00251,B,champion,,Mrs. Shalisa D. Neely,Poodles (Standard)
+D00252,D,class,,Ms. Linda Robey,Doberman Pinschers
+D00253,D,class,,Ms. Linda Robey,Doberman Pinschers
+D00254,D,class,,Ms. Linda Robey,Doberman Pinschers
+D00255,D,class,,Ms. Linda Robey,Doberman Pinschers
+D00256,D,class,,Ms. Linda Robey,Doberman Pinschers
+D00257,D,class,,Ms. Linda Robey,Doberman Pinschers
+D00258,B,class,,Ms. Linda Robey,Doberman Pinschers
+D00259,B,class,,Ms. Linda Robey,Doberman Pinschers
+D00260,B,class,,Ms. Linda Robey,Doberman Pinschers
+D00261,B,class,,Ms. Linda Robey,Doberman Pinschers
+D00262,B,class,,Ms. Linda Robey,Doberman Pinschers
+D00263,B,class,,Ms. Linda Robey,Doberman Pinschers
+D00264,B,class,,Ms. Linda Robey,Doberman Pinschers
+D00265,B,class,,Ms. Linda Robey,Doberman Pinschers
+D00266,B,class,,Ms. Linda Robey,Doberman Pinschers
+D00267,B,class,,Ms. Linda Robey,Doberman Pinschers
+D00268,B,champion,,Ms. Linda Robey,Doberman Pinschers
+D00269,B,champion,,Ms. Linda Robey,Doberman Pinschers
+D00270,B,champion,,Ms. Linda Robey,Doberman Pinschers
+D00271,B,champion,,Ms. Linda Robey,Doberman Pinschers
+D00272,B,champion,,Ms. Linda Robey,Doberman Pinschers
+D00273,B,champion,,Ms. Linda Robey,Doberman Pinschers
+D00274,B,class,,Ms. Linda Robey,Berger Picards
+D00275,B,class,,Ms. Linda Robey,Berger Picards
+D00276,B,class,,Ms. Linda Robey,Berger Picards
+D00277,B,class,,Ms. Linda Robey,Berger Picards
+D00278,B,champion,,Ms. Linda Robey,Berger Picards
+D00279,D,class,,Ms. Linda Robey,German Shepherd Dogs
+D00280,D,class,,Ms. Linda Robey,German Shepherd Dogs
+D00281,D,class,,Ms. Linda Robey,German Shepherd Dogs
+D00282,D,class,,Ms. Linda Robey,German Shepherd Dogs
+D00283,B,class,,Ms. Linda Robey,German Shepherd Dogs
+D00284,B,class,,Ms. Linda Robey,German Shepherd Dogs
+D00285,B,class,,Ms. Linda Robey,German Shepherd Dogs
+D00286,B,champion,,Ms. Linda Robey,German Shepherd Dogs
+D00287,B,champion,,Ms. Linda Robey,German Shepherd Dogs
+D00288,D,class,,Ms. Linda Robey,Australian Shepherds
+D00289,D,class,,Ms. Linda Robey,Australian Shepherds
+D00290,D,class,,Ms. Linda Robey,Australian Shepherds
+D00291,D,class,,Ms. Linda Robey,Australian Shepherds
+D00292,D,class,,Ms. Linda Robey,Australian Shepherds
+D00293,D,class,,Ms. Linda Robey,Australian Shepherds
+D00294,D,class,,Ms. Linda Robey,Australian Shepherds
+D00295,B,class,,Ms. Linda Robey,Australian Shepherds
+D00296,B,class,,Ms. Linda Robey,Australian Shepherds
+D00297,B,class,,Ms. Linda Robey,Australian Shepherds
+D00298,B,class,,Ms. Linda Robey,Australian Shepherds
+D00299,B,class,,Ms. Linda Robey,Australian Shepherds
+D00300,D,champion,,Ms. Linda Robey,Australian Shepherds
+D00301,D,champion,,Ms. Linda Robey,Australian Shepherds
+D00302,D,champion,,Ms. Linda Robey,Australian Shepherds
+D00303,D,champion,,Ms. Linda Robey,Australian Shepherds
+D00304,B,champion,,Ms. Linda Robey,Australian Shepherds
+D00305,B,champion,,Ms. Linda Robey,Australian Shepherds
+D00306,D,champion,,Ms. Linda Robey,Beaucerons
+D00307,B,champion,,Ms. Linda Robey,Bearded Collies
+D00308,D,class,,Ms. Linda Robey,Border Collies
+D00309,D,class,,Ms. Linda Robey,Border Collies
+D00310,B,class,,Ms. Linda Robey,Border Collies
+D00311,B,champion,,Ms. Linda Robey,Border Collies
+D00312,D,class,,Ms. Linda Robey,Bouviers des Flandres
+D00313,D,class,,Ms. Linda Robey,Bouviers des Flandres
+D00314,B,class,,Ms. Linda Robey,Bouviers des Flandres
+D00315,D,champion,,Ms. Linda Robey,Bouviers des Flandres
+D00316,D,class,,Ms. Linda Robey,Belgian Tervuren
+D00317,D,class,,Ms. Linda Robey,Belgian Tervuren
+D00318,D,class,,Ms. Linda Robey,Belgian Tervuren
+D00319,D,class,,Ms. Linda Robey,Belgian Tervuren
+D00320,B,class,,Ms. Linda Robey,Belgian Tervuren
+D00321,B,class,,Ms. Linda Robey,Belgian Tervuren
+D00322,B,class,,Ms. Linda Robey,Belgian Tervuren
+D00323,B,class,,Ms. Linda Robey,Belgian Tervuren
+D00324,B,class,,Ms. Linda Robey,Belgian Tervuren
+D00325,B,class,,Ms. Linda Robey,Belgian Tervuren
+D00326,B,class,,Ms. Linda Robey,Belgian Tervuren
+D00327,B,class,,Ms. Linda Robey,Belgian Tervuren
+D00328,D,champion,,Ms. Linda Robey,Belgian Tervuren
+D00329,D,champion,,Ms. Linda Robey,Belgian Tervuren
+D00330,D,champion,,Ms. Linda Robey,Belgian Tervuren
+D00331,B,champion,,Ms. Linda Robey,Belgian Tervuren
+D00332,B,champion,,Ms. Linda Robey,Belgian Tervuren
+D00333,B,class,,Ms. Linda Robey,Collies (Smooth)
+D00334,D,champion,,Ms. Linda Robey,Collies (Smooth)
+D00335,D,class,,Ms. Linda Robey,Collies (Rough)
+D00336,D,class,,Ms. Linda Robey,Collies (Rough)
+D00337,D,class,,Ms. Linda Robey,Collies (Rough)
+D00338,B,class,,Ms. Linda Robey,Collies (Rough)
+D00339,B,class,,Ms. Linda Robey,Collies (Rough)
+D00340,B,class,,Ms. Linda Robey,Collies (Rough)
+D00341,B,class,,Ms. Linda Robey,Collies (Rough)
+D00342,B,class,,Ms. Linda Robey,Collies (Rough)
+D00343,B,champion,,Ms. Linda Robey,Collies (Rough)
+D00344,D,champion,,Ms. Linda Robey,Akitas
+D00345,D,champion,,Ms. Linda Robey,Akitas
+D00346,D,champion,,Ms. Linda Robey,Akitas
+D00347,B,champion,,Ms. Linda Robey,Akitas
+D00348,D,class,,Ms. Linda Robey,Cardigan Welsh Corgis
+D00349,D,class,,Ms. Linda Robey,Cardigan Welsh Corgis
+D00350,B,class,,Ms. Linda Robey,Cardigan Welsh Corgis
+D00351,B,class,,Ms. Linda Robey,Cardigan Welsh Corgis
+D00352,B,class,,Ms. Linda Robey,Cardigan Welsh Corgis
+D00353,B,class,,Ms. Linda Robey,Cardigan Welsh Corgis
+D00354,B,class,,Ms. Linda Robey,Cardigan Welsh Corgis
+D00355,D,champion,,Ms. Linda Robey,Cardigan Welsh Corgis
+D00356,D,champion,,Ms. Linda Robey,Cardigan Welsh Corgis
+D00357,D,champion,,Ms. Linda Robey,Cardigan Welsh Corgis
+D00358,B,champion,,Ms. Linda Robey,Cardigan Welsh Corgis
+D00359,D,champion,,Ms. Linda Robey,Swedish Vallhunds
+D00360,D,class,,Ms. Linda Robey,Miniature American Shepherds
+D00361,D,champion,,Ms. Linda Robey,Miniature American Shepherds
+D00362,D,class,,Ms. Linda Robey,Shetland Sheepdogs
+D00363,B,class,,Ms. Linda Robey,Shetland Sheepdogs
+D00364,B,class,,Ms. Linda Robey,Shetland Sheepdogs
+D00365,B,class,,Ms. Linda Robey,Pembroke Welsh Corgis
+D00366,B,class,,Ms. Linda Robey,Pembroke Welsh Corgis
+D00367,B,class,,Ms. Linda Robey,Pembroke Welsh Corgis
+D00368,B,class,,Ms. Linda Robey,Pembroke Welsh Corgis
+D00369,D,champion,,Ms. Linda Robey,Pembroke Welsh Corgis
+D00370,B,champion,,Ms. Linda Robey,Pembroke Welsh Corgis
+D00371,D,class,,Ms. Linda Robey,Old English Sheepdogs
+D00372,D,class,,Ms. Linda Robey,Old English Sheepdogs
+D00373,D,class,,Ms. Linda Robey,Old English Sheepdogs
+D00374,B,class,,Ms. Linda Robey,Old English Sheepdogs
+D00375,D,champion,,Ms. Linda Robey,Old English Sheepdogs
+D00376,D,champion,,Ms. Linda Robey,Mudik
+D00377,D,class,,Ms. Linda Robey,Spanish Water Dogs
+D00378,B,champion,,Ms. Linda Robey,Spanish Water Dogs
+D00379,D,class,,Ms. Linda Robey,Icelandic Sheepdogs
+D00380,B,class,,Ms. Linda Robey,Icelandic Sheepdogs
+D00381,D,champion,,Ms. Linda Robey,Icelandic Sheepdogs
+D00382,D,champion,,Ms. Linda Robey,Icelandic Sheepdogs
+D00383,B,champion,,Ms. Linda Robey,Icelandic Sheepdogs
+D00384,D,class,,Mr. Timothy Catterson,Basset Hounds
+D00385,D,class,,Mr. Timothy Catterson,Basset Hounds
+D00386,D,class,,Mr. Timothy Catterson,Basset Hounds
+D00387,B,class,,Mr. Timothy Catterson,Basset Hounds
+D00388,B,class,,Mr. Timothy Catterson,Basset Hounds
+D00389,B,class,,Mr. Timothy Catterson,Basset Hounds
+D00390,B,class,,Mr. Timothy Catterson,Basset Hounds
+D00391,B,class,,Mr. Timothy Catterson,Basset Hounds
+D00392,D,class,,Mr. Timothy Catterson,Whippets
+D00393,D,class,,Mr. Timothy Catterson,Whippets
+D00394,D,class,,Mr. Timothy Catterson,Whippets
+D00395,B,class,,Mr. Timothy Catterson,Whippets
+D00396,B,class,,Mr. Timothy Catterson,Whippets
+D00397,B,class,,Mr. Timothy Catterson,Whippets
+D00398,D,champion,,Mr. Timothy Catterson,Whippets
+D00399,D,champion,,Mr. Timothy Catterson,Whippets
+D00400,B,champion,,Mr. Timothy Catterson,Whippets
+D00401,B,class,,Mr. Timothy Catterson,Spaniels (Clumber)
+D00402,B,class,,Mr. Timothy Catterson,Spaniels (Clumber)
+D00403,B,class,,Mr. Timothy Catterson,Spaniels (Clumber)
+D00404,B,class,,Mr. Timothy Catterson,Spaniels (Clumber)
+D00405,B,class,,Mr. Timothy Catterson,Spaniels (Clumber)
+D00406,B,class,,Mr. Timothy Catterson,Spaniels (Clumber)
+D00407,B,class,,Mr. Timothy Catterson,Spaniels (Clumber)
+D00408,D,champion,,Mr. Timothy Catterson,Spaniels (Clumber)
+D00409,D,champion,,Mr. Timothy Catterson,Spaniels (Clumber)
+D00410,D,champion,,Mr. Timothy Catterson,Spaniels (Clumber)
+D00411,B,champion,,Mr. Timothy Catterson,Spaniels (Clumber)
+D00412,B,class,,Mr. Timothy Catterson,Grand Basset Griffon Vendeens
+D00413,D,champion,,Mr. Timothy Catterson,Harriers
+D00414,D,class,,Mr. Timothy Catterson,Irish Wolfhounds
+D00415,B,class,,Mr. Timothy Catterson,Norwegian Elkhounds
+D00416,D,champion,,Mr. Timothy Catterson,Otterhounds
+D00417,D,champion,,Mr. Timothy Catterson,Borzois
+D00418,B,class,,Mr. Timothy Catterson,Beagles (over 13 in.)
+D00419,D,class,,Mr. Timothy Catterson,Basenjis
+D00420,B,class,,Mr. Timothy Catterson,Basenjis
+D00421,B,class,,Mr. Timothy Catterson,Basenjis
+D00422,B,champion,,Mr. Timothy Catterson,Basenjis
+D00423,D,class,,Mr. Timothy Catterson,Dachshunds (Longhaired)
+D00424,D,class,,Mr. Timothy Catterson,Dachshunds (Longhaired)
+D00425,D,class,,Mr. Timothy Catterson,Dachshunds (Longhaired)
+D00426,B,class,,Mr. Timothy Catterson,Dachshunds (Longhaired)
+D00427,B,class,,Mr. Timothy Catterson,Dachshunds (Longhaired)
+D00428,B,class,,Mr. Timothy Catterson,Dachshunds (Longhaired)
+D00429,B,class,,Mr. Timothy Catterson,Dachshunds (Longhaired)
+D00430,B,class,,Mr. Timothy Catterson,Dachshunds (Longhaired)
+D00431,D,champion,,Mr. Timothy Catterson,Dachshunds (Longhaired)
+D00432,B,champion,,Mr. Timothy Catterson,Dachshunds (Longhaired)
+D00433,B,champion,,Mr. Timothy Catterson,Dachshunds (Longhaired)
+D00434,B,champion,,Mr. Timothy Catterson,Dachshunds (Longhaired)
+D00435,D,class,,Mr. Timothy Catterson,Dachshunds (Smooth)
+D00436,D,class,,Mr. Timothy Catterson,Dachshunds (Smooth)
+D00437,B,class,,Mr. Timothy Catterson,Dachshunds (Smooth)
+D00438,B,class,,Mr. Timothy Catterson,Dachshunds (Smooth)
+D00439,B,class,,Mr. Timothy Catterson,Dachshunds (Smooth)
+D00440,B,class,,Mr. Timothy Catterson,Dachshunds (Smooth)
+D00441,B,class,,Mr. Timothy Catterson,Dachshunds (Smooth)
+D00442,B,class,,Mr. Timothy Catterson,Dachshunds (Smooth)
+D00443,D,champion,,Mr. Timothy Catterson,Dachshunds (Smooth)
+D00444,D,champion,,Mr. Timothy Catterson,Dachshunds (Smooth)
+D00445,D,champion,,Mr. Timothy Catterson,Dachshunds (Smooth)
+D00446,D,class,,Mr. Timothy Catterson,Dachshunds (Wirehaired)
+D00447,D,class,,Mr. Timothy Catterson,Dachshunds (Wirehaired)
+D00448,D,class,,Mr. Timothy Catterson,Dachshunds (Wirehaired)
+D00449,D,class,,Mr. Timothy Catterson,Dachshunds (Wirehaired)
+D00450,B,class,,Mr. Timothy Catterson,Dachshunds (Wirehaired)
+D00451,B,class,,Mr. Timothy Catterson,Dachshunds (Wirehaired)
+D00452,D,champion,,Mr. Timothy Catterson,Dachshunds (Wirehaired)
+D00453,D,champion,,Mr. Timothy Catterson,Dachshunds (Wirehaired)
+D00454,D,champion,,Mr. Timothy Catterson,Dachshunds (Wirehaired)
+D00455,B,champion,,Mr. Timothy Catterson,Dachshunds (Wirehaired)
+D00456,B,class,,Mr. Timothy Catterson,Rhodesian Ridgebacks
+D00457,B,class,,Mr. Timothy Catterson,Rhodesian Ridgebacks
+D00458,B,class,,Mr. Timothy Catterson,Rhodesian Ridgebacks
+D00459,D,champion,,Mr. Timothy Catterson,Rhodesian Ridgebacks
+D00460,D,champion,,Mr. Timothy Catterson,Rhodesian Ridgebacks
+D00461,B,champion,,Mr. Timothy Catterson,Rhodesian Ridgebacks
+D00462,B,champion,,Mr. Timothy Catterson,Rhodesian Ridgebacks
+D00463,D,class,,Mr. Timothy Catterson,Brittanys
+D00464,B,class,,Mr. Timothy Catterson,Brittanys
+D00465,B,class,,Mr. Timothy Catterson,Brittanys
+D00466,D,champion,,Mr. Timothy Catterson,Brittanys
+D00467,D,champion,,Mr. Timothy Catterson,Brittanys
+D00468,D,champion,,Mr. Timothy Catterson,Brittanys
+D00469,D,champion,,Mr. Timothy Catterson,Brittanys
+D00470,D,champion,,Mr. Timothy Catterson,Brittanys
+D00471,B,champion,,Mr. Timothy Catterson,Brittanys
+D00472,D,class,,Mr. John C Ramirez,Rottweilers
+D00473,D,class,,Mr. John C Ramirez,Rottweilers
+D00474,D,champion,,Mr. John C Ramirez,Rottweilers
+D00475,D,class,,Mr. John C Ramirez,Mastiffs
+D00476,D,champion,,Mr. John C Ramirez,Mastiffs
+D00477,B,champion,,Mr. John C Ramirez,Mastiffs
+D00478,D,class,,Mr. John C Ramirez,Boxers
+D00479,D,class,,Mr. John C Ramirez,Boxers
+D00480,B,class,,Mr. John C Ramirez,Boxers
+D00481,B,champion,,Mr. John C Ramirez,Boxers
+D00482,B,class,,Mr. John C Ramirez,Bullmastiffs
+D00483,B,class,,Mr. John C Ramirez,Bullmastiffs
+D00484,D,champion,,Mr. John C Ramirez,Bullmastiffs
+D00485,D,champion,,Mr. John C Ramirez,Bullmastiffs
+D00486,B,champion,,Mr. John C Ramirez,Bullmastiffs
+D00487,D,class,,Mr. John C Ramirez,Danish-Swedish Farmdogs
+D00488,D,class,,Mr. John C Ramirez,Danish-Swedish Farmdogs
+D00489,D,class,,Mr. John C Ramirez,Danish-Swedish Farmdogs
+D00490,D,class,,Mr. John C Ramirez,Danish-Swedish Farmdogs
+D00491,B,class,,Mr. John C Ramirez,Danish-Swedish Farmdogs
+D00492,B,class,,Mr. John C Ramirez,Danish-Swedish Farmdogs
+D00493,B,class,,Mr. John C Ramirez,Danish-Swedish Farmdogs
+D00494,B,class,,Mr. John C Ramirez,Danish-Swedish Farmdogs
+D00495,B,champion,,Mr. John C Ramirez,Danish-Swedish Farmdogs
+D00496,B,champion,,Mr. John C Ramirez,Danish-Swedish Farmdogs
+D00497,B,champion,,Mr. John C Ramirez,Danish-Swedish Farmdogs
+D00498,B,champion,,Mr. John C Ramirez,Danish-Swedish Farmdogs
+D00499,B,class,,Mr. John C Ramirez,Leonbergers
+D00500,D,champion,,Mr. John C Ramirez,Leonbergers
+D00501,D,class,,Mr. John C Ramirez,Dogues de Bordeaux
+D00502,D,champion,,Mr. John C Ramirez,Dogues de Bordeaux
+D00503,D,champion,,Mr. John C Ramirez,Dogues de Bordeaux
+D00504,B,champion,,Mr. John C Ramirez,Dogues de Bordeaux
+D00505,D,class,,Mr. John C Ramirez,Cane Corso
+D00506,D,class,,Mr. John C Ramirez,Cane Corso
+D00507,B,class,,Mr. John C Ramirez,Cane Corso
+D00508,B,class,,Mr. John C Ramirez,Cane Corso
+D00509,B,class,,Mr. John C Ramirez,Cane Corso
+D00510,B,class,,Mr. John C Ramirez,Cane Corso
+D00511,D,champion,,Mr. John C Ramirez,Cane Corso
+D00512,B,champion,,Mr. John C Ramirez,Cane Corso
+D00513,D,class,,Mr. John C Ramirez,Great Danes
+D00514,D,class,,Mr. John C Ramirez,Great Danes
+D00515,D,class,,Mr. John C Ramirez,Great Danes
+D00516,D,class,,Mr. John C Ramirez,Great Danes
+D00517,D,class,,Mr. John C Ramirez,Great Danes
+D00518,B,class,,Mr. John C Ramirez,Great Danes
+D00519,B,class,,Mr. John C Ramirez,Great Danes
+D00520,B,class,,Mr. John C Ramirez,Great Danes
+D00521,B,class,,Mr. John C Ramirez,Great Danes
+D00522,D,champion,,Mr. John C Ramirez,Great Danes
+D00523,B,champion,,Mr. John C Ramirez,Great Danes
+D00524,B,champion,,Mr. John C Ramirez,Great Danes
+D00525,B,champion,,Mr. John C Ramirez,Great Danes
+D00526,B,class,,Mr. John C Ramirez,Saint Bernards
+D00527,B,champion,,Mr. John C Ramirez,Giant Schnauzers
+D00528,D,class,,Mr. John C Ramirez,Alaskan Malamutes
+D00529,D,champion,,Mr. John C Ramirez,Alaskan Malamutes
+D00530,D,champion,,Mr. John C Ramirez,Alaskan Malamutes
+D00531,D,champion,,Mr. John C Ramirez,Alaskan Malamutes
+D00532,B,champion,,Mr. John C Ramirez,Alaskan Malamutes
+D00533,D,class,,Mr. John C Ramirez,Bernese Mountain Dogs
+D00534,D,class,,Mr. John C Ramirez,Bernese Mountain Dogs
+D00535,B,class,,Mr. John C Ramirez,Bernese Mountain Dogs
+D00536,B,class,,Mr. John C Ramirez,Bernese Mountain Dogs
+D00537,D,champion,,Mr. John C Ramirez,Bernese Mountain Dogs
+D00538,D,champion,,Mr. John C Ramirez,Bernese Mountain Dogs
+D00539,D,class,,Mr. John C Ramirez,Portuguese Water Dogs
+D00540,B,class,,Mr. John C Ramirez,Portuguese Water Dogs
+D00541,B,class,,Mr. John C Ramirez,Portuguese Water Dogs
+D00542,B,class,,Mr. John C Ramirez,Portuguese Water Dogs
+D00543,B,class,,Mr. John C Ramirez,Portuguese Water Dogs
+D00544,B,class,,Mr. John C Ramirez,Portuguese Water Dogs
+D00545,B,class,,Mr. John C Ramirez,Portuguese Water Dogs
+D00546,B,class,,Mr. John C Ramirez,Portuguese Water Dogs
+D00547,D,champion,,Mr. John C Ramirez,Portuguese Water Dogs
+D00548,B,champion,,Mr. John C Ramirez,Portuguese Water Dogs
+D00549,B,champion,,Mr. John C Ramirez,Portuguese Water Dogs
+D00550,D,class,,Mr. John C Ramirez,Samoyeds
+D00551,B,class,,Mr. John C Ramirez,Samoyeds
+D00552,B,class,,Mr. John C Ramirez,Samoyeds
+D00553,B,class,,Mr. John C Ramirez,Samoyeds
+D00554,D,champion,,Mr. John C Ramirez,Samoyeds
+D00555,D,champion,,Mr. John C Ramirez,Samoyeds
+D00556,D,champion,,Mr. John C Ramirez,Samoyeds
+D00557,D,champion,,Mr. John C Ramirez,Samoyeds
+D00558,B,champion,,Mr. John C Ramirez,Samoyeds
+D00559,B,champion,,Mr. John C Ramirez,Samoyeds
+D00560,D,class,,Mr. John C Ramirez,Siberian Huskies
+D00561,B,class,,Mr. John C Ramirez,Siberian Huskies
+D00562,B,class,,Mr. John C Ramirez,Siberian Huskies
+D00563,B,class,,Mr. John C Ramirez,Siberian Huskies
+D00564,D,champion,,Mr. John C Ramirez,Siberian Huskies
+D00565,B,champion,,Mr. John C Ramirez,Siberian Huskies
+D00566,B,champion,,Mr. John C Ramirez,Siberian Huskies
+D00567,B,champion,,David B Swartwood,Bull Terriers (White)
+D00568,B,class,,David B Swartwood,Bull Terriers (Colored)
+D00569,B,class,,David B Swartwood,Bull Terriers (Colored)
+D00570,D,champion,,David B Swartwood,Miniature Bull Terriers
+D00571,D,champion,,David B Swartwood,American Staffordshire Terriers
+D00572,D,champion,,David B Swartwood,American Staffordshire Terriers
+D00573,B,champion,,David B Swartwood,American Staffordshire Terriers
+D00574,D,class,,David B Swartwood,Staffordshire Bull Terriers
+D00575,B,class,,David B Swartwood,Staffordshire Bull Terriers
+D00576,D,champion,,David B Swartwood,Staffordshire Bull Terriers
+D00577,D,champion,,David B Swartwood,Staffordshire Bull Terriers
+D00578,B,champion,,David B Swartwood,Staffordshire Bull Terriers
+D00579,D,class,,David B Swartwood,Australian Terriers
+D00580,D,class,,David B Swartwood,Australian Terriers
+D00581,B,class,,David B Swartwood,Australian Terriers
+D00582,B,class,,David B Swartwood,Australian Terriers
+D00583,B,class,,David B Swartwood,Australian Terriers
+D00584,B,class,,David B Swartwood,Australian Terriers
+D00585,B,class,,David B Swartwood,Australian Terriers
+D00586,B,class,,David B Swartwood,Australian Terriers
+D00587,B,class,,David B Swartwood,Australian Terriers
+D00588,B,class,,David B Swartwood,Australian Terriers
+D00589,B,class,,David B Swartwood,Australian Terriers
+D00590,D,champion,,David B Swartwood,Australian Terriers
+D00591,D,champion,,David B Swartwood,Australian Terriers
+D00592,B,champion,,David B Swartwood,Australian Terriers
+D00593,B,champion,,David B Swartwood,Australian Terriers
+D00594,D,class,,David B Swartwood,Dandie Dinmont Terriers
+D00595,B,champion,,David B Swartwood,Norfolk Terriers
+D00596,D,class,,David B Swartwood,American Hairless Terriers
+D00597,D,champion,,David B Swartwood,American Hairless Terriers
+D00598,D,class,,David B Swartwood,Bedlington Terriers
+D00599,D,champion,,David B Swartwood,Bedlington Terriers
+D00600,B,champion,,David B Swartwood,Bedlington Terriers
+D00601,D,class,,David B Swartwood,Border Terriers
+D00602,B,class,,David B Swartwood,Border Terriers
+D00603,B,class,,David B Swartwood,Border Terriers
+D00604,B,class,,David B Swartwood,Border Terriers
+D00605,D,champion,,David B Swartwood,Border Terriers
+D00606,B,champion,,David B Swartwood,Border Terriers
+D00607,D,class,,David B Swartwood,Scottish Terriers
+D00608,B,class,,David B Swartwood,Scottish Terriers
+D00609,B,class,,David B Swartwood,Scottish Terriers
+D00610,D,champion,,David B Swartwood,Scottish Terriers
+D00611,D,champion,,David B Swartwood,Scottish Terriers
+D00612,B,champion,,David B Swartwood,Scottish Terriers
+D00613,B,champion,,David B Swartwood,Scottish Terriers
+D00614,B,champion,,David B Swartwood,Scottish Terriers
+D00615,B,class,,David B Swartwood,West Highland White Terriers
+D00616,B,class,,David B Swartwood,West Highland White Terriers
+D00617,B,class,,David B Swartwood,West Highland White Terriers
+D00618,B,class,,David B Swartwood,West Highland White Terriers
+D00619,B,class,,David B Swartwood,West Highland White Terriers
+D00620,B,class,,David B Swartwood,West Highland White Terriers
+D00621,D,class,,Mr. Thomas Nesbitt,Chinese Crested
+D00622,D,class,,Mr. Thomas Nesbitt,Chinese Crested
+D00623,D,class,,Mr. Thomas Nesbitt,Chinese Crested
+D00624,B,class,,Mr. Thomas Nesbitt,Chinese Crested
+D00625,D,champion,,Mr. Thomas Nesbitt,Chinese Crested
+D00626,D,champion,,Mr. Thomas Nesbitt,Chinese Crested
+D00627,B,champion,,Mr. Thomas Nesbitt,Chinese Crested
+D00628,D,class,,Mr. Thomas Nesbitt,Pomeranians
+D00629,D,class,,Mr. Thomas Nesbitt,Pomeranians
+D00630,B,class,,Mr. Thomas Nesbitt,Pomeranians
+D00631,B,class,,Mr. Thomas Nesbitt,Pomeranians
+D00632,D,champion,,Mr. Thomas Nesbitt,Pomeranians
+D00633,D,champion,,Mr. Thomas Nesbitt,Pomeranians
+D00634,B,champion,,Mr. Thomas Nesbitt,Pomeranians
+D00635,D,class,,Mr. Thomas Nesbitt,Shih Tzu
+D00636,D,class,,Mr. Thomas Nesbitt,Shih Tzu
+D00637,D,class,,Mr. Thomas Nesbitt,Shih Tzu
+D00638,B,class,,Mr. Thomas Nesbitt,Shih Tzu
+D00639,B,class,,Mr. Thomas Nesbitt,Shih Tzu
+D00640,B,class,,Mr. Thomas Nesbitt,Shih Tzu
+D00641,B,class,,Mr. Thomas Nesbitt,Shih Tzu
+D00642,B,class,,Mr. Thomas Nesbitt,Shih Tzu
+D00643,D,champion,,Mr. Thomas Nesbitt,Shih Tzu
+D00644,B,class,,Mr. Thomas Nesbitt,Chihuahuas (Smooth Coat)
+D00645,B,class,,Mr. Thomas Nesbitt,Chihuahuas (Smooth Coat)
+D00646,B,class,,Mr. Thomas Nesbitt,Chihuahuas (Smooth Coat)
+D00647,D,champion,,Mr. Thomas Nesbitt,Chihuahuas (Smooth Coat)
+D00648,D,class,,Mr. Thomas Nesbitt,Chihuahuas (Long Coat)
+D00649,D,class,,Mr. Thomas Nesbitt,Chihuahuas (Long Coat)
+D00650,B,class,,Mr. Thomas Nesbitt,Chihuahuas (Long Coat)
+D00651,B,champion,,Mr. Thomas Nesbitt,Chihuahuas (Long Coat)
+D00652,B,class,,Mr. Thomas Nesbitt,Papillons
+D00653,B,class,,Mr. Thomas Nesbitt,Papillons
+D00654,D,champion,,Mr. Thomas Nesbitt,Papillons
+D00655,D,champion,,Mr. Thomas Nesbitt,Papillons
+D00656,D,champion,,Mr. Thomas Nesbitt,Papillons
+D00657,B,champion,,Mr. Thomas Nesbitt,Papillons
+D00658,D,class,,Mr. Thomas Nesbitt,Cavalier King Charles Spaniels
+D00659,D,class,,Mr. Thomas Nesbitt,Cavalier King Charles Spaniels
+D00660,D,class,,Mr. Thomas Nesbitt,Cavalier King Charles Spaniels
+D00661,D,class,,Mr. Thomas Nesbitt,Cavalier King Charles Spaniels
+D00662,B,class,,Mr. Thomas Nesbitt,Cavalier King Charles Spaniels
+D00663,B,class,,Mr. Thomas Nesbitt,Cavalier King Charles Spaniels
+D00664,B,class,,Mr. Thomas Nesbitt,Cavalier King Charles Spaniels
+D00665,B,class,,Mr. Thomas Nesbitt,Cavalier King Charles Spaniels
+D00666,B,class,,Mr. Thomas Nesbitt,Cavalier King Charles Spaniels
+D00667,D,champion,,Mr. Thomas Nesbitt,Cavalier King Charles Spaniels
+D00668,D,champion,,Mr. Thomas Nesbitt,Cavalier King Charles Spaniels
+D00669,D,champion,,Mr. Thomas Nesbitt,Cavalier King Charles Spaniels
+D00670,D,champion,,Mr. Thomas Nesbitt,Cavalier King Charles Spaniels
+D00671,D,champion,,Mr. Thomas Nesbitt,Cavalier King Charles Spaniels
+D00672,B,champion,,Mr. Thomas Nesbitt,Cavalier King Charles Spaniels
+D00673,B,champion,,Mr. Thomas Nesbitt,Cavalier King Charles Spaniels
+D00674,D,champion,,David B Swartwood,Glen of Imaal Terriers
+D00675,D,champion,,David B Swartwood,Glen of Imaal Terriers
+D00676,D,champion,,David B Swartwood,Cairn Terriers
+D00677,B,champion,,David B Swartwood,Cairn Terriers
+D00678,D,class,,David B Swartwood,Kerry Blue Terriers
+D00679,B,champion,,David B Swartwood,Kerry Blue Terriers
+D00680,D,champion,,David B Swartwood,Soft Coated Wheaten Terriers
+D00681,B,champion,,David B Swartwood,Soft Coated Wheaten Terriers
+D00682,D,class,,David B Swartwood,Airedale Terriers
+D00683,B,class,,David B Swartwood,Airedale Terriers
+D00684,D,champion,,David B Swartwood,Airedale Terriers
+D00685,D,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00686,D,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00687,D,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00688,D,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00689,D,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00690,D,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00691,D,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00692,D,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00693,D,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00694,D,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00695,D,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00696,D,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00697,B,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00698,B,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00699,B,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00700,B,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00701,B,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00702,B,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00703,B,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00704,B,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00705,B,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00706,B,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00707,B,class,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00708,,nonregular,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00709,,nonregular,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00710,,nonregular,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00711,,nonregular,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00712,,nonregular,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00713,,nonregular,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00714,D,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00715,D,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00716,D,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00717,D,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00718,D,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00719,D,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00720,D,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00721,D,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00722,D,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00723,D,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00724,D,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00725,D,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00726,D,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00727,D,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00728,B,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00729,B,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00730,B,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00731,B,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00732,B,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00733,B,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00734,B,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00735,B,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00736,B,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00737,B,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00738,B,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00739,B,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00740,B,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00741,B,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00742,B,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00743,B,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00744,B,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)
+D00745,B,champion,,Mrs. Donna J Buxton,Spaniels (Welsh Springer)

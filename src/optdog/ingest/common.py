@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import re
 from collections import defaultdict
+from collections.abc import Callable
 from dataclasses import dataclass, field, replace
 from pathlib import Path
 
@@ -150,14 +151,25 @@ class RawEvent:
     counts: EntryCounts | None = None
 
 
-def cross_check_index(report: ParseReport, blocks: list[RawBlock], index: list[IndexRow]) -> None:
-    """Compare the back-of-program breed index with the parsed ring listings (every event)."""
+def cross_check_index(
+    report: ParseReport,
+    blocks: list[RawBlock],
+    index: list[IndexRow],
+    key: Callable[[str], str] | None = None,
+    count: Callable[[RawEvent], int] | None = None,
+) -> None:
+    """Compare the back-of-program breed index with the parsed ring listings (every event).
+
+    ``key`` matches a name in the index with one in the listings (default: ``name_key``); ``count``
+    is what the index counts for a listed event (default: its entries)."""
     from optdog.breeds import name_key
 
+    key = key or name_key
+    count = count or (lambda e: e.entries)
     rows = defaultdict(list)
     for rb in blocks:
         for e in rb.events:
-            rows[name_key(e.name)].append((e, rb))
+            rows[key(e.name)].append((e, rb))
     matched = 0
     skip = re.compile(
         r"(Junior|Intermediate|Senior|Master) Class|Novice|Open Class|Utility|Graduate|Preferred|Versatility|"
@@ -166,21 +178,23 @@ def cross_check_index(report: ParseReport, blocks: list[RawBlock], index: list[I
     )
     index = [row for row in index if not skip.search(row.name)]
     for row in index:
-        key = name_key(row.name)
-        cands = rows.get(key) or [v for k, vs in rows.items() if k.startswith(key) or key.startswith(k) for v in vs]
+        k_row = key(row.name)
+        cands = rows.get(k_row) or [
+            v for k, vs in rows.items() if k.startswith(k_row) or k_row.startswith(k) for v in vs
+        ]
         if not cands:
             report.index_mismatches.append(
                 f"index lists {row.name!r} ({row.entries}, ring {row.ring}) but listings do not"
             )
             continue
-        ok = [(e, rb) for e, rb in cands if e.entries == row.entries and rb.start == row.time and rb.ring == row.ring]
+        ok = [(e, rb) for e, rb in cands if count(e) == row.entries and rb.start == row.time and rb.ring == row.ring]
         if ok:
             matched += 1
         else:
             e, rb = cands[0]
             report.index_mismatches.append(
                 f"{row.name!r}: index {row.entries} @ {row.time} ring {row.ring}; "
-                f"listing {e.entries} @ {rb.start} ring {rb.ring}"
+                f"listing {count(e)} @ {rb.start} ring {rb.ring}"
             )
     report.checks.append(("breed index rows (breeds) matching listings", len(index), matched))
 

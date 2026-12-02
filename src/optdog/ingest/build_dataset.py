@@ -21,6 +21,7 @@ import sys
 from collections.abc import Callable
 from pathlib import Path
 
+from optdog.ingest.baray import BarayParser
 from optdog.ingest.bradshaw import BradshawParser
 from optdog.ingest.common import ParsedDay
 from optdog.ingest.mbf import MbfParser
@@ -33,11 +34,12 @@ ROOT = Path(__file__).resolve().parents[3]
 RAW = ROOT / "data" / "raw"
 
 # superintendent -> its parser: ``parse(pdf)`` gives every all-breed day in the file
-PARSERS: dict[str, Callable[[], BradshawParser | RauParser | MbfParser | OnofrioParser]] = {
+PARSERS: dict[str, Callable[[], BradshawParser | RauParser | MbfParser | OnofrioParser | BarayParser]] = {
     "bradshaw": BradshawParser,
     "rau": RauParser,
     "mbf": MbfParser,
     "onofrio": OnofrioParser,
+    "baray": BarayParser,
 }
 
 

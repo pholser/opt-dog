@@ -1,0 +1,710 @@
+dog,sex,status,exhibitor,judge,event
+D00001,D,champion,,Nancy S Amburgey,Shiba Inu
+D00002,D,champion,,Nancy S Amburgey,Shiba Inu
+D00003,B,champion,,Nancy S Amburgey,Shiba Inu
+D00004,D,class,,Nancy S Amburgey,Chihuahuas (Long Coat)
+D00005,B,class,,Nancy S Amburgey,Chihuahuas (Long Coat)
+D00006,B,class,,Nancy S Amburgey,Chihuahuas (Long Coat)
+D00007,B,class,,Nancy S Amburgey,Chihuahuas (Long Coat)
+D00008,,nonregular,,Nancy S Amburgey,Chihuahuas (Long Coat)
+D00009,D,champion,,Nancy S Amburgey,Chihuahuas (Long Coat)
+D00010,B,champion,,Nancy S Amburgey,Chihuahuas (Long Coat)
+D00011,B,class,,Nancy S Amburgey,Chihuahuas (Smooth Coat)
+D00012,B,class,,Nancy S Amburgey,Chihuahuas (Smooth Coat)
+D00013,D,champion,,Nancy S Amburgey,Chihuahuas (Smooth Coat)
+D00014,D,champion,,Nancy S Amburgey,Chihuahuas (Smooth Coat)
+D00015,D,champion,,Nancy S Amburgey,Chihuahuas (Smooth Coat)
+D00016,D,champion,,Nancy S Amburgey,Chihuahuas (Smooth Coat)
+D00017,D,class,,Nancy S Amburgey,Cavalier King Charles Spaniels
+D00018,D,class,,Nancy S Amburgey,Cavalier King Charles Spaniels
+D00019,D,class,,Nancy S Amburgey,Cavalier King Charles Spaniels
+D00020,B,class,,Nancy S Amburgey,Cavalier King Charles Spaniels
+D00021,B,class,,Nancy S Amburgey,Cavalier King Charles Spaniels
+D00022,B,class,,Nancy S Amburgey,Cavalier King Charles Spaniels
+D00023,B,class,,Nancy S Amburgey,Cavalier King Charles Spaniels
+D00024,B,class,,Nancy S Amburgey,Cavalier King Charles Spaniels
+D00025,B,class,,Nancy S Amburgey,Cavalier King Charles Spaniels
+D00026,B,class,,Nancy S Amburgey,Cavalier King Charles Spaniels
+D00027,D,champion,,Nancy S Amburgey,Cavalier King Charles Spaniels
+D00028,D,champion,,Nancy S Amburgey,Cavalier King Charles Spaniels
+D00029,D,champion,,Nancy S Amburgey,Cavalier King Charles Spaniels
+D00030,D,champion,,Nancy S Amburgey,Cavalier King Charles Spaniels
+D00031,D,champion,,Nancy S Amburgey,Cavalier King Charles Spaniels
+D00032,B,champion,,Nancy S Amburgey,Cavalier King Charles Spaniels
+D00033,D,class,,Nancy S Amburgey,Akitas
+D00034,B,class,,Nancy S Amburgey,Akitas
+D00035,B,class,,Nancy S Amburgey,Akitas
+D00036,D,champion,,Nancy S Amburgey,Akitas
+D00037,D,champion,,Nancy S Amburgey,Akitas
+D00038,D,champion,,Nancy S Amburgey,Akitas
+D00039,B,champion,,Nancy S Amburgey,Akitas
+D00040,B,champion,,Nancy S Amburgey,Akitas
+D00041,D,class,,Nancy S Amburgey,Poodles (Standard)
+D00042,D,class,,Nancy S Amburgey,Poodles (Standard)
+D00043,D,class,,Nancy S Amburgey,Poodles (Standard)
+D00044,D,class,,Nancy S Amburgey,Poodles (Standard)
+D00045,D,class,,Nancy S Amburgey,Poodles (Standard)
+D00046,B,class,,Nancy S Amburgey,Poodles (Standard)
+D00047,B,class,,Nancy S Amburgey,Poodles (Standard)
+D00048,B,class,,Nancy S Amburgey,Poodles (Standard)
+D00049,B,class,,Nancy S Amburgey,Poodles (Standard)
+D00050,B,class,,Nancy S Amburgey,Poodles (Standard)
+D00051,D,champion,,Nancy S Amburgey,Poodles (Standard)
+D00052,B,class,,Mrs. Donna J Buxton,Manchester Terriers (Toy)
+D00053,B,class,,Mrs. Donna J Buxton,Manchester Terriers (Toy)
+D00054,B,class,,Mrs. Donna J Buxton,Manchester Terriers (Toy)
+D00055,B,class,,Mrs. Donna J Buxton,Manchester Terriers (Toy)
+D00056,B,class,,Mrs. Donna J Buxton,Manchester Terriers (Toy)
+D00057,D,champion,,Mrs. Donna J Buxton,Manchester Terriers (Toy)
+D00058,B,champion,,Mrs. Donna J Buxton,Manchester Terriers (Toy)
+D00059,B,champion,,Mrs. Donna J Buxton,Manchester Terriers (Toy)
+D00060,D,class,,Mrs. Donna J Buxton,Pugs
+D00061,D,class,,Mrs. Donna J Buxton,Pugs
+D00062,B,class,,Mrs. Donna J Buxton,Pugs
+D00063,B,class,,Mrs. Donna J Buxton,Pugs
+D00064,B,class,,Mrs. Donna J Buxton,Pugs
+D00065,B,class,,Mrs. Donna J Buxton,Pugs
+D00066,B,class,,Mrs. Donna J Buxton,Pugs
+D00067,B,class,,Mrs. Donna J Buxton,Pugs
+D00068,D,champion,,Mrs. Donna J Buxton,Pugs
+D00069,D,champion,,Mrs. Donna J Buxton,Pugs
+D00070,B,champion,,Mrs. Donna J Buxton,Pugs
+D00071,B,champion,,Mrs. Donna J Buxton,Pugs
+D00072,D,class,,Mrs. Donna J Buxton,Brussels Griffons
+D00073,D,class,,Mrs. Donna J Buxton,Brussels Griffons
+D00074,B,class,,Mrs. Donna J Buxton,Brussels Griffons
+D00075,B,class,,Mrs. Donna J Buxton,Brussels Griffons
+D00076,B,class,,Mrs. Donna J Buxton,Brussels Griffons
+D00077,B,class,,Mrs. Donna J Buxton,Brussels Griffons
+D00078,B,class,,Mrs. Donna J Buxton,Brussels Griffons
+D00079,D,champion,,Mrs. Donna J Buxton,Brussels Griffons
+D00080,B,champion,,Mrs. Donna J Buxton,Brussels Griffons
+D00081,B,champion,,Mrs. Donna J Buxton,Brussels Griffons
+D00082,D,champion,,Mrs. Donna J Buxton,Japanese Chin
+D00083,D,champion,,Mrs. Donna J Buxton,Silky Terriers
+D00084,B,champion,,Mrs. Donna J Buxton,Silky Terriers
+D00085,D,class,,Mrs. Donna J Buxton,Papillons
+D00086,D,class,,Mrs. Donna J Buxton,Papillons
+D00087,D,class,,Mrs. Donna J Buxton,Papillons
+D00088,D,class,,Mrs. Donna J Buxton,Papillons
+D00089,B,class,,Mrs. Donna J Buxton,Papillons
+D00090,B,class,,Mrs. Donna J Buxton,Papillons
+D00091,B,class,,Mrs. Donna J Buxton,Papillons
+D00092,B,class,,Mrs. Donna J Buxton,Papillons
+D00093,D,class,,Mrs. Donna J Buxton,Chinese Crested
+D00094,B,class,,Mrs. Donna J Buxton,Chinese Crested
+D00095,B,class,,Mrs. Donna J Buxton,Chinese Crested
+D00096,B,class,,Mrs. Donna J Buxton,Chinese Crested
+D00097,B,class,,Mrs. Donna J Buxton,Chinese Crested
+D00098,B,class,,Mrs. Donna J Buxton,Chinese Crested
+D00099,D,champion,,Mrs. Donna J Buxton,Chinese Crested
+D00100,D,champion,,Mrs. Donna J Buxton,Chinese Crested
+D00101,B,champion,,Mrs. Donna J Buxton,Chinese Crested
+D00102,B,champion,,Mrs. Donna J Buxton,Chinese Crested
+D00103,D,champion,,Mrs. Donna J Buxton,Affenpinschers
+D00104,D,class,,Mrs. Donna J Buxton,Biewer Terriers
+D00105,B,champion,,Mrs. Donna J Buxton,Biewer Terriers
+D00106,B,champion,,Mrs. Donna J Buxton,Biewer Terriers
+D00107,B,class,,Mrs. Donna J Buxton,Poodles (Toy)
+D00108,D,champion,,Mrs. Donna J Buxton,Pekingese
+D00109,D,class,,Mrs. Donna J Buxton,Havanese
+D00110,D,champion,,Mrs. Donna J Buxton,Havanese
+D00111,D,class,,Mrs. Donna J Buxton,Yorkshire Terriers
+D00112,B,class,,Mrs. Donna J Buxton,Yorkshire Terriers
+D00113,B,class,,Mrs. Donna J Buxton,Shih Tzu
+D00114,D,champion,,Mrs. Donna J Buxton,Shih Tzu
+D00115,B,champion,,Mrs. Donna J Buxton,Shih Tzu
+D00116,B,champion,,Mrs. Donna J Buxton,Shih Tzu
+D00117,D,class,,Mrs. Donna J Buxton,Russian Tsvetnaya Bolonkas
+D00118,D,class,,Mrs. Donna J Buxton,Russian Tsvetnaya Bolonkas
+D00119,D,class,,Mrs. Donna J Buxton,Russian Tsvetnaya Bolonkas
+D00120,D,class,,Mrs. Donna J Buxton,Russian Tsvetnaya Bolonkas
+D00121,D,class,,Mrs. Donna J Buxton,Russian Tsvetnaya Bolonkas
+D00122,B,class,,Mrs. Donna J Buxton,Russian Tsvetnaya Bolonkas
+D00123,B,class,,Mrs. Donna J Buxton,Russian Tsvetnaya Bolonkas
+D00124,D,class,,Mrs. Donna J Buxton,Pomeranians
+D00125,D,class,,Mrs. Donna J Buxton,Pomeranians
+D00126,D,class,,Mrs. Donna J Buxton,Pomeranians
+D00127,D,class,,Mrs. Donna J Buxton,Pomeranians
+D00128,B,class,,Mrs. Donna J Buxton,Pomeranians
+D00129,B,class,,Mrs. Donna J Buxton,Pomeranians
+D00130,B,class,,Mrs. Donna J Buxton,Pomeranians
+D00131,B,class,,Mrs. Donna J Buxton,Pomeranians
+D00132,B,class,,Mrs. Donna J Buxton,Pomeranians
+D00133,D,champion,,Mrs. Donna J Buxton,Pomeranians
+D00134,D,champion,,Mr. Kenneth A Buxton,Spanish Water Dogs
+D00135,B,class,,Mr. Kenneth A Buxton,Chinese Shar-Pei
+D00136,D,champion,,Mr. Kenneth A Buxton,Chinese Shar-Pei
+D00137,D,champion,,Mr. Kenneth A Buxton,Australian Cattle Dogs
+D00138,D,champion,,Mr. Kenneth A Buxton,Australian Cattle Dogs
+D00139,D,champion,,Mr. Kenneth A Buxton,Australian Cattle Dogs
+D00140,,nonregular,,Mr. Kenneth A Buxton,Mudik
+D00141,D,champion,,Mr. Kenneth A Buxton,Mudik
+D00142,D,class,,Mr. Kenneth A Buxton,Norwegian Buhunds
+D00143,B,champion,,Mr. Kenneth A Buxton,Norwegian Buhunds
+D00144,B,champion,,Mr. Kenneth A Buxton,Norwegian Buhunds
+D00145,B,class,,Mr. Kenneth A Buxton,Chow Chows
+D00146,D,champion,,Mr. Kenneth A Buxton,Chow Chows
+D00147,B,class,,Mr. Kenneth A Buxton,Swedish Vallhunds
+D00148,D,class,,Mr. Kenneth A Buxton,Pembroke Welsh Corgis
+D00149,B,class,,Mr. Kenneth A Buxton,Pembroke Welsh Corgis
+D00150,B,class,,Mr. Kenneth A Buxton,Pembroke Welsh Corgis
+D00151,D,champion,,Mr. Kenneth A Buxton,Pembroke Welsh Corgis
+D00152,B,class,,Mr. Kenneth A Buxton,Cardigan Welsh Corgis
+D00153,B,class,,Mr. Kenneth A Buxton,Cardigan Welsh Corgis
+D00154,D,champion,,Mr. Kenneth A Buxton,Cardigan Welsh Corgis
+D00155,D,champion,,Mr. Kenneth A Buxton,Cardigan Welsh Corgis
+D00156,D,champion,,Mr. Kenneth A Buxton,Cardigan Welsh Corgis
+D00157,D,champion,,Mr. Kenneth A Buxton,Cardigan Welsh Corgis
+D00158,B,champion,,Mr. Kenneth A Buxton,Cardigan Welsh Corgis
+D00159,D,class,,Mr. Kenneth A Buxton,American Eskimo Dogs
+D00160,D,champion,,Mr. Kenneth A Buxton,American Eskimo Dogs
+D00161,D,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00162,D,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00163,D,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00164,D,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00165,D,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00166,D,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00167,D,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00168,D,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00169,D,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00170,D,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00171,D,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00172,B,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00173,B,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00174,B,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00175,B,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00176,B,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00177,B,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00178,B,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00179,B,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00180,B,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00181,B,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00182,B,class,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00183,D,champion,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00184,D,champion,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00185,B,champion,,Mr. Kenneth A Buxton,Shetland Sheepdogs
+D00186,D,champion,,Mr. Kenneth A Buxton,Dalmatians
+D00187,B,champion,,Mr. Kenneth A Buxton,Berger Picards
+D00188,D,champion,,Mr. Kenneth A Buxton,Briards
+D00189,B,class,,Mr. Kenneth A Buxton,Black Russian Terriers
+D00190,B,class,,Mr. Kenneth A Buxton,Black Russian Terriers
+D00191,D,champion,,Mr. Kenneth A Buxton,Black Russian Terriers
+D00192,D,class,,Mr. Kenneth A Buxton,Border Collies
+D00193,D,class,,Mr. Kenneth A Buxton,Border Collies
+D00194,B,class,,Mr. Kenneth A Buxton,Border Collies
+D00195,B,class,,Mr. Kenneth A Buxton,Border Collies
+D00196,B,class,,Mr. Kenneth A Buxton,Border Collies
+D00197,B,class,,Mr. Kenneth A Buxton,Border Collies
+D00198,D,champion,,Mr. Kenneth A Buxton,Border Collies
+D00199,B,champion,,Mr. Kenneth A Buxton,Border Collies
+D00200,D,class,,Mr. Kenneth A Buxton,Australian Shepherds
+D00201,D,class,,Mr. Kenneth A Buxton,Australian Shepherds
+D00202,B,class,,Mr. Kenneth A Buxton,Australian Shepherds
+D00203,B,class,,Mr. Kenneth A Buxton,Australian Shepherds
+D00204,B,class,,Mr. Kenneth A Buxton,Australian Shepherds
+D00205,D,champion,,Mr. Kenneth A Buxton,Australian Shepherds
+D00206,D,champion,,Mr. Kenneth A Buxton,Australian Shepherds
+D00207,B,class,,Mr. Kenneth A Buxton,Belgian Tervuren
+D00208,B,class,,Mr. Kenneth A Buxton,Belgian Tervuren
+D00209,B,class,,Mr. Kenneth A Buxton,Belgian Tervuren
+D00210,B,class,,Mr. Kenneth A Buxton,Belgian Tervuren
+D00211,D,champion,,Mr. Kenneth A Buxton,Belgian Tervuren
+D00212,D,champion,,Mr. Kenneth A Buxton,Belgian Tervuren
+D00213,B,champion,,Mr. Kenneth A Buxton,Belgian Tervuren
+D00214,B,champion,,Mr. Kenneth A Buxton,Belgian Tervuren
+D00215,D,class,,Mr. Kenneth A Buxton,Old English Sheepdogs
+D00216,B,class,,Mr. Kenneth A Buxton,Old English Sheepdogs
+D00217,D,champion,,Mr. Kenneth A Buxton,Old English Sheepdogs
+D00218,D,champion,,Mr. Kenneth A Buxton,Old English Sheepdogs
+D00219,B,champion,,Mr. Kenneth A Buxton,Old English Sheepdogs
+D00220,D,class,,Mr. Rick Gschwender,Rhodesian Ridgebacks
+D00221,D,class,,Mr. Rick Gschwender,Rhodesian Ridgebacks
+D00222,B,class,,Mr. Rick Gschwender,Rhodesian Ridgebacks
+D00223,B,class,,Mr. Rick Gschwender,Rhodesian Ridgebacks
+D00224,D,champion,,Mr. Rick Gschwender,Rhodesian Ridgebacks
+D00225,D,champion,,Mr. Rick Gschwender,Rhodesian Ridgebacks
+D00226,D,class,,Mr. Rick Gschwender,Retrievers (Labrador)
+D00227,D,class,,Mr. Rick Gschwender,Retrievers (Labrador)
+D00228,D,class,,Mr. Rick Gschwender,Retrievers (Labrador)
+D00229,B,class,,Mr. Rick Gschwender,Retrievers (Labrador)
+D00230,B,class,,Mr. Rick Gschwender,Retrievers (Labrador)
+D00231,B,class,,Mr. Rick Gschwender,Retrievers (Labrador)
+D00232,B,class,,Mr. Rick Gschwender,Retrievers (Labrador)
+D00233,B,class,,Mr. Rick Gschwender,Retrievers (Labrador)
+D00234,B,class,,Mr. Rick Gschwender,Retrievers (Labrador)
+D00235,B,class,,Mr. Rick Gschwender,Retrievers (Labrador)
+D00236,B,class,,Mr. Rick Gschwender,Retrievers (Labrador)
+D00237,B,class,,Mr. Rick Gschwender,Retrievers (Labrador)
+D00238,B,class,,Mr. Rick Gschwender,Retrievers (Labrador)
+D00239,B,class,,Mr. Rick Gschwender,Retrievers (Labrador)
+D00240,B,class,,Mr. Rick Gschwender,Retrievers (Labrador)
+D00241,B,class,,Mr. Rick Gschwender,Retrievers (Labrador)
+D00242,B,class,,Mr. Rick Gschwender,Retrievers (Labrador)
+D00243,B,class,,Mr. Rick Gschwender,Retrievers (Labrador)
+D00244,B,class,,Mr. Rick Gschwender,Retrievers (Labrador)
+D00245,D,champion,,Mr. Rick Gschwender,Retrievers (Labrador)
+D00246,D,class,,Mr. Rick Gschwender,Pointers
+D00247,D,class,,Mr. Rick Gschwender,Pointers
+D00248,,nonregular,,Mr. Rick Gschwender,Pointers
+D00249,B,champion,,Mr. Rick Gschwender,Pointers
+D00250,D,class,,Mr. Rick Gschwender,Doberman Pinschers
+D00251,D,class,,Mr. Rick Gschwender,Doberman Pinschers
+D00252,D,class,,Mr. Rick Gschwender,Doberman Pinschers
+D00253,D,class,,Mr. Rick Gschwender,Doberman Pinschers
+D00254,B,class,,Mr. Rick Gschwender,Doberman Pinschers
+D00255,B,class,,Mr. Rick Gschwender,Doberman Pinschers
+D00256,B,class,,Mr. Rick Gschwender,Doberman Pinschers
+D00257,B,class,,Mr. Rick Gschwender,Doberman Pinschers
+D00258,B,class,,Mr. Rick Gschwender,Doberman Pinschers
+D00259,B,class,,Mr. Rick Gschwender,Doberman Pinschers
+D00260,B,class,,Mr. Rick Gschwender,Doberman Pinschers
+D00261,B,class,,Mr. Rick Gschwender,Doberman Pinschers
+D00262,B,class,,Mr. Rick Gschwender,Doberman Pinschers
+D00263,B,class,,Mr. Rick Gschwender,Doberman Pinschers
+D00264,B,class,,Mr. Rick Gschwender,Doberman Pinschers
+D00265,D,champion,,Mr. Rick Gschwender,Doberman Pinschers
+D00266,D,champion,,Mr. Rick Gschwender,Doberman Pinschers
+D00267,D,champion,,Mr. Rick Gschwender,Doberman Pinschers
+D00268,D,champion,,Mr. Rick Gschwender,Doberman Pinschers
+D00269,B,champion,,Mr. Rick Gschwender,Doberman Pinschers
+D00270,B,champion,,Mr. Rick Gschwender,Doberman Pinschers
+D00271,B,champion,,Mr. Rick Gschwender,Bracchi Italiani
+D00272,B,class,,Mr. Rick Gschwender,Brittanys
+D00273,D,champion,,Mr. Rick Gschwender,Brittanys
+D00274,B,class,,Mr. Rick Gschwender,Pointers (German Wirehaired)
+D00275,B,champion,,Mr. Rick Gschwender,Beaucerons
+D00276,D,class,,Mr. Rick Gschwender,Retrievers (Chesapeake Bay)
+D00277,D,class,,Mr. Rick Gschwender,Retrievers (Chesapeake Bay)
+D00278,D,champion,,Mr. Rick Gschwender,Retrievers (Chesapeake Bay)
+D00279,D,champion,,Mr. Rick Gschwender,Bearded Collies
+D00280,D,champion,,Mr. Rick Gschwender,Alaskan Malamutes
+D00281,B,champion,,Mr. Rick Gschwender,Alaskan Malamutes
+D00282,D,class,,Mr. Rick Gschwender,Cane Corso
+D00283,B,class,,Mr. Rick Gschwender,Cane Corso
+D00284,B,class,,Mr. Rick Gschwender,Cane Corso
+D00285,B,class,,Mr. Rick Gschwender,Cane Corso
+D00286,B,class,,Mr. Rick Gschwender,Cane Corso
+D00287,B,class,,Mr. Rick Gschwender,Cane Corso
+D00288,B,champion,,Mr. Rick Gschwender,Cane Corso
+D00289,D,class,,Mr. Rick Gschwender,Dachshunds (Wirehaired)
+D00290,D,class,,Mr. Rick Gschwender,Dachshunds (Wirehaired)
+D00291,D,class,,Mr. Rick Gschwender,Dachshunds (Wirehaired)
+D00292,D,class,,Mr. Rick Gschwender,Dachshunds (Wirehaired)
+D00293,D,class,,Mr. Rick Gschwender,Dachshunds (Wirehaired)
+D00294,B,class,,Mr. Rick Gschwender,Dachshunds (Wirehaired)
+D00295,B,class,,Mr. Rick Gschwender,Dachshunds (Wirehaired)
+D00296,B,champion,,Mr. Rick Gschwender,Dachshunds (Wirehaired)
+D00297,B,class,,Mr. Rick Gschwender,Dachshunds (Smooth)
+D00298,D,champion,,Mr. Rick Gschwender,Dachshunds (Smooth)
+D00299,B,champion,,Mr. Rick Gschwender,Dachshunds (Smooth)
+D00300,D,class,,Mr. Rick Gschwender,Dachshunds (Longhaired)
+D00301,D,class,,Mr. Rick Gschwender,Dachshunds (Longhaired)
+D00302,B,class,,Mr. Rick Gschwender,Dachshunds (Longhaired)
+D00303,B,class,,Mr. Rick Gschwender,Dachshunds (Longhaired)
+D00304,B,class,,Mr. Rick Gschwender,Dachshunds (Longhaired)
+D00305,B,class,,Mr. Rick Gschwender,Dachshunds (Longhaired)
+D00306,D,champion,,Mr. Rick Gschwender,Dachshunds (Longhaired)
+D00307,D,champion,,Mr. Rick Gschwender,Dachshunds (Longhaired)
+D00308,D,champion,,Mr. Rick Gschwender,Dachshunds (Longhaired)
+D00309,B,champion,,Mr. Rick Gschwender,Dachshunds (Longhaired)
+D00310,B,champion,,Mr. Rick Gschwender,Dachshunds (Longhaired)
+D00311,D,champion,,Mr. Sidney L Marx,Black and Tan Coonhounds
+D00312,D,champion,,Mr. Sidney L Marx,American Foxhounds
+D00313,D,class,,Mr. Sidney L Marx,Greyhounds
+D00314,D,champion,,Mr. Sidney L Marx,Pharaoh Hounds
+D00315,D,champion,,Mr. Sidney L Marx,Pharaoh Hounds
+D00316,B,champion,,Mr. Sidney L Marx,Redbone Coonhounds
+D00317,B,champion,,Mr. Sidney L Marx,Redbone Coonhounds
+D00318,,nonregular,,Mr. Sidney L Marx,Harriers
+D00319,D,champion,,Mr. Sidney L Marx,Harriers
+D00320,D,champion,,Mr. Sidney L Marx,Harriers
+D00321,B,champion,,Mr. Sidney L Marx,Otterhounds
+D00322,B,class,,Mr. Sidney L Marx,Borzois
+D00323,D,champion,,Mr. Sidney L Marx,Borzois
+D00324,D,champion,,Mr. Sidney L Marx,Setters (English)
+D00325,B,champion,,Mr. Sidney L Marx,Setters (Irish)
+D00326,D,class,,Mr. Sidney L Marx,Weimaraners
+D00327,D,class,,Mr. Sidney L Marx,Weimaraners
+D00328,D,class,,Mr. Sidney L Marx,Weimaraners
+D00329,B,class,,Mr. Sidney L Marx,Weimaraners
+D00330,B,class,,Mr. Sidney L Marx,Weimaraners
+D00331,B,class,,Mr. Sidney L Marx,Weimaraners
+D00332,B,class,,Mr. Sidney L Marx,Weimaraners
+D00333,B,class,,Mr. Sidney L Marx,Weimaraners
+D00334,B,class,,Mr. Sidney L Marx,Weimaraners
+D00335,D,champion,,Mr. Sidney L Marx,Weimaraners
+D00336,B,champion,,Mr. Sidney L Marx,Weimaraners
+D00337,B,class,,Mr. Sidney L Marx,Bouviers des Flandres
+D00338,D,champion,,Mr. Sidney L Marx,Bouviers des Flandres
+D00339,D,champion,,Mr. Sidney L Marx,Bouviers des Flandres
+D00340,B,champion,,Mr. Sidney L Marx,Bouviers des Flandres
+D00341,D,class,,Mr. Sidney L Marx,Basset Fauve de Bretagnes
+D00342,B,class,,Mr. Sidney L Marx,Basset Hounds
+D00343,D,champion,,Mr. Sidney L Marx,Basset Hounds
+D00344,D,champion,,Mr. Sidney L Marx,Basset Hounds
+D00345,D,champion,,Mr. Sidney L Marx,Cirnechi dell’Etna
+D00346,D,champion,,Mr. Sidney L Marx,Cirnechi dell’Etna
+D00347,B,champion,,Mr. Sidney L Marx,Cirnechi dell’Etna
+D00348,B,champion,,Mr. Sidney L Marx,Retrievers (NSDT)
+D00349,D,champion,,Mr. Sidney L Marx,Spaniels (American Water)
+D00350,D,class,,Mr. Sidney L Marx,Spaniels (Clumber)
+D00351,D,champion,,Mr. Sidney L Marx,Spaniels (Welsh Springer)
+D00352,B,class,,Mr. Sidney L Marx,Spaniels (Field)
+D00353,,nonregular,,Mr. Sidney L Marx,Spaniels (Field)
+D00354,B,champion,,Mr. Sidney L Marx,Spaniels (Field)
+D00355,D,class,,Mr. Sidney L Marx,Whippets
+D00356,B,class,,Mr. Sidney L Marx,Whippets
+D00357,,nonregular,,Mr. Sidney L Marx,Whippets
+D00358,,nonregular,,Mr. Sidney L Marx,Whippets
+D00359,D,champion,,Mr. Sidney L Marx,Whippets
+D00360,D,champion,,Mr. Sidney L Marx,Whippets
+D00361,D,champion,,Mr. Sidney L Marx,Whippets
+D00362,B,champion,,Mr. Sidney L Marx,Whippets
+D00363,B,champion,,Mr. Sidney L Marx,Whippets
+D00364,D,champion,,Mr. Sidney L Marx,Spaniels (English Springer)
+D00365,D,class,,Mr. Sidney L Marx,Spaniels (Sussex)
+D00366,D,class,,Mr. Sidney L Marx,Spaniels (Sussex)
+D00367,B,class,,Mr. Sidney L Marx,Spaniels (Sussex)
+D00368,D,champion,,Mr. Sidney L Marx,Spaniels (Sussex)
+D00369,B,champion,,Mr. Sidney L Marx,Spaniels (Sussex)
+D00370,D,class,,Mr. Sidney L Marx,Beagles (13 in. and under)
+D00371,B,class,,Mr. Sidney L Marx,Beagles (13 in. and under)
+D00372,B,class,,Mr. Sidney L Marx,Beagles (13 in. and under)
+D00373,B,class,,Mr. Sidney L Marx,Beagles (13 in. and under)
+D00374,B,class,,Mr. Sidney L Marx,Beagles (13 in. and under)
+D00375,B,class,,Mr. Sidney L Marx,Beagles (13 in. and under)
+D00376,,nonregular,,Mr. Sidney L Marx,Beagles (13 in. and under)
+D00377,D,champion,,Mr. Sidney L Marx,Beagles (13 in. and under)
+D00378,B,champion,,Mr. Sidney L Marx,Beagles (13 in. and under)
+D00379,B,champion,,Mr. Sidney L Marx,Beagles (13 in. and under)
+D00380,D,class,,Mr. Sidney L Marx,Beagles (over 13 in.)
+D00381,D,class,,Mr. Sidney L Marx,Beagles (over 13 in.)
+D00382,D,class,,Mr. Sidney L Marx,Beagles (over 13 in.)
+D00383,D,class,,Mr. Sidney L Marx,Beagles (over 13 in.)
+D00384,B,class,,Mr. Sidney L Marx,Beagles (over 13 in.)
+D00385,D,champion,,Mr. Sidney L Marx,Beagles (over 13 in.)
+D00386,D,champion,,Mr. Sidney L Marx,Beagles (over 13 in.)
+D00387,D,champion,,Mr. Sidney L Marx,Beagles (over 13 in.)
+D00388,B,champion,,Mr. Sidney L Marx,Beagles (over 13 in.)
+D00389,B,champion,,Mr. Sidney L Marx,Beagles (over 13 in.)
+D00390,D,class,,Mr. Sidney L Marx,Spaniels (English Cocker)
+D00391,D,class,,Mr. Sidney L Marx,Spaniels (English Cocker)
+D00392,B,class,,Mr. Sidney L Marx,Spaniels (English Cocker)
+D00393,B,champion,,Mr. Sidney L Marx,Spaniels (English Cocker)
+D00394,D,class,,Mr. Sidney L Marx,Spaniels (Cocker) ASCOB
+D00395,B,class,,Mr. Sidney L Marx,Spaniels (Cocker) ASCOB
+D00396,B,class,,Mr. Sidney L Marx,Spaniels (Cocker) ASCOB
+D00397,D,champion,,Mr. Sidney L Marx,Spaniels (Cocker) ASCOB
+D00398,D,champion,,Mr. Sidney L Marx,Spaniels (Cocker) ASCOB
+D00399,B,champion,,Mr. Sidney L Marx,Spaniels (Cocker) ASCOB
+D00400,D,class,,Mr. Sidney L Marx,Spaniels (Cocker) Black
+D00401,B,class,,Mr. Sidney L Marx,Spaniels (Cocker) Black
+D00402,B,class,,Mr. Sidney L Marx,Spaniels (Cocker) Black
+D00403,B,class,,Mr. Sidney L Marx,Spaniels (Cocker) Black
+D00404,B,champion,,Mr. Sidney L Marx,Spaniels (Cocker) Black
+D00405,B,class,,Mrs. Chris A Levy,Bull Terriers (Colored)
+D00406,B,champion,,Mrs. Chris A Levy,Bull Terriers (Colored)
+D00407,D,champion,,Mrs. Chris A Levy,Miniature Bull Terriers
+D00408,B,champion,,Mrs. Chris A Levy,Irish Terriers
+D00409,B,class,,Mrs. Chris A Levy,Bulldogs
+D00410,D,champion,,Mrs. Chris A Levy,Bulldogs
+D00411,D,champion,,Mrs. Chris A Levy,Bulldogs
+D00412,B,champion,,Mrs. Chris A Levy,Bulldogs
+D00413,B,class,,Mrs. Chris A Levy,Soft Coated Wheaten Terriers
+D00414,B,class,,Mrs. Chris A Levy,Soft Coated Wheaten Terriers
+D00415,D,champion,,Mrs. Chris A Levy,Soft Coated Wheaten Terriers
+D00416,D,class,,Mrs. Chris A Levy,Keeshonden
+D00417,B,class,,Mrs. Chris A Levy,Keeshonden
+D00418,D,champion,,Mrs. Chris A Levy,Keeshonden
+D00419,D,champion,,Mrs. Chris A Levy,Keeshonden
+D00420,D,champion,,Mrs. Chris A Levy,Keeshonden
+D00421,B,champion,,Mrs. Chris A Levy,Keeshonden
+D00422,B,champion,,Mrs. Chris A Levy,Keeshonden
+D00423,B,champion,,Mrs. Chris A Levy,Keeshonden
+D00424,D,champion,,Mrs. Chris A Levy,Manchester Terriers (Std)
+D00425,D,class,,Mrs. Chris A Levy,Xoloitzcuintli
+D00426,D,champion,,Mrs. Chris A Levy,Xoloitzcuintli
+D00427,D,class,,Mrs. Chris A Levy,Rat Terriers
+D00428,B,class,,Mrs. Chris A Levy,Rat Terriers
+D00429,D,champion,,Mrs. Chris A Levy,Rat Terriers
+D00430,D,champion,,Mrs. Chris A Levy,Rat Terriers
+D00431,B,class,,Mrs. Chris A Levy,Tibetan Spaniels
+D00432,B,class,,Mrs. Chris A Levy,Tibetan Spaniels
+D00433,D,class,,Mrs. Chris A Levy,French Bulldogs
+D00434,D,class,,Mrs. Chris A Levy,French Bulldogs
+D00435,D,class,,Mrs. Chris A Levy,French Bulldogs
+D00436,D,class,,Mrs. Chris A Levy,French Bulldogs
+D00437,B,class,,Mrs. Chris A Levy,French Bulldogs
+D00438,B,class,,Mrs. Chris A Levy,French Bulldogs
+D00439,B,class,,Mrs. Chris A Levy,French Bulldogs
+D00440,B,class,,Mrs. Chris A Levy,French Bulldogs
+D00441,B,class,,Mrs. Chris A Levy,French Bulldogs
+D00442,B,class,,Mrs. Chris A Levy,French Bulldogs
+D00443,B,class,,Mrs. Chris A Levy,French Bulldogs
+D00444,B,class,,Mrs. Chris A Levy,French Bulldogs
+D00445,B,class,,Mrs. Chris A Levy,French Bulldogs
+D00446,B,class,,Mrs. Chris A Levy,French Bulldogs
+D00447,B,class,,Mrs. Chris A Levy,French Bulldogs
+D00448,B,class,,Mrs. Chris A Levy,French Bulldogs
+D00449,D,champion,,Mrs. Chris A Levy,French Bulldogs
+D00450,D,champion,,Mrs. Chris A Levy,French Bulldogs
+D00451,D,champion,,Mrs. Chris A Levy,French Bulldogs
+D00452,D,champion,,Mrs. Chris A Levy,French Bulldogs
+D00453,B,champion,,Mrs. Chris A Levy,French Bulldogs
+D00454,B,champion,,Mrs. Chris A Levy,French Bulldogs
+D00455,B,champion,,Mrs. Chris A Levy,French Bulldogs
+D00456,D,champion,,Mrs. Chris A Levy,Fox Terriers (Smooth)
+D00457,D,champion,,Mrs. Chris A Levy,Fox Terriers (Smooth)
+D00458,D,champion,,Mrs. Chris A Levy,Fox Terriers (Wire)
+D00459,D,champion,,Mrs. Chris A Levy,American Hairless Terriers
+D00460,B,champion,,Mrs. Chris A Levy,American Hairless Terriers
+D00461,D,class,,Mrs. Chris A Levy,Russell Terriers
+D00462,B,champion,,Mrs. Chris A Levy,Russell Terriers
+D00463,D,class,,Mrs. Chris A Levy,Schipperkes
+D00464,B,class,,Mrs. Chris A Levy,Schipperkes
+D00465,D,champion,,Mrs. Chris A Levy,Schipperkes
+D00466,B,champion,,Mrs. Chris A Levy,Schipperkes
+D00467,B,class,,Mrs. Chris A Levy,Norwich Terriers
+D00468,D,champion,,Mrs. Chris A Levy,Norwich Terriers
+D00469,D,class,,Mrs. Chris A Levy,Boston Terriers
+D00470,B,class,,Mrs. Chris A Levy,Boston Terriers
+D00471,B,class,,Mrs. Chris A Levy,Boston Terriers
+D00472,B,class,,Mrs. Chris A Levy,Boston Terriers
+D00473,D,champion,,Mrs. Chris A Levy,Boston Terriers
+D00474,D,champion,,Mrs. Chris A Levy,Boston Terriers
+D00475,B,champion,,Mrs. Chris A Levy,Boston Terriers
+D00476,B,champion,,Mrs. Chris A Levy,Boston Terriers
+D00477,D,class,,Mrs. Chris A Levy,Bedlington Terriers
+D00478,D,champion,,Mrs. Chris A Levy,Bedlington Terriers
+D00479,B,champion,,Mrs. Chris A Levy,Bedlington Terriers
+D00480,B,champion,,Mrs. Chris A Levy,Bedlington Terriers
+D00481,B,class,,Mrs. Chris A Levy,Miniature Schnauzers
+D00482,D,class,,Mrs. Chris A Levy,West Highland White Terriers
+D00483,B,class,,Mrs. Chris A Levy,West Highland White Terriers
+D00484,D,class,,Mrs. Chris A Levy,Skye Terriers
+D00485,B,class,,Mrs. Chris A Levy,Skye Terriers
+D00486,D,champion,,Mrs. Chris A Levy,Skye Terriers
+D00487,D,class,,Mrs. Chris A Levy,Scottish Terriers
+D00488,D,class,,Mrs. Chris A Levy,Scottish Terriers
+D00489,B,class,,Mrs. Chris A Levy,Scottish Terriers
+D00490,,nonregular,,Mrs. Chris A Levy,Scottish Terriers
+D00491,D,champion,,Mrs. Chris A Levy,Scottish Terriers
+D00492,B,champion,,Mrs. Chris A Levy,Scottish Terriers
+D00493,D,class,,Mrs. Chris A Levy,Border Terriers
+D00494,D,class,,Mrs. Chris A Levy,Border Terriers
+D00495,D,class,,Mrs. Chris A Levy,Border Terriers
+D00496,B,class,,Mrs. Chris A Levy,Border Terriers
+D00497,B,class,,Mrs. Chris A Levy,Border Terriers
+D00498,B,class,,Mrs. Chris A Levy,Border Terriers
+D00499,D,champion,,Mrs. Chris A Levy,Border Terriers
+D00500,B,champion,,Mrs. Chris A Levy,Border Terriers
+D00501,B,champion,,Mrs. Chris A Levy,Border Terriers
+D00502,D,champion,,Ms. Annella Cooper,Pointers (German Shorthaired)
+D00503,B,class,,Ms. Annella Cooper,Wirehaired Pointing Griffons
+D00504,B,class,,Ms. Annella Cooper,Wirehaired Pointing Griffons
+D00505,B,class,,Ms. Annella Cooper,Mastiffs
+D00506,B,class,,Ms. Annella Cooper,Mastiffs
+D00507,B,champion,,Ms. Annella Cooper,Mastiffs
+D00508,B,champion,,Ms. Annella Cooper,Mastiffs
+D00509,D,class,,Ms. Annella Cooper,Boxers
+D00510,D,class,,Ms. Annella Cooper,Boxers
+D00511,D,class,,Ms. Annella Cooper,Boxers
+D00512,B,class,,Ms. Annella Cooper,Boxers
+D00513,B,class,,Ms. Annella Cooper,Boxers
+D00514,B,class,,Ms. Annella Cooper,Boxers
+D00515,B,class,,Ms. Annella Cooper,Boxers
+D00516,B,class,,Ms. Annella Cooper,Boxers
+D00517,B,class,,Ms. Annella Cooper,Boxers
+D00518,B,class,,Ms. Annella Cooper,Boxers
+D00519,B,class,,Ms. Annella Cooper,Boxers
+D00520,B,class,,Ms. Annella Cooper,Boxers
+D00521,,nonregular,,Ms. Annella Cooper,Boxers
+D00522,,nonregular,,Ms. Annella Cooper,Boxers
+D00523,D,champion,,Ms. Annella Cooper,Boxers
+D00524,D,champion,,Ms. Annella Cooper,Boxers
+D00525,B,champion,,Ms. Annella Cooper,Boxers
+D00526,B,champion,,Ms. Annella Cooper,Boxers
+D00527,B,class,,Ms. Annella Cooper,Bullmastiffs
+D00528,D,champion,,Ms. Annella Cooper,Bullmastiffs
+D00529,D,champion,,Ms. Annella Cooper,Bullmastiffs
+D00530,B,champion,,Ms. Annella Cooper,Bullmastiffs
+D00531,D,class,,Ms. Annella Cooper,Rottweilers
+D00532,B,class,,Ms. Annella Cooper,Rottweilers
+D00533,B,class,,Ms. Annella Cooper,Rottweilers
+D00534,B,class,,Ms. Annella Cooper,Rottweilers
+D00535,D,champion,,Ms. Annella Cooper,Rottweilers
+D00536,B,champion,,Ms. Annella Cooper,Rottweilers
+D00537,B,champion,,Ms. Annella Cooper,Rottweilers
+D00538,B,champion,,Ms. Annella Cooper,Rottweilers
+D00539,B,champion,,Ms. Annella Cooper,Rottweilers
+D00540,D,class,,Ms. Annella Cooper,Vizslas
+D00541,D,class,,Ms. Annella Cooper,Vizslas
+D00542,B,class,,Ms. Annella Cooper,Vizslas
+D00543,B,class,,Ms. Annella Cooper,Vizslas
+D00544,B,class,,Ms. Annella Cooper,Vizslas
+D00545,B,class,,Ms. Annella Cooper,Vizslas
+D00546,B,class,,Ms. Annella Cooper,Vizslas
+D00547,B,class,,Ms. Annella Cooper,Vizslas
+D00548,,nonregular,,Ms. Annella Cooper,Vizslas
+D00549,D,champion,,Ms. Annella Cooper,Vizslas
+D00550,D,champion,,Ms. Annella Cooper,Vizslas
+D00551,B,champion,,Ms. Annella Cooper,Vizslas
+D00552,D,class,,Ms. Annella Cooper,Great Danes
+D00553,D,class,,Ms. Annella Cooper,Great Danes
+D00554,D,class,,Ms. Annella Cooper,Great Danes
+D00555,D,class,,Ms. Annella Cooper,Great Danes
+D00556,D,class,,Ms. Annella Cooper,Great Danes
+D00557,D,class,,Ms. Annella Cooper,Great Danes
+D00558,B,class,,Ms. Annella Cooper,Great Danes
+D00559,B,class,,Ms. Annella Cooper,Great Danes
+D00560,B,class,,Ms. Annella Cooper,Great Danes
+D00561,D,champion,,Ms. Annella Cooper,Great Danes
+D00562,D,champion,,Ms. Annella Cooper,Great Danes
+D00563,B,champion,,Ms. Annella Cooper,Great Danes
+D00564,B,champion,,Ms. Annella Cooper,Great Danes
+D00565,D,class,,Ms. Annella Cooper,Samoyeds
+D00566,D,class,,Ms. Annella Cooper,Samoyeds
+D00567,D,class,,Ms. Annella Cooper,Samoyeds
+D00568,B,class,,Ms. Annella Cooper,Samoyeds
+D00569,B,class,,Ms. Annella Cooper,Samoyeds
+D00570,B,class,,Ms. Annella Cooper,Samoyeds
+D00571,B,class,,Ms. Annella Cooper,Samoyeds
+D00572,B,class,,Ms. Annella Cooper,Samoyeds
+D00573,D,champion,,Ms. Annella Cooper,Samoyeds
+D00574,D,champion,,Ms. Annella Cooper,Samoyeds
+D00575,B,champion,,Ms. Annella Cooper,Samoyeds
+D00576,B,champion,,Ms. Annella Cooper,Samoyeds
+D00577,B,champion,,Ms. Annella Cooper,Samoyeds
+D00578,D,class,,Ms. Annella Cooper,Great Pyrenees
+D00579,D,champion,,Ms. Annella Cooper,Great Pyrenees
+D00580,D,champion,,Ms. Annella Cooper,Great Pyrenees
+D00581,B,champion,,Ms. Annella Cooper,Great Pyrenees
+D00582,D,class,,Ms. Annella Cooper,Bernese Mountain Dogs
+D00583,D,class,,Ms. Annella Cooper,Bernese Mountain Dogs
+D00584,B,class,,Ms. Annella Cooper,Bernese Mountain Dogs
+D00585,B,class,,Ms. Annella Cooper,Bernese Mountain Dogs
+D00586,B,class,,Ms. Annella Cooper,Bernese Mountain Dogs
+D00587,D,class,,Ms. Annella Cooper,Siberian Huskies
+D00588,B,class,,Ms. Annella Cooper,Siberian Huskies
+D00589,B,class,,Ms. Annella Cooper,Siberian Huskies
+D00590,B,class,,Ms. Annella Cooper,Siberian Huskies
+D00591,D,champion,,Ms. Annella Cooper,Siberian Huskies
+D00592,D,champion,,Ms. Annella Cooper,Siberian Huskies
+D00593,B,champion,,Ms. Annella Cooper,Siberian Huskies
+D00594,B,champion,,Ms. Annella Cooper,Siberian Huskies
+D00595,B,champion,,Ms. Annella Cooper,Siberian Huskies
+D00596,D,class,,Ms. Annella Cooper,Leonbergers
+D00597,D,class,,Ms. Annella Cooper,Leonbergers
+D00598,D,class,,Ms. Annella Cooper,Leonbergers
+D00599,B,class,,Ms. Annella Cooper,Leonbergers
+D00600,B,class,,Ms. Annella Cooper,Leonbergers
+D00601,D,champion,,Ms. Annella Cooper,Leonbergers
+D00602,D,champion,,Ms. Annella Cooper,Leonbergers
+D00603,B,champion,,Ms. Annella Cooper,Leonbergers
+D00604,B,champion,,Ms. Annella Cooper,Leonbergers
+D00605,D,class,,Ms. Annella Cooper,Newfoundlands
+D00606,D,class,,Ms. Annella Cooper,Newfoundlands
+D00607,D,class,,Ms. Annella Cooper,Newfoundlands
+D00608,D,class,,Ms. Annella Cooper,Newfoundlands
+D00609,B,class,,Ms. Annella Cooper,Newfoundlands
+D00610,B,class,,Ms. Annella Cooper,Newfoundlands
+D00611,B,class,,Ms. Annella Cooper,Newfoundlands
+D00612,B,class,,Ms. Annella Cooper,Newfoundlands
+D00613,B,class,,Ms. Annella Cooper,Newfoundlands
+D00614,B,champion,,Ms. Annella Cooper,Newfoundlands
+D00615,D,class,,Mrs. Debra Long Gschwender,Icelandic Sheepdogs
+D00616,B,class,,Mrs. Debra Long Gschwender,Icelandic Sheepdogs
+D00617,B,class,,Mrs. Debra Long Gschwender,Icelandic Sheepdogs
+D00618,B,class,,Mrs. Debra Long Gschwender,Icelandic Sheepdogs
+D00619,D,champion,,Mrs. Debra Long Gschwender,Icelandic Sheepdogs
+D00620,D,champion,,Mrs. Debra Long Gschwender,Icelandic Sheepdogs
+D00621,D,class,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00622,D,class,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00623,D,class,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00624,D,class,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00625,D,class,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00626,D,class,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00627,D,class,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00628,B,class,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00629,B,class,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00630,B,class,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00631,B,class,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00632,B,class,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00633,B,class,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00634,B,class,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00635,B,class,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00636,B,class,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00637,D,champion,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00638,D,champion,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00639,D,champion,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00640,D,champion,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00641,D,champion,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00642,D,champion,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00643,B,champion,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00644,B,champion,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00645,B,champion,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00646,B,champion,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00647,B,champion,,Mrs. Debra Long Gschwender,Retrievers (Golden)
+D00648,B,class,,Mrs. Debra Long Gschwender,German Shepherd Dogs
+D00649,D,class,,Mrs. Debra Long Gschwender,Collies (Smooth)
+D00650,D,class,,Mrs. Debra Long Gschwender,Collies (Smooth)
+D00651,D,class,,Mrs. Debra Long Gschwender,Collies (Smooth)
+D00652,D,class,,Mrs. Debra Long Gschwender,Collies (Smooth)
+D00653,D,class,,Mrs. Debra Long Gschwender,Collies (Smooth)
+D00654,B,class,,Mrs. Debra Long Gschwender,Collies (Smooth)
+D00655,B,class,,Mrs. Debra Long Gschwender,Collies (Smooth)
+D00656,B,class,,Mrs. Debra Long Gschwender,Collies (Smooth)
+D00657,D,champion,,Mrs. Debra Long Gschwender,Collies (Smooth)
+D00658,D,champion,,Mrs. Debra Long Gschwender,Collies (Smooth)
+D00659,D,champion,,Mrs. Debra Long Gschwender,Collies (Smooth)
+D00660,D,champion,,Mrs. Debra Long Gschwender,Collies (Smooth)
+D00661,B,champion,,Mrs. Debra Long Gschwender,Collies (Smooth)
+D00662,B,champion,,Mrs. Debra Long Gschwender,Collies (Smooth)
+D00663,D,class,,Mrs. Debra Long Gschwender,Collies (Rough)
+D00664,D,class,,Mrs. Debra Long Gschwender,Collies (Rough)
+D00665,D,class,,Mrs. Debra Long Gschwender,Collies (Rough)
+D00666,D,class,,Mrs. Debra Long Gschwender,Collies (Rough)
+D00667,D,class,,Mrs. Debra Long Gschwender,Collies (Rough)
+D00668,B,class,,Mrs. Debra Long Gschwender,Collies (Rough)
+D00669,B,class,,Mrs. Debra Long Gschwender,Collies (Rough)
+D00670,B,class,,Mrs. Debra Long Gschwender,Collies (Rough)
+D00671,B,class,,Mrs. Debra Long Gschwender,Collies (Rough)
+D00672,D,champion,,Mrs. Debra Long Gschwender,Collies (Rough)
+D00673,D,champion,,Mrs. Debra Long Gschwender,Collies (Rough)
+D00674,B,champion,,Mrs. Debra Long Gschwender,Collies (Rough)
+D00675,B,class,,Mrs. Debra Long Gschwender,Retrievers (Flat-Coated)
+D00676,B,class,,Mrs. Debra Long Gschwender,Retrievers (Flat-Coated)
+D00677,B,class,,Mrs. Debra Long Gschwender,Retrievers (Flat-Coated)
+D00678,D,champion,,Mrs. Debra Long Gschwender,Retrievers (Flat-Coated)
+D00679,D,champion,,Mrs. Debra Long Gschwender,Retrievers (Flat-Coated)
+D00680,B,champion,,Mrs. Debra Long Gschwender,Retrievers (Flat-Coated)
+D00681,B,champion,,Mrs. Debra Long Gschwender,Retrievers (Flat-Coated)
+D00682,B,champion,,Mrs. Debra Long Gschwender,Retrievers (Flat-Coated)
+D00683,D,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00684,D,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00685,D,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00686,D,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00687,D,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00688,D,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00689,D,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00690,D,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00691,B,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00692,B,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00693,B,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00694,B,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00695,B,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00696,B,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00697,B,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00698,B,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00699,B,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00700,B,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00701,B,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00702,B,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00703,B,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00704,B,class,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00705,D,champion,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00706,D,champion,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00707,D,champion,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00708,B,champion,,Mrs. Debra Long Gschwender,Miniature American Shepherds
+D00709,B,champion,,Mrs. Debra Long Gschwender,Miniature American Shepherds

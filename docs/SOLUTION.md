@@ -1,6 +1,6 @@
 # opt-dog: the solution as it stands
 
-As of 2026-11-29. Rule numbers (H1, S9 and so on) and their sources are in
+As of 2026-12-02. Rule numbers (H1, S9 and so on) and their sources are in
 [`SPEC.md`](SPEC.md), and the optimization model in [`FORMULATION.md`](FORMULATION.md). Per-day
 results are in [`baseline.md`](baseline.md) and [`figures.html`](figures.html).
 
@@ -30,7 +30,7 @@ represent them.
 
 | Stage | Code | Role |
 |---|---|---|
-| Ingest | `ingest/` | Parses published Bradshaw, Rau, MB-F and Onofrio programs into `data/parsed/`, one parser per superintendent |
+| Ingest | `ingest/` | Parses published Bradshaw, Rau, MB-F, Onofrio and Baray programs into `data/parsed/`, one parser per superintendent |
 | Domain model | `domain.py`, `instance.py`, `breeds.py` | Typed objects. CSV appears only at the I/O edges (`io/`). Times of day are `TimeOfDay` and lengths of time `Duration`; neither mixes with plain numbers, and they become integers only inside the CP-SAT models and the files |
 | Greedy schedule | `solve/greedy.py` | A fast valid schedule, used as the solver's starting point and as a baseline |
 | Lower bounds | `solve/bounds.py`, `solve/relaxation.py` | The earliest finish any valid schedule could reach |
@@ -135,9 +135,10 @@ nothing if the result breaks a hard rule other than V1.
 
 ## 4. Results
 
-These cover 21 published all-breed days from four superintendents: 11 from Jack Bradshaw
+These cover 33 published all-breed days from five superintendents: 11 from Jack Bradshaw
 (California and Arizona, 2022–2026), 3 from Rau Dog Shows (New Jersey and Maryland, 2024), 2
-from MB-F (North Carolina and Michigan, 2026) and 5 from Jack Onofrio (Iowa and Texas, 2026).
+from MB-F (North Carolina and Michigan, 2026), 5 from Jack Onofrio (Iowa and Texas, 2026) and 12
+from Baray Dog Shows (Wisconsin, Oregon, Washington and Idaho, 2025–2026).
 
 | Day | Lower bound | Published | 3c | 3c status |
 |---|---|---|---|---|
@@ -162,27 +163,41 @@ from MB-F (North Carolina and Michigan, 2026) and 5 from Jack Onofrio (Iowa and 
 | Conroe 2026-11-28 (Onofrio) | 7:13 PM | 8:22 PM | 7:25 PM | Optimal |
 | Conroe 2026-11-29 (Onofrio) | 6:17 PM | 8:02 PM | 6:22 PM | Optimal |
 | Conroe 2026-11-30 (Onofrio) | 5:57 PM | 7:48 PM | 5:57 PM | Optimal |
+| Janesville-Beloit 2025-05-03 (Baray) | 5:14 PM | 7:14 PM | 5:14 PM | Optimal |
+| Janesville-Beloit 2025-05-04 (Baray) | 5:16 PM | 7:01 PM | 5:16 PM | Optimal |
+| Mt. Bachelor 2025-08-22 (Baray) | 3:00 PM | 5:44 PM | 3:04 PM | Optimal |
+| Mt. Bachelor 2025-08-23 (Baray) | 3:14 PM | 5:59 PM | 3:14 PM | Optimal |
+| Mt. Bachelor 2025-08-24 (Baray) | 2:52 PM | 4:47 PM | 2:52 PM | Optimal |
+| Spokane 2026-05-22 (Baray) | 4:57 PM | 6:07 PM | 4:57 PM | Optimal |
+| Spokane 2026-05-23 (Baray) | 4:41 PM | 6:41 PM | 4:51 PM | Optimal |
+| Coeur d'Alene 2026-05-24 (Baray) | 5:26 PM | 6:41 PM | 5:26 PM | Optimal |
+| Coeur d'Alene 2026-05-25 (Baray) | 5:16 PM | 5:41 PM | 5:21 PM | Feasible, not proven |
+| Clackamas 2026-06-19 (Baray) | 5:43 PM | 8:58 PM | 5:43 PM | Optimal |
+| Clackamas 2026-06-20 (Baray) | 5:55 PM | 9:25 PM | 5:55 PM | Optimal |
+| Clackamas 2026-06-21 (Baray) | 5:45 PM | 7:00 PM | 5:45 PM | Optimal |
 
-| Total over the 21 days (Bradshaw + Rau + MB-F + Onofrio) | Published | 3b | 3c |
+| Total over the 33 days (Bradshaw + Rau + MB-F + Onofrio + Baray) | Published | 3b | 3c |
 |---|---|---|---|
-| Short blocks (under 15 dogs) | 70 (55 + 4 + 1 + 10) | 56 (44 + 1 + 1 + 10) | 21 (14 + 1 + 1 + 5) |
-| Equipment switches in a ring | 611 (358 + 78 + 75 + 100) | 326 (166 + 40 + 32 + 88) | 319 (163 + 40 + 30 + 86) |
-| Judge ring changes (outside lunch) | 39 (21 + 11 + 1 + 6) | 0 | 0 |
-| Exhibitor conflict minutes (opted-in, synthetic seed 0) | 21,901 (16,937 + 529 + 762 + 3,674) | 9,042 (7,401 + 90 + 197 + 1,355) | 9,303 (7,541 + 133 + 267 + 1,362) |
-| Judge idle minutes | 2,134 (1,258 + 399 + 74 + 403) | 3,156 (1,911 + 235 + 238 + 772) | 2,632 (1,549 + 175 + 214 + 693) |
-| Mean minutes above the lower bound | 106 (86, 143, 135, 116) | 5 (7, 2, 0, 5) | 3 (4, 3, 0, 5) |
+| Short blocks (under 15 dogs) | 94 (55 + 4 + 1 + 10 + 24) | 68 (44 + 1 + 1 + 10 + 12) | 27 (14 + 1 + 1 + 5 + 6) |
+| Equipment switches in a ring | 857 (358 + 78 + 75 + 100 + 246) | 500 (166 + 40 + 32 + 88 + 174) | 496 (163 + 40 + 30 + 86 + 177) |
+| Judge ring changes (outside lunch) | 48 (21 + 11 + 1 + 6 + 9) | 3 (0 + 0 + 0 + 0 + 3) | 5 (0 + 0 + 0 + 0 + 5) |
+| Exhibitor conflict minutes (opted-in, synthetic seed 0) | 25,437 (16,937 + 529 + 762 + 3,674 + 3,536) | 10,065 (7,401 + 90 + 197 + 1,355 + 1,023) | 10,195 (7,541 + 133 + 267 + 1,362 + 892) |
+| Judge idle minutes | 3,314 (1,258 + 399 + 74 + 403 + 1,180) | 4,426 (1,911 + 235 + 238 + 772 + 1,270) | 4,311 (1,549 + 175 + 214 + 693 + 1,679) |
+| Mean minutes above the lower bound | 111 (86, 143, 135, 116, 120) | 4 (7, 2, 0, 5, 1) | 3 (4, 3, 0, 5, 2) |
 
 Each part is rounded on its own, so the parts can miss the total by a minute.
 
-- Conflicts in 3c are lower than published on every day: 58% lower in total, 39–98% lower on
+- Conflicts in 3c are lower than published on every day: 60% lower in total, 39–98% lower on
   the eight smaller Bradshaw days, and 47–61% lower on the three Palm Springs days, where most
-  conflict minutes are. On the MB-F days they fall 92% and 59%, and on the Onofrio days 54–85%.
+  conflict minutes are. On the MB-F days they fall 92% and 59%, on the Onofrio days 54–85%, and
+  on the Baray days 19–100% (75% in total, 3,536 → 892).
 - Judge idle is the price on the Bradshaw days: 3c has 1,549 idle minutes, more than the
   published programs' 1,258. The budget allows up to twice the least idle the idle phase finds.
   On the Rau days idle falls instead (399 → 175), with conflicts down 75% (529 → 133). On the
   MB-F days the published programs are already low on idle (74 minutes), and 3c triples it
   (214) while cutting conflicts from 762 to 267. On the Onofrio days idle rises from 403 to 693
-  minutes and conflicts fall from 3,674 to 1,362.
+  minutes and conflicts fall from 3,674 to 1,362, and on the Baray days idle rises from 1,180 to
+  1,679.
 - **The MB-F days reach the bound exactly** (5:28 and 6:02 PM, proven optimal), against
   published finishes 2–2½ hours later (7:58 and 8:02 PM). 3c starts groups at 11:45 AM; the
   programs start them at 2:15 and 1:45 PM. Ingham County has 1,032 breed entries, 11 judges and
@@ -194,6 +209,12 @@ Each part is rounded on its own, so the parts can miss the total by a minute.
   takes ring 7 from 12:40 PM and two of the day's judges), so 3c may use a ring or a judge the
   specialty has. And many Onofrio lunches are printed without a time ("goes to lunch"), so the
   validator places them as it does an unstated lunch.
+- **The Baray days come within 0–10 minutes of the bound**; 9 of the 12 reach it, and all but
+  Coeur d'Alene 5/25 are proven optimal. 3c starts groups at 10:35–11:55 AM; the programs start
+  them at 12:15–3:15 PM, and the published Clackamas days finish 1¼–3½ hours after 3c. Baray
+  never prints the group order, so each published program's groups are timed in the order they
+  become ready (SPEC §8). The Baray parser also leaves out concurrent specialty rings, as the
+  Onofrio one does.
 - **The Rau days start groups two hours earlier than published.** 3c starts groups at
   11:05–11:15 AM; the programs start them at 1:00–1:45 PM. No Rau judge has more than 120 entries
   (under five hours), so no one needs a lunch and H14 does not hold groups back. This sharpens the
@@ -206,9 +227,14 @@ Each part is rounded on its own, so the parts can miss the total by a minute.
   breaks H12 the same way; Ingham County closes at 10:00 PM. So do Onofrio's: Council Bluffs
   closes at 6:00 PM and Conroe at 8:00 PM. Four of the five published Onofrio programs finish
   after closing as timed here (Conroe 11/30 at 7:48 PM does not); 3c finishes 30 minutes to
-  2 hours before it.
-- No judge changes rings outside lunch in 3b or 3c. The 12 and 16 changes of earlier runs came
-  from pinned Beginner Puppy, FSS and specialty blocks, which are no longer scheduled.
+  2 hours before it. Baray covers print show hours too: Janesville-Beloit closes at 6:00 PM,
+  Spokane and Coeur d'Alene at 7:00 PM, and Mt. Bachelor and Clackamas at 8:00 PM. Four
+  published Baray programs finish after closing as timed here (both Janesville-Beloit days and
+  Clackamas 6/19 and 6/20); 3c finishes 46 minutes to 5 hours 8 minutes before closing.
+- Judges change rings outside lunch in 3b or 3c only on the Mt. Bachelor days (3 changes in 3b,
+  5 in 3c), where 6 or 7 judges share 5 rings, so some judges must move. The 12 and 16 changes
+  of earlier runs came from pinned Beginner Puppy, FSS and specialty blocks, which are no longer
+  scheduled.
 - Phase limits mattered. With 60-second idle and conflict phases, 3c had 10,361 conflict
   minutes and 2,183 idle. A 180-second idle phase tightened the budget (Palm Springs 1/5:
   cap 511 → about 338, idle used 511 → 239), giving 10,194 and 1,703. A 180-second conflict
@@ -222,11 +248,14 @@ Each part is rounded on its own, so the parts can miss the total by a minute.
   dogs, so they cannot be made larger.
 - 3c breaks no hard rule on any day. No judge is over the V1 limit once juniors and sweepstakes
   are left out (the heaviest has 175 entries).
-- 15 of the 21 published programs (6 Bradshaw, 2 Rau, 2 MB-F, 5 Onofrio) break at least one hard
-  rule as this project defines them. MB-F schedules most blocks at 25 dogs an hour (median 2.40
+- 24 of the 33 published programs (6 Bradshaw, 2 Rau, 2 MB-F, 5 Onofrio, 9 Baray) break at least
+  one hard rule as this project defines them. MB-F schedules most blocks at 25 dogs an hour (median 2.40
   min/dog), but 8 of 47 at 26–30, so timed at 25 those overrun (H3, H4). Onofrio also schedules at
   25 an hour (median 2.41) but books long blocks: 45 of its 159 have more than 31 dogs, so every
-  Onofrio program breaks the 75-minute cap (H1).
+  Onofrio program breaks the 75-minute cap (H1). Six Baray programs book blocks of 32–39 dogs,
+  over the cap (H1), and six leave a judge with more than five hours of judging and no break of
+  45 minutes (H6). Mt. Bachelor 8/22 breaks H3 and H4 as MB-F does; Mt. Bachelor 8/23 and 8/24
+  and Coeur d'Alene 5/25 break nothing.
 
 **How to read the clock times.** Group and BIS durations are deliberately conservative upper
 bounds (SPEC §2.5), so modeled finishes run later than real shows close. Published programs are
@@ -239,7 +268,8 @@ packing step fixed, at the trade price of 10 minutes per short block.
 **Runtime.** A full batch of bound and all four steps took about 57 minutes for 11 days, or 2–9
 minutes per day, before the conflict phases. With them, at 180 seconds each, the batch took
 about 3.5 hours, or 13–25 minutes per day. The three Rau days took 15–20 minutes each, the two MB-F days 17
-and 19, and the five Onofrio days 15–21.
+and 19, the five Onofrio days 15–21, and the twelve Baray days 14–23 (Mt. Bachelor 8/22, with
+363 entries, under a minute).
 
 **Ring-size experiment.** Three days, with invented layouts, because no published program states
 ring sizes. Each cell lists Del Sur 5/1, Palm Springs 1/4 and Sir Francis Drake 9/12.
@@ -254,7 +284,7 @@ Limiting ring sizes barely moved the finish, but cost ring changes and idle time
 are rough, because the last phase runs out of time on these runs, and they predate the change that
 counts any wait beyond a lunch's length as idle, so they understate it.
 
-**Tests.** All 385 pass, in about 7 minutes. The solver tests use short time limits, so they
+**Tests.** All 454 pass, in about 7 minutes. The solver tests use short time limits, so they
 should run with nothing else competing for CPU.
 
 **Type checking.** `mypy` (a dev extra) checks `src/optdog` clean. `solve/cpsat.py` is exempt
@@ -307,7 +337,7 @@ literals use, which OR-Tools' type stubs cannot express.
 |---|---|
 | From-scratch CP-SAT | Run end to end on one day only (Del Sur 5/1). Input round-trips and the greedy path are tested on all 11 |
 | Ring sizes | No real ring layout has been tested. The experiment covers three days with invented layouts |
-| Few data sources | Bradshaw (11 days, California and Arizona), Rau (3 days, New Jersey and Maryland), MB-F (2 days, North Carolina and Michigan) and Onofrio (5 days, Iowa and Texas) are parsed and solved. Four Baray programs (12 all-breed days, Wisconsin, Oregon, Washington and Idaho) and the Mid-Kentucky excerpt are in `data/raw/` without a parser. MB-F and Onofrio post only the current year's programs, so more days mean collecting them as they appear |
+| Few data sources | Bradshaw (11 days, California and Arizona), Rau (3 days, New Jersey and Maryland), MB-F (2 days, North Carolina and Michigan) Onofrio (5 days, Iowa and Texas) and Baray (12 days, Wisconsin, Oregon, Washington and Idaho) are parsed and solved. The Mid-Kentucky excerpt is in `data/raw/` without a parser. MB-F and Onofrio post only the current year's programs, so more days mean collecting them as they appear |
 | Validator coverage | It does not independently check H5, H10, H11 or H15. Those hold by construction in the solver |
 | No practitioner review | No superintendent or show chair has looked at a generated program |
 

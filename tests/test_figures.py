@@ -1,5 +1,6 @@
 """The figures report and the baseline, from the saved results: complete, and true to the data."""
 
+import html
 import re
 
 import pytest
@@ -20,7 +21,7 @@ def test_figures_page_covers_every_day_and_states_the_data():
     days = figures.collect(p)
     assert page.startswith("<!doctype html>") and "http" not in page  # one file, works offline
     assert len(days) == len(DATA.program_keys())
-    assert all(d.label in page for d in days)
+    assert all(html.escape(d.label, quote=True) in page for d in days)  # e.g. "Coeur d&#x27;Alene"
     short = sum(x < p.short_block_dogs for d in days for x in d.solver.sizes)
     assert "Short blocks: " in page and f"{short} of {sum(len(d.solver.sizes) for d in days)} in 3c" in page
     assert all(page.count(f"var(--s-{k})") >= len(days) for k in ("published", "greedy", "solver"))

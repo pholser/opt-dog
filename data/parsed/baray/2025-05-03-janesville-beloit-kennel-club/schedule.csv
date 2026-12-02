@@ -1,0 +1,131 @@
+ring,judge,block_start,position,event,breed,group
+1,Mrs. Donna J Buxton,10:30,0,Setters (English),English Setter,Sporting
+1,Mrs. Donna J Buxton,10:30,1,Spaniels (English Springer),English Springer Spaniel,Sporting
+1,Mrs. Donna J Buxton,11:30,0,Spaniels (English Cocker),English Cocker Spaniel,Sporting
+2,Mr. Thomas Nesbitt,08:00,0,Pointers (German Shorthaired),German Shorthaired Pointer,Sporting
+2,Mr. Thomas Nesbitt,08:00,1,Retrievers (Labrador),Labrador Retriever,Sporting
+2,Mr. Thomas Nesbitt,09:00,0,Bracchi Italiani,Bracco Italiano,Sporting
+2,Mr. Thomas Nesbitt,09:00,1,Retrievers (Curly-Coated),Curly-Coated Retriever,Sporting
+2,Mr. Thomas Nesbitt,09:00,2,Spinoni Italiani,Spinone Italiano,Sporting
+2,Mr. Thomas Nesbitt,09:00,3,Retrievers (NSDT),Nova Scotia Duck Tolling Retriever,Sporting
+2,Mr. Thomas Nesbitt,09:00,4,Lagotti Romagnoli,Lagotto Romagnolo,Sporting
+2,Mr. Thomas Nesbitt,09:00,5,Retrievers (Golden),Golden Retriever,Sporting
+2,Mr. Thomas Nesbitt,10:00,0,Pointers (German Wirehaired),German Wirehaired Pointer,Sporting
+2,David B Swartwood,10:10,0,Spaniels (Irish Water),Irish Water Spaniel,Sporting
+2,David B Swartwood,10:10,1,Retrievers (Flat-Coated),Flat-Coated Retriever,Sporting
+2,David B Swartwood,10:10,2,Setters (Irish Red and White),Irish Red and White Setter,Sporting
+2,David B Swartwood,10:10,3,Retrievers (Chesapeake Bay),Chesapeake Bay Retriever,Sporting
+2,David B Swartwood,10:10,4,Vizslas,Vizsla,Sporting
+2,David B Swartwood,10:10,5,Spaniels (Cocker) Black,Cocker Spaniel (Black),Sporting
+2,David B Swartwood,11:10,0,Spaniels (Cocker) ASCOB,Cocker Spaniel (ASCOB),Sporting
+2,David B Swartwood,11:10,1,Spaniels (Field),Field Spaniel,Sporting
+2,David B Swartwood,11:10,2,Setters (Irish),Irish Setter,Sporting
+2,David B Swartwood,12:15,0,Setters (Gordon),Gordon Setter,Sporting
+3,Mrs. Shalisa D. Neely,08:00,0,Xoloitzcuintli,Xoloitzcuintli,Non-Sporting
+3,Mrs. Shalisa D. Neely,08:00,1,Tibetan Spaniels,Tibetan Spaniel,Non-Sporting
+3,Mrs. Shalisa D. Neely,08:00,2,Manchester Terriers (Toy),Manchester Terrier (Toy),Toy
+3,Mrs. Shalisa D. Neely,08:00,3,Toy Fox Terriers,Toy Fox Terrier,Toy
+3,Mrs. Shalisa D. Neely,08:00,4,Schipperkes,Schipperke,Non-Sporting
+3,Mrs. Shalisa D. Neely,08:00,5,Boston Terriers,Boston Terrier,Non-Sporting
+3,Mrs. Shalisa D. Neely,08:00,6,Russian Toys,Russian Toy,Toy
+3,Mrs. Shalisa D. Neely,08:00,7,Pugs,Pug,Toy
+3,Mrs. Shalisa D. Neely,08:00,8,Shiba Inu,Shiba Inu,Non-Sporting
+3,Mrs. Shalisa D. Neely,09:00,0,French Bulldogs,French Bulldog,Non-Sporting
+3,Mrs. Shalisa D. Neely,09:00,1,Norwegian Lundehunds,Norwegian Lundehund,Non-Sporting
+3,Mrs. Shalisa D. Neely,09:00,2,Japanese Chin,Japanese Chin,Toy
+3,Mrs. Shalisa D. Neely,09:00,3,American Eskimo Dogs,American Eskimo Dog,Non-Sporting
+3,Mrs. Shalisa D. Neely,09:00,4,Coton de Tulear,Coton de Tulear,Non-Sporting
+3,Mrs. Shalisa D. Neely,09:00,5,Lowchen,Lowchen,Non-Sporting
+3,Mrs. Shalisa D. Neely,10:00,0,Biewer Terriers,Biewer Terrier,Toy
+3,Mrs. Shalisa D. Neely,10:00,1,Havanese,Havanese,Toy
+3,Mrs. Shalisa D. Neely,10:00,2,Silky Terriers,Silky Terrier,Toy
+3,Mrs. Shalisa D. Neely,10:00,3,Yorkshire Terriers,Yorkshire Terrier,Toy
+3,Mrs. Shalisa D. Neely,10:00,4,Lhasa Apsos,Lhasa Apso,Non-Sporting
+3,Mrs. Shalisa D. Neely,10:00,5,Poodles (Miniature),Poodle (Miniature),Non-Sporting
+3,Mrs. Shalisa D. Neely,10:00,6,Poodles (Toy),Poodle (Toy),Toy
+3,Mrs. Shalisa D. Neely,10:00,7,Tibetan Terriers,Tibetan Terrier,Non-Sporting
+3,Mrs. Shalisa D. Neely,10:00,8,Bulldogs,Bulldog,Non-Sporting
+3,Mrs. Shalisa D. Neely,10:00,9,Chinese Shar-Pei,Chinese Shar-Pei,Non-Sporting
+3,Mrs. Shalisa D. Neely,10:00,10,Chow Chows,Chow Chow,Non-Sporting
+3,Mrs. Shalisa D. Neely,11:00,0,Keeshonden,Keeshond,Non-Sporting
+3,Mrs. Shalisa D. Neely,11:00,1,Dalmatians,Dalmatian,Non-Sporting
+3,Mrs. Shalisa D. Neely,11:00,2,Poodles (Standard),Poodle (Standard),Non-Sporting
+4,Ms. Linda Robey,08:00,0,Doberman Pinschers,Doberman Pinscher,Working
+4,Ms. Linda Robey,08:00,1,Berger Picards,Berger Picard,Herding
+4,Ms. Linda Robey,09:00,0,German Shepherd Dogs,German Shepherd Dog,Herding
+4,Ms. Linda Robey,09:00,1,Australian Shepherds,Australian Shepherd,Herding
+4,Ms. Linda Robey,10:00,0,Beaucerons,Beauceron,Herding
+4,Ms. Linda Robey,10:00,1,Bearded Collies,Bearded Collie,Herding
+4,Ms. Linda Robey,10:00,2,Border Collies,Border Collie,Herding
+4,Ms. Linda Robey,10:00,3,Bouviers des Flandres,Bouvier des Flandres,Herding
+4,Ms. Linda Robey,10:00,4,Belgian Tervuren,Belgian Tervuren,Herding
+4,Ms. Linda Robey,11:00,0,Collies (Smooth),Collie (Smooth),Herding
+4,Ms. Linda Robey,11:00,1,Collies (Rough),Collie (Rough),Herding
+4,Ms. Linda Robey,11:00,2,Akitas,Akita,Working
+4,Ms. Linda Robey,11:00,3,Cardigan Welsh Corgis,Cardigan Welsh Corgi,Herding
+4,Ms. Linda Robey,12:45,0,Swedish Vallhunds,Swedish Vallhund,Herding
+4,Ms. Linda Robey,12:45,1,Miniature American Shepherds,Miniature American Shepherd,Herding
+4,Ms. Linda Robey,12:45,2,Shetland Sheepdogs,Shetland Sheepdog,Herding
+4,Ms. Linda Robey,12:45,3,Pembroke Welsh Corgis,Pembroke Welsh Corgi,Herding
+4,Ms. Linda Robey,12:45,4,Old English Sheepdogs,Old English Sheepdog,Herding
+4,Ms. Linda Robey,12:45,5,Mudik,Mudi,Herding
+4,Ms. Linda Robey,12:45,6,Spanish Water Dogs,Spanish Water Dog,Herding
+4,Ms. Linda Robey,12:45,7,Icelandic Sheepdogs,Icelandic Sheepdog,Herding
+5,Mr. Timothy Catterson,10:30,0,Basset Hounds,Basset Hound,Hound
+5,Mr. Timothy Catterson,10:30,1,Whippets,Whippet,Hound
+5,Mr. Timothy Catterson,10:30,2,Spaniels (Clumber),Clumber Spaniel,Sporting
+5,Mr. Timothy Catterson,11:40,0,Grand Basset Griffon Vendeens,Grand Basset Griffon Vendeen,Hound
+5,Mr. Timothy Catterson,11:40,1,Harriers,Harrier,Hound
+5,Mr. Timothy Catterson,11:40,2,Irish Wolfhounds,Irish Wolfhound,Hound
+5,Mr. Timothy Catterson,11:40,3,Norwegian Elkhounds,Norwegian Elkhound,Hound
+5,Mr. Timothy Catterson,11:40,4,Otterhounds,Otterhound,Hound
+5,Mr. Timothy Catterson,11:40,5,Borzois,Borzoi,Hound
+5,Mr. Timothy Catterson,11:40,6,Beagles (over 13 in.),Beagle (15 Inch),Hound
+5,Mr. Timothy Catterson,12:45,0,Basenjis,Basenji,Hound
+5,Mr. Timothy Catterson,12:45,1,Dachshunds (Longhaired),Dachshund (Longhaired),Hound
+5,Mr. Timothy Catterson,12:45,2,Dachshunds (Smooth),Dachshund (Smooth),Hound
+5,Mr. Timothy Catterson,13:45,0,Dachshunds (Wirehaired),Dachshund (Wirehaired),Hound
+5,Mr. Timothy Catterson,13:45,1,Rhodesian Ridgebacks,Rhodesian Ridgeback,Hound
+5,Mr. Timothy Catterson,13:45,2,Brittanys,Brittany,Sporting
+6,Mr. John C Ramirez,08:00,0,Rottweilers,Rottweiler,Working
+6,Mr. John C Ramirez,08:00,1,Mastiffs,Mastiff,Working
+6,Mr. John C Ramirez,08:00,2,Boxers,Boxer,Working
+6,Mr. John C Ramirez,08:00,3,Bullmastiffs,Bullmastiff,Working
+6,Mr. John C Ramirez,08:00,4,Danish-Swedish Farmdogs,Danish-Swedish Farmdog,Working
+6,Mr. John C Ramirez,09:00,0,Leonbergers,Leonberger,Working
+6,Mr. John C Ramirez,09:00,1,Dogues de Bordeaux,Dogue de Bordeaux,Working
+6,Mr. John C Ramirez,09:00,2,Cane Corso,Cane Corso,Working
+6,Mr. John C Ramirez,09:00,3,Great Danes,Great Dane,Working
+6,Mr. John C Ramirez,10:00,0,Saint Bernards,Saint Bernard,Working
+6,Mr. John C Ramirez,10:00,1,Giant Schnauzers,Giant Schnauzer,Working
+6,Mr. John C Ramirez,10:00,2,Alaskan Malamutes,Alaskan Malamute,Working
+6,Mr. John C Ramirez,10:00,3,Bernese Mountain Dogs,Bernese Mountain Dog,Working
+6,Mr. John C Ramirez,10:00,4,Portuguese Water Dogs,Portuguese Water Dog,Working
+6,Mr. John C Ramirez,11:00,0,Samoyeds,Samoyed,Working
+6,Mr. John C Ramirez,11:00,1,Siberian Huskies,Siberian Husky,Working
+7,David B Swartwood,08:00,0,Bull Terriers (White),Bull Terrier (White),Terrier
+7,David B Swartwood,08:00,1,Bull Terriers (Colored),Bull Terrier (Colored),Terrier
+7,David B Swartwood,08:00,2,Miniature Bull Terriers,Miniature Bull Terrier,Terrier
+7,David B Swartwood,08:00,3,American Staffordshire Terriers,American Staffordshire Terrier,Terrier
+7,David B Swartwood,08:00,4,Staffordshire Bull Terriers,Staffordshire Bull Terrier,Terrier
+7,David B Swartwood,08:00,5,Australian Terriers,Australian Terrier,Terrier
+7,David B Swartwood,09:00,0,Dandie Dinmont Terriers,Dandie Dinmont Terrier,Terrier
+7,David B Swartwood,09:00,1,Norfolk Terriers,Norfolk Terrier,Terrier
+7,David B Swartwood,09:00,2,American Hairless Terriers,American Hairless Terrier,Terrier
+7,David B Swartwood,09:00,3,Bedlington Terriers,Bedlington Terrier,Terrier
+7,David B Swartwood,09:00,4,Border Terriers,Border Terrier,Terrier
+7,David B Swartwood,09:00,5,Scottish Terriers,Scottish Terrier,Terrier
+7,David B Swartwood,09:00,6,West Highland White Terriers,West Highland White Terrier,Terrier
+7,Mr. Thomas Nesbitt,10:10,0,Chinese Crested,Chinese Crested,Toy
+7,Mr. Thomas Nesbitt,10:10,1,Pomeranians,Pomeranian,Toy
+7,Mr. Thomas Nesbitt,10:10,2,Shih Tzu,Shih Tzu,Toy
+7,Mr. Thomas Nesbitt,10:10,3,Chihuahuas (Smooth Coat),Chihuahua (Smooth Coat),Toy
+7,Mr. Thomas Nesbitt,11:10,0,Chihuahuas (Long Coat),Chihuahua (Long Coat),Toy
+7,Mr. Thomas Nesbitt,11:10,1,Papillons,Papillon,Toy
+7,Mr. Thomas Nesbitt,11:10,2,Cavalier King Charles Spaniels,Cavalier King Charles Spaniel,Toy
+7,David B Swartwood,13:10,0,Glen of Imaal Terriers,Glen of Imaal Terrier,Terrier
+7,David B Swartwood,13:10,1,Cairn Terriers,Cairn Terrier,Terrier
+7,David B Swartwood,13:10,2,Kerry Blue Terriers,Kerry Blue Terrier,Terrier
+7,David B Swartwood,13:10,3,Soft Coated Wheaten Terriers,Soft Coated Wheaten Terrier,Terrier
+7,David B Swartwood,13:10,4,Airedale Terriers,Airedale Terrier,Terrier
+8,Mrs. Donna J Buxton,12:00,0,Spaniels (Welsh Springer),Welsh Springer Spaniel,Sporting

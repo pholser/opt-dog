@@ -18,8 +18,9 @@ URL pattern: `https://www.jbradshaw.com/<id>/jp.pdf`
 ## Baray (`baray/`)
 
 URL pattern: `https://baray-production-storage.s3.us-west-2.amazonaws.com/judging_program/<key>.pdf`
-Downloaded 2026-11-04; no parser yet. Letter-size pages (one legal-size), ring listings in three
-columns; the cover and back pages carry show information, maps and RV parking.
+Downloaded 2026-11-04. Parsed (`ingest/baray.py`, `manifest.csv`). Letter-size pages (one legal-size),
+ring listings in three columns; the cover and back pages carry show information, maps and RV parking.
+None publishes the group order ("Group Order will be announced").
 
 - 0IsweiQquNV4n5MuNiFsEKR8yAbJ31RpKPpm0jiV.pdf — Janesville-Beloit KC, Jefferson WI, Sat–Sun May 3–4 2025
   (2 all-breed days; Welsh Springer designated specialty Sat); show hours 6 AM–6 PM

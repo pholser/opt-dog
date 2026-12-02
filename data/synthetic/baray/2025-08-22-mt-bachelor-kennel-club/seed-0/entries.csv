@@ -1,0 +1,364 @@
+dog,sex,status,exhibitor,judge,event
+D00001,D,champion,O0001,Mr. Joe C Walton,German Pinschers
+D00003,D,class,O0002,Mr. Joe C Walton,Dogues de Bordeaux
+D00004,D,champion,O0003,Mr. Joe C Walton,Dogues de Bordeaux
+D00005,B,class,O0004,Mr. Joe C Walton,Bullmastiffs
+D00006,D,class,O0005,Mr. Joe C Walton,Boxers
+D00007,B,class,O0004,Mr. Joe C Walton,Boxers
+D00008,B,champion,O0007,Mr. Joe C Walton,Boxers
+D00009,D,champion,O0008,Mr. Joe C Walton,Greater Swiss Mountain Dogs
+D00010,D,class,O0004,Mr. Joe C Walton,Mastiffs
+D00012,D,class,O0004,Mr. Joe C Walton,Rottweilers
+D00013,D,class,O0011,Mr. Joe C Walton,Rottweilers
+D00015,B,class,O0012,Mr. Joe C Walton,Rottweilers
+D00016,B,class,O0013,Mr. Joe C Walton,Rottweilers
+D00018,B,class,O0013,Mr. Joe C Walton,Rottweilers
+D00019,B,class,O0015,Mr. Joe C Walton,Rottweilers
+D00020,B,class,O0016,Mr. Joe C Walton,Rottweilers
+D00021,B,class,O0016,Mr. Joe C Walton,Rottweilers
+D00022,D,champion,O0018,Mr. Joe C Walton,Rottweilers
+D00023,D,champion,O0019,Mr. Joe C Walton,Rottweilers
+D00024,D,champion,O0020,Mr. Joe C Walton,Rottweilers
+D00025,D,champion,O0021,Mr. Joe C Walton,Rottweilers
+D00027,D,champion,O0022,Mr. Joe C Walton,Pointers
+D00029,B,champion,O0022,Mr. Joe C Walton,Pointers
+D00030,D,class,O0024,Mr. Joe C Walton,Saint Bernards
+D00031,B,class,O0007,Mr. Joe C Walton,Akitas
+D00032,D,champion,O0026,Mr. Joe C Walton,Great Danes
+D00034,D,champion,O0027,Mr. Joe C Walton,Great Pyrenees
+D00035,B,class,O0028,Mr. Joe C Walton,Bouviers des Flandres
+D00037,D,class,O0029,Mr. Joe C Walton,Doberman Pinschers
+D00040,B,class,O0030,Mr. Joe C Walton,Doberman Pinschers
+D00041,B,class,O0031,Mr. Joe C Walton,Doberman Pinschers
+D00042,B,class,O0031,Mr. Joe C Walton,Doberman Pinschers
+D00043,D,champion,O0033,Mr. Joe C Walton,Doberman Pinschers
+D00045,B,champion,O0033,Mr. Joe C Walton,Doberman Pinschers
+D00046,D,class,O0035,Mr. Joe C Walton,Bernese Mountain Dogs
+D00047,D,class,O0036,Mr. Joe C Walton,Bernese Mountain Dogs
+D00049,D,class,O0008,Mr. Joe C Walton,Bernese Mountain Dogs
+D00050,B,class,O0038,Mr. Joe C Walton,Bernese Mountain Dogs
+D00051,B,class,O0039,Mr. Joe C Walton,Bernese Mountain Dogs
+D00052,B,class,O0040,Mr. Joe C Walton,Bernese Mountain Dogs
+D00055,D,champion,O0041,Mr. Joe C Walton,Bernese Mountain Dogs
+D00056,B,champion,O0042,Mr. Joe C Walton,Bernese Mountain Dogs
+D00059,D,class,O0021,Mr. Joe C Walton,Newfoundlands
+D00062,B,champion,O0021,Mr. Joe C Walton,Newfoundlands
+D00064,B,class,O0045,Mr. Joe C Walton,Samoyeds
+D00066,B,class,O0045,Mr. Joe C Walton,Samoyeds
+D00067,D,champion,O0045,Mr. Joe C Walton,Samoyeds
+D00070,D,class,O0008,Mr. Joe C Walton,Siberian Huskies
+D00071,B,class,O0008,Mr. Joe C Walton,Siberian Huskies
+D00072,B,class,O0050,Mr. Joe C Walton,Siberian Huskies
+D00073,B,class,O0050,Mr. Joe C Walton,Siberian Huskies
+D00075,B,champion,O0052,Mr. Joe C Walton,Siberian Huskies
+D00076,B,champion,O0053,Mr. Joe C Walton,Siberian Huskies
+D00077,B,champion,O0054,Mr. Joe C Walton,Siberian Huskies
+D00080,D,champion,O0055,Mr. Robert J Shreve,Norwegian Buhunds
+D00081,D,class,O0055,Mr. Robert J Shreve,Finnish Lapphunds
+D00082,B,class,O0057,Mr. Robert J Shreve,Finnish Lapphunds
+D00083,B,class,O0058,Mr. Robert J Shreve,Finnish Lapphunds
+D00084,D,champion,O0059,Mr. Robert J Shreve,Finnish Lapphunds
+D00086,D,class,O0060,Mr. Robert J Shreve,Australian Cattle Dogs
+D00087,D,class,O0061,Mr. Robert J Shreve,Australian Cattle Dogs
+D00088,B,class,O0062,Mr. Robert J Shreve,Australian Cattle Dogs
+D00089,B,class,O0063,Mr. Robert J Shreve,Australian Cattle Dogs
+D00093,B,champion,O0064,Mr. Robert J Shreve,Australian Cattle Dogs
+D00096,D,champion,O0065,Mr. Robert J Shreve,Cardigan Welsh Corgis
+D00099,D,class,O0066,Mr. Robert J Shreve,Pembroke Welsh Corgis
+D00100,D,class,O0066,Mr. Robert J Shreve,Pembroke Welsh Corgis
+D00101,B,class,O0068,Mr. Robert J Shreve,Pembroke Welsh Corgis
+D00102,B,class,O0069,Mr. Robert J Shreve,Pembroke Welsh Corgis
+D00103,D,class,O0070,Mr. Robert J Shreve,Miniature American Shepherds
+D00104,B,class,O0071,Mr. Robert J Shreve,Miniature American Shepherds
+D00105,B,class,O0072,Mr. Robert J Shreve,Miniature American Shepherds
+D00106,D,champion,O0073,Mr. Robert J Shreve,Miniature American Shepherds
+D00108,D,champion,O0074,Mr. Robert J Shreve,Miniature American Shepherds
+D00112,B,champion,O0075,Mr. Robert J Shreve,Belgian Malinois
+D00113,D,class,O0076,Mr. Robert J Shreve,Beaucerons
+D00114,B,class,O0076,Mr. Robert J Shreve,Beaucerons
+D00116,B,champion,O0078,Mr. Robert J Shreve,Berger Picards
+D00118,D,champion,O0079,Mr. Robert J Shreve,Belgian Sheepdogs
+D00120,B,class,O0070,Mr. Robert J Shreve,German Shepherd Dogs
+D00121,B,class,O0081,Mr. Robert J Shreve,German Shepherd Dogs
+D00122,B,class,O0082,Mr. Robert J Shreve,German Shepherd Dogs
+D00124,B,class,O0083,Mr. Robert J Shreve,Belgian Tervuren
+D00126,D,class,O0084,Mr. Robert J Shreve,Australian Shepherds
+D00127,D,class,O0085,Mr. Robert J Shreve,Australian Shepherds
+D00128,D,class,O0086,Mr. Robert J Shreve,Australian Shepherds
+D00130,D,class,O0086,Mr. Robert J Shreve,Australian Shepherds
+D00131,B,class,O0088,Mr. Robert J Shreve,Australian Shepherds
+D00132,B,class,O0089,Mr. Robert J Shreve,Australian Shepherds
+D00133,B,class,O0090,Mr. Robert J Shreve,Australian Shepherds
+D00134,B,class,O0091,Mr. Robert J Shreve,Australian Shepherds
+D00135,B,class,O0092,Mr. Robert J Shreve,Australian Shepherds
+D00136,D,champion,O0093,Mr. Robert J Shreve,Australian Shepherds
+D00137,D,champion,O0094,Mr. Robert J Shreve,Old English Sheepdogs
+D00139,B,champion,O0055,Mr. Robert J Shreve,Old English Sheepdogs
+D00140,B,champion,O0096,Mr. Robert J Shreve,Old English Sheepdogs
+D00142,D,champion,O0097,Carolyn A Herbel,Miniature Bull Terriers
+D00144,B,class,O0097,Carolyn A Herbel,Staffordshire Bull Terriers
+D00146,,nonregular,O0099,Carolyn A Herbel,Staffordshire Bull Terriers
+D00147,,nonregular,O0100,Carolyn A Herbel,Staffordshire Bull Terriers
+D00150,D,champion,O0100,Carolyn A Herbel,Staffordshire Bull Terriers
+D00151,D,champion,O0100,Carolyn A Herbel,Staffordshire Bull Terriers
+D00153,D,champion,O0103,Carolyn A Herbel,Rat Terriers
+D00154,D,champion,O0103,Carolyn A Herbel,Rat Terriers
+D00158,B,class,O0105,Carolyn A Herbel,Border Terriers
+D00159,B,class,O0106,Carolyn A Herbel,Cairn Terriers
+D00160,D,champion,O0107,Carolyn A Herbel,Glen of Imaal Terriers
+D00162,D,champion,O0108,Carolyn A Herbel,Norwich Terriers
+D00163,B,champion,O0108,Carolyn A Herbel,Norwich Terriers
+D00164,D,class,O0097,Carolyn A Herbel,Miniature Schnauzers
+D00165,D,class,O0111,Carolyn A Herbel,Miniature Schnauzers
+D00166,D,class,O0112,Carolyn A Herbel,Miniature Schnauzers
+D00167,B,class,O0112,Carolyn A Herbel,Miniature Schnauzers
+D00168,B,class,O0114,Carolyn A Herbel,Miniature Schnauzers
+D00172,D,class,O0115,Carolyn A Herbel,Airedale Terriers
+D00173,D,champion,O0116,Mr. Raymond V Filburn Jr.,Chihuahuas (Long Coat)
+D00174,B,champion,O0117,Mr. Raymond V Filburn Jr.,Chihuahuas (Long Coat)
+D00175,B,class,O0118,Mr. Raymond V Filburn Jr.,Chihuahuas (Smooth Coat)
+D00176,B,class,O0119,Mr. Raymond V Filburn Jr.,Chihuahuas (Smooth Coat)
+D00177,D,champion,O0117,Mr. Raymond V Filburn Jr.,Chihuahuas (Smooth Coat)
+D00178,D,class,O0121,Mr. Raymond V Filburn Jr.,Miniature Pinschers
+D00179,D,class,O0122,Mr. Raymond V Filburn Jr.,Miniature Pinschers
+D00180,B,class,O0122,Mr. Raymond V Filburn Jr.,Miniature Pinschers
+D00181,D,champion,O0122,Mr. Raymond V Filburn Jr.,Miniature Pinschers
+D00182,D,class,O0122,Mr. Raymond V Filburn Jr.,Brussels Griffons
+D00183,B,class,O0126,Mr. Raymond V Filburn Jr.,Brussels Griffons
+D00184,D,class,O0127,Mr. Raymond V Filburn Jr.,Chinese Crested
+D00186,B,class,O0128,Mr. Raymond V Filburn Jr.,Chinese Crested
+D00189,D,class,O0129,Mr. Raymond V Filburn Jr.,Pugs
+D00190,B,class,O0130,Mr. Raymond V Filburn Jr.,Pugs
+D00191,B,class,O0131,Mr. Raymond V Filburn Jr.,Pugs
+D00192,B,class,O0131,Mr. Raymond V Filburn Jr.,Pugs
+D00193,D,champion,O0133,Mr. Raymond V Filburn Jr.,Pugs
+D00194,D,champion,O0134,Mr. Raymond V Filburn Jr.,Pugs
+D00198,B,champion,O0134,Mr. Raymond V Filburn Jr.,Pugs
+D00200,B,champion,O0136,Mr. Raymond V Filburn Jr.,"English Toy Spaniels, BL&PC"
+D00204,D,champion,O0137,Mr. Raymond V Filburn Jr.,Pomeranians
+D00205,D,class,O0138,Mr. Raymond V Filburn Jr.,Cavalier King Charles Span
+D00206,D,class,O0139,Mr. Raymond V Filburn Jr.,Cavalier King Charles Span
+D00207,D,class,O0140,Mr. Raymond V Filburn Jr.,Cavalier King Charles Span
+D00208,D,class,O0140,Mr. Raymond V Filburn Jr.,Cavalier King Charles Span
+D00209,D,class,O0142,Mr. Raymond V Filburn Jr.,Cavalier King Charles Span
+D00210,D,class,O0143,Mr. Raymond V Filburn Jr.,Cavalier King Charles Span
+D00211,D,class,O0122,Mr. Raymond V Filburn Jr.,Cavalier King Charles Span
+D00212,D,class,O0145,Mr. Raymond V Filburn Jr.,Cavalier King Charles Span
+D00213,B,class,O0145,Mr. Raymond V Filburn Jr.,Cavalier King Charles Span
+D00214,B,class,O0145,Mr. Raymond V Filburn Jr.,Cavalier King Charles Span
+D00215,B,class,O0148,Mr. Raymond V Filburn Jr.,Cavalier King Charles Span
+D00216,B,class,O0148,Mr. Raymond V Filburn Jr.,Cavalier King Charles Span
+D00217,B,class,O0150,Mr. Raymond V Filburn Jr.,Cavalier King Charles Span
+D00218,B,class,O0151,Mr. Raymond V Filburn Jr.,Cavalier King Charles Span
+D00219,B,class,O0127,Mr. Raymond V Filburn Jr.,Cavalier King Charles Span
+D00222,D,champion,O0153,Mr. Raymond V Filburn Jr.,Cavalier King Charles Span
+D00224,D,champion,O0154,Mr. Raymond V Filburn Jr.,Cavalier King Charles Span
+D00228,D,champion,O0155,Mr. Raymond V Filburn Jr.,Havanese
+D00233,B,class,O0156,Mr. Raymond V Filburn Jr.,Papillons
+D00235,B,class,O0157,Mr. Raymond V Filburn Jr.,Papillons
+D00236,B,class,O0158,Mr. Raymond V Filburn Jr.,Papillons
+D00238,D,class,O0159,Mr. Raymond V Filburn Jr.,Shih Tzu
+D00239,B,class,O0159,Mr. Raymond V Filburn Jr.,Shih Tzu
+D00240,B,class,O0161,Mr. Raymond V Filburn Jr.,Shih Tzu
+D00241,B,class,O0162,Mr. Raymond V Filburn Jr.,Shih Tzu
+D00242,D,class,O0161,Mr. Raymond V Filburn Jr.,Yorkshire Terriers
+D00245,B,class,O0164,Mr. Raymond V Filburn Jr.,Yorkshire Terriers
+D00246,D,champion,O0164,Mr. Raymond V Filburn Jr.,Yorkshire Terriers
+D00247,B,champion,O0166,Mr. Raymond V Filburn Jr.,Yorkshire Terriers
+D00248,B,champion,O0167,Mr. Raymond V Filburn Jr.,Pekingese
+D00250,B,class,O0168,Andrea Bradford M.D.,Portuguese Podengo Pequenos
+D00253,B,champion,O0169,Andrea Bradford M.D.,Beagles (13 in. and under)
+D00256,D,class,O0170,Andrea Bradford M.D.,Beagles (over 13 in.)
+D00257,B,class,O0171,Andrea Bradford M.D.,Beagles (over 13 in.)
+D00258,B,class,O0172,Andrea Bradford M.D.,Beagles (over 13 in.)
+D00259,B,class,O0173,Andrea Bradford M.D.,Beagles (over 13 in.)
+D00265,B,class,O0173,Andrea Bradford M.D.,Salukis
+D00266,B,class,O0173,Andrea Bradford M.D.,Salukis
+D00267,B,champion,O0176,Andrea Bradford M.D.,Salukis
+D00268,D,class,O0177,Andrea Bradford M.D.,Greyhounds
+D00269,D,class,O0177,Andrea Bradford M.D.,Greyhounds
+D00270,B,class,O0179,Andrea Bradford M.D.,Greyhounds
+D00273,D,class,O0180,Andrea Bradford M.D.,Rhodesian Ridgebacks
+D00275,B,class,O0181,Andrea Bradford M.D.,Rhodesian Ridgebacks
+D00278,D,champion,O0182,Andrea Bradford M.D.,Rhodesian Ridgebacks
+D00280,B,class,O0183,Andrea Bradford M.D.,Whippets
+D00283,D,class,O0184,Allen L Odom,Bulldogs
+D00284,B,champion,O0185,Allen L Odom,Bulldogs
+D00285,B,champion,O0186,Allen L Odom,Bulldogs
+D00288,D,class,O0187,Allen L Odom,Finnish Spitz
+D00289,D,class,O0188,Allen L Odom,Finnish Spitz
+D00291,B,class,O0186,Allen L Odom,Boston Terriers
+D00293,B,class,O0190,Allen L Odom,Schipperkes
+D00294,B,class,O0191,Allen L Odom,Schipperkes
+D00297,D,class,O0192,Allen L Odom,French Bulldogs
+D00298,D,class,O0193,Allen L Odom,French Bulldogs
+D00299,D,class,O0194,Allen L Odom,French Bulldogs
+D00301,B,class,O0195,Allen L Odom,French Bulldogs
+D00302,B,class,O0196,Allen L Odom,French Bulldogs
+D00304,B,class,O0196,Allen L Odom,French Bulldogs
+D00308,D,champion,O0184,Allen L Odom,French Bulldogs
+D00310,D,champion,O0199,Allen L Odom,Xoloitzcuintli
+D00311,D,champion,O0200,Allen L Odom,American Eskimo Dogs
+D00312,B,class,O0201,Allen L Odom,Dalmatians
+D00315,D,champion,O0201,Allen L Odom,Dalmatians
+D00317,B,champion,O0203,Allen L Odom,Dalmatians
+D00318,D,class,O0184,Allen L Odom,Poodles (Standard)
+D00319,D,class,O0184,Allen L Odom,Poodles (Standard)
+D00320,D,class,O0206,Allen L Odom,Poodles (Standard)
+D00321,D,class,O0206,Allen L Odom,Poodles (Standard)
+D00324,B,class,O0208,Allen L Odom,Poodles (Standard)
+D00325,D,champion,O0209,Allen L Odom,Poodles (Standard)
+D00327,D,champion,O0210,Mr. Joe C Walton,Pointers (Ger Shorthaired)
+D00330,B,champion,O0022,Mr. Joe C Walton,Pointers (Ger Shorthaired)
+D00331,D,class,O0212,Mr. Joe C Walton,Pointers (German Wirehaired)
+D00333,D,champion,O0213,Mr. Joe C Walton,Retrievers (Flat-Coated)
+D00334,B,champion,O0214,Mr. Joe C Walton,Bracchi Italiani
+D00335,D,class,O0215,Mr. Joe C Walton,Retrievers (Labrador)
+D00338,B,class,O0216,Mr. Joe C Walton,Retrievers (Labrador)
+D00340,B,class,O0217,Mr. Joe C Walton,Vizslas
+D00341,B,class,O0218,Mr. Joe C Walton,Vizslas
+D00342,B,class,O0172,Mr. Joe C Walton,Vizslas
+D00343,,nonregular,O0172,Mr. Joe C Walton,Vizslas
+D00344,D,champion,O0221,Mr. Joe C Walton,Vizslas
+D00345,B,champion,O0222,Mr. Joe C Walton,Vizslas
+D00346,D,class,O0223,Mr. Joe C Walton,Wirehaired Pointing Griffons
+D00348,B,champion,O0224,Mr. Joe C Walton,Setters (English)
+D00349,D,champion,O0225,Mr. Joe C Walton,Setters (Irish)
+D00351,B,champion,O0226,Mr. Joe C Walton,Setters (Irish)
+D00352,D,class,O0227,Mr. Joe C Walton,Retrievers (Golden)
+D00353,D,class,O0228,Mr. Joe C Walton,Retrievers (Golden)
+D00354,D,class,O0229,Mr. Joe C Walton,Retrievers (Golden)
+D00355,B,class,O0229,Mr. Joe C Walton,Retrievers (Golden)
+D00356,B,class,O0210,Mr. Joe C Walton,Retrievers (Golden)
+D00357,D,champion,O0210,Mr. Joe C Walton,Retrievers (Golden)
+D00358,B,class,O0233,Mr. Joe C Walton,Nederlandse Kooikerhondjes
+D00360,D,class,O0234,Mr. Joe C Walton,Spaniels (English Cocker)
+D00361,B,champion,O0235,Mr. Joe C Walton,Spaniels (English Cocker)
+D00033,B,champion,P001,Mr. Joe C Walton,Great Danes
+D00171,D,champion,P001,Carolyn A Herbel,Miniature Schnauzers
+D00145,B,class,P001,Carolyn A Herbel,Staffordshire Bull Terriers
+D00152,B,champion,P001,Carolyn A Herbel,Staffordshire Bull Terriers
+D00244,B,class,P001,Mr. Raymond V Filburn Jr.,Yorkshire Terriers
+D00292,B,champion,P001,Allen L Odom,Boston Terriers
+D00287,D,class,P001,Allen L Odom,Finnish Spitz
+D00303,B,class,P001,Allen L Odom,French Bulldogs
+D00295,D,champion,P001,Allen L Odom,Schipperkes
+D00296,B,champion,P001,Allen L Odom,Schipperkes
+D00090,B,class,P001-A1,Mr. Robert J Shreve,Australian Cattle Dogs
+D00129,D,class,P001-A1,Mr. Robert J Shreve,Australian Shepherds
+D00115,B,champion,P001-A1,Mr. Robert J Shreve,Beaucerons
+D00109,B,class,P001-A1,Mr. Robert J Shreve,Belgian Malinois
+D00097,B,champion,P001-A1,Mr. Robert J Shreve,Cardigan Welsh Corgis
+D00119,D,class,P001-A1,Mr. Robert J Shreve,German Shepherd Dogs
+D00078,B,champion,P001-A1,Mr. Robert J Shreve,Mudik
+D00138,D,champion,P001-A1,Mr. Robert J Shreve,Old English Sheepdogs
+D00098,D,class,P001-A1,Mr. Robert J Shreve,Pembroke Welsh Corgis
+D00095,B,champion,P001-A1,Mr. Robert J Shreve,Pumik
+D00061,B,champion,P002,Mr. Joe C Walton,Newfoundlands
+D00149,D,champion,P002,Carolyn A Herbel,Staffordshire Bull Terriers
+D00314,D,champion,P002,Allen L Odom,Dalmatians
+D00091,D,champion,P002,Mr. Robert J Shreve,Australian Cattle Dogs
+D00092,D,champion,P002,Mr. Robert J Shreve,Australian Cattle Dogs
+D00110,B,class,P002,Mr. Robert J Shreve,Belgian Malinois
+D00125,D,champion,P002,Mr. Robert J Shreve,Belgian Tervuren
+D00117,B,champion,P002,Mr. Robert J Shreve,Berger Picards
+D00085,B,champion,P002,Mr. Robert J Shreve,Finnish Lapphunds
+D00079,D,champion,P002,Mr. Robert J Shreve,Norwegian Buhunds
+D00347,B,champion,P003,Mr. Joe C Walton,Brittanys
+D00359,D,champion,P003,Mr. Joe C Walton,Nederlandse Kooikerhondjes
+D00028,B,champion,P003,Mr. Joe C Walton,Pointers
+D00328,D,champion,P003,Mr. Joe C Walton,Pointers (Ger Shorthaired)
+D00329,B,champion,P003,Mr. Joe C Walton,Pointers (Ger Shorthaired)
+D00332,B,class,P003,Mr. Joe C Walton,Pointers (German Wirehaired)
+D00336,D,class,P003,Mr. Joe C Walton,Retrievers (Labrador)
+D00337,D,class,P003,Mr. Joe C Walton,Retrievers (Labrador)
+D00339,D,champion,P003,Mr. Joe C Walton,Retrievers (Labrador)
+D00363,D,champion,P003,Mr. Joe C Walton,Spaniels (American Water)
+D00362,D,champion,P003,Mr. Joe C Walton,Spaniels (Clumber)
+D00039,B,class,P003-A1,Mr. Joe C Walton,Doberman Pinschers
+D00026,B,champion,P003-A1,Mr. Joe C Walton,Rottweilers
+D00002,B,champion,P003-A1,Mr. Joe C Walton,Standard Schnauzers
+D00161,D,champion,P003-A1,Carolyn A Herbel,Norwich Terriers
+D00156,B,champion,P003-A1,Carolyn A Herbel,Russell Terriers
+D00187,D,champion,P003-A1,Mr. Raymond V Filburn Jr.,Chinese Crested
+D00313,D,champion,P003-A1,Allen L Odom,Dalmatians
+D00326,D,champion,P003-A1,Allen L Odom,Poodles (Standard)
+D00107,D,champion,P003-A1,Mr. Robert J Shreve,Miniature American Shepherds
+D00094,D,champion,P003-A1,Mr. Robert J Shreve,Pulik
+D00157,D,class,P004,Carolyn A Herbel,Border Terriers
+D00148,D,champion,P004,Carolyn A Herbel,Staffordshire Bull Terriers
+D00220,B,class,P004,Mr. Raymond V Filburn Jr.,Cavalier King Charles Span
+D00221,D,champion,P004,Mr. Raymond V Filburn Jr.,Cavalier King Charles Span
+D00223,D,champion,P004,Mr. Raymond V Filburn Jr.,Cavalier King Charles Span
+D00185,D,class,P004,Mr. Raymond V Filburn Jr.,Chinese Crested
+D00234,B,class,P004,Mr. Raymond V Filburn Jr.,Papillons
+D00237,B,champion,P004,Mr. Raymond V Filburn Jr.,Papillons
+D00197,D,champion,P004,Mr. Raymond V Filburn Jr.,Pugs
+D00199,B,champion,P004,Mr. Raymond V Filburn Jr.,Pugs
+D00243,B,class,P004,Mr. Raymond V Filburn Jr.,Yorkshire Terriers
+D00123,B,champion,P004,Mr. Robert J Shreve,German Shepherd Dogs
+D00053,D,champion,P005,Mr. Joe C Walton,Bernese Mountain Dogs
+D00057,B,class,P005,Mr. Joe C Walton,Giant Schnauzers
+D00014,B,class,P005,Mr. Joe C Walton,Rottweilers
+D00068,D,champion,P005,Mr. Joe C Walton,Samoyeds
+D00170,D,champion,P005,Carolyn A Herbel,Miniature Schnauzers
+D00155,D,class,P005,Carolyn A Herbel,Russell Terriers
+D00188,B,champion,P005,Mr. Raymond V Filburn Jr.,Chinese Crested
+D00306,D,champion,P005,Allen L Odom,French Bulldogs
+D00272,D,champion,P006,Andrea Bradford M.D.,Greyhounds
+D00017,B,class,P006,Mr. Joe C Walton,Rottweilers
+D00074,D,champion,P006,Mr. Joe C Walton,Siberian Huskies
+D00169,B,class,P006,Carolyn A Herbel,Miniature Schnauzers
+D00143,B,class,P006,Carolyn A Herbel,Staffordshire Bull Terriers
+D00226,B,class,P006,Mr. Raymond V Filburn Jr.,Poodles (Toy)
+D00300,D,class,P006,Allen L Odom,French Bulldogs
+D00305,B,class,P006,Allen L Odom,French Bulldogs
+D00309,B,champion,P006,Allen L Odom,French Bulldogs
+D00111,B,champion,P006,Mr. Robert J Shreve,Belgian Malinois
+D00350,B,champion,P007,Mr. Joe C Walton,Setters (Irish)
+D00251,D,champion,P007,Andrea Bradford M.D.,Beagles (13 in. and under)
+D00254,B,champion,P007,Andrea Bradford M.D.,Beagles (13 in. and under)
+D00262,D,champion,P007,Andrea Bradford M.D.,Beagles (over 13 in.)
+D00281,B,class,P007,Andrea Bradford M.D.,Whippets
+D00282,B,champion,P007,Andrea Bradford M.D.,Whippets
+D00063,D,class,P007,Mr. Joe C Walton,Samoyeds
+D00069,B,champion,P007,Mr. Joe C Walton,Samoyeds
+D00232,B,champion,P007-A1,Mr. Raymond V Filburn Jr.,Biewer Terriers
+D00225,B,champion,P007-A1,Mr. Raymond V Filburn Jr.,Cavalier King Charles Span
+D00201,D,class,P007-A1,Mr. Raymond V Filburn Jr.,Pomeranians
+D00195,D,champion,P007-A1,Mr. Raymond V Filburn Jr.,Pugs
+D00286,D,champion,P007-A1,Allen L Odom,Chinese Shar-Pei
+D00307,D,champion,P007-A1,Allen L Odom,French Bulldogs
+D00323,B,class,P007-A1,Allen L Odom,Poodles (Standard)
+D00255,D,class,P008,Andrea Bradford M.D.,Beagles (over 13 in.)
+D00261,B,class,P008,Andrea Bradford M.D.,Beagles (over 13 in.)
+D00264,D,class,P008,Andrea Bradford M.D.,Pharaoh Hounds
+D00274,D,class,P008,Andrea Bradford M.D.,Rhodesian Ridgebacks
+D00276,D,champion,P008,Andrea Bradford M.D.,Rhodesian Ridgebacks
+D00277,D,champion,P008,Andrea Bradford M.D.,Rhodesian Ridgebacks
+D00231,B,class,P008,Mr. Raymond V Filburn Jr.,Biewer Terriers
+D00229,B,champion,P008-A1,Mr. Raymond V Filburn Jr.,Havanese
+D00230,B,champion,P008-A1,Mr. Raymond V Filburn Jr.,Havanese
+D00202,B,class,P008-A1,Mr. Raymond V Filburn Jr.,Pomeranians
+D00203,D,champion,P008-A1,Mr. Raymond V Filburn Jr.,Pomeranians
+D00196,D,champion,P008-A1,Mr. Raymond V Filburn Jr.,Pugs
+D00227,D,champion,P008-A1,Mr. Raymond V Filburn Jr.,Silky Terriers
+D00290,D,champion,P008-A1,Allen L Odom,Finnish Spitz
+D00252,B,champion,P009,Andrea Bradford M.D.,Beagles (13 in. and under)
+D00260,B,class,P009,Andrea Bradford M.D.,Beagles (over 13 in.)
+D00271,B,class,P009,Andrea Bradford M.D.,Greyhounds
+D00263,D,champion,P009,Andrea Bradford M.D.,Harriers
+D00249,D,class,P009,Andrea Bradford M.D.,Portuguese Podengo Pequenos
+D00279,B,champion,P009,Andrea Bradford M.D.,Rhodesian Ridgebacks
+D00048,D,class,P009,Mr. Joe C Walton,Bernese Mountain Dogs
+D00054,D,champion,P009,Mr. Joe C Walton,Bernese Mountain Dogs
+D00036,D,class,P009,Mr. Joe C Walton,Doberman Pinschers
+D00038,B,class,P009,Mr. Joe C Walton,Doberman Pinschers
+D00044,B,champion,P009,Mr. Joe C Walton,Doberman Pinschers
+D00058,B,champion,P009-A1,Mr. Joe C Walton,Giant Schnauzers
+D00060,D,champion,P009-A1,Mr. Joe C Walton,Newfoundlands
+D00011,D,class,P009-A1,Mr. Joe C Walton,Rottweilers
+D00065,B,class,P009-A1,Mr. Joe C Walton,Samoyeds
+D00141,B,champion,P009-A1,Carolyn A Herbel,Irish Terriers
+D00316,B,champion,P009-A1,Allen L Odom,Dalmatians
+D00322,B,class,P009-A1,Allen L Odom,Poodles (Standard)

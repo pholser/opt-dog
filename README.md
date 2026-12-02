@@ -29,24 +29,26 @@ its source.
 
 ## Results so far
 
-Tested on 21 published all-breed show days from four superintendents (11 from Jack Bradshaw in
+Tested on 33 published all-breed show days from five superintendents (11 from Jack Bradshaw in
 California and Arizona, 2022–2026; 3 from Rau Dog Shows in New Jersey and Maryland, 2024; 2 from
-MB-F in North Carolina and Michigan, 2026; 5 from Jack Onofrio in Iowa and Texas, 2026),
+MB-F in North Carolina and Michigan, 2026; 5 from Jack Onofrio in Iowa and Texas, 2026; 12 from
+Baray Dog Shows in Wisconsin, Oregon, Washington and Idaho, 2025–2026),
 comparing the published program with opt-dog's best solver step (3c), both timed the same way:
 
-| Over the 21 days | Published | opt-dog |
+| Over the 33 days | Published | opt-dog |
 |---|---|---|
-| Mean minutes of finish above the proven lower bound | 106 | 3 |
-| Days within 10 minutes of the lower bound | 1 | 20 |
-| Short blocks (under 15 dogs) | 70 | 21 |
-| Judge ring changes outside lunch | 39 | 0 |
-| Exhibitor-conflict minutes (synthetic exhibitors) | 21,901 | 9,303 |
-| Judge idle minutes | 2,134 | 2,632 |
+| Mean minutes of finish above the proven lower bound | 111 | 3 |
+| Days within 10 minutes of the lower bound | 1 | 32 |
+| Short blocks (under 15 dogs) | 94 | 27 |
+| Judge ring changes outside lunch | 48 | 5 |
+| Exhibitor-conflict minutes (synthetic exhibitors) | 25,437 | 10,195 |
+| Judge idle minutes | 3,314 | 4,311 |
 
 The schedules break no hard rule on any day, including the posted closing time where a program
-gives one; 15 of the 21 published programs break at least one as this project defines them. On
-the large Bradshaw, MB-F and Onofrio days, judge idle time is the price paid for fewer exhibitor
-conflicts; on the smaller Rau days both go down.
+gives one; 24 of the 33 published programs break at least one as this project defines them. On
+the large Bradshaw, MB-F, Onofrio and Baray days, judge idle time is the price paid for fewer
+exhibitor conflicts; on the smaller Rau days both go down. The only ring changes are on the
+Mt. Bachelor days, where 6 or 7 judges share 5 rings.
 
 Two cautions. Group and Best in Show durations are deliberately conservative, so the absolute
 clock times run later than real shows close; they are for comparison, not prediction. And
@@ -140,7 +142,7 @@ tests/          pytest suite
 ## Development
 
 ```sh
-.venv/bin/python -m pytest     # about six minutes; the solver tests dominate
+.venv/bin/python -m pytest     # about seven minutes; the solver tests dominate
 .venv/bin/mypy                 # type-check src/optdog
 .venv/bin/ruff check           # lint Python
 .venv/bin/ruff format          # format Python (120 columns)
@@ -149,7 +151,8 @@ npm install && npm run lint:md # lint Markdown (markdownlint-cli2; needs Node.js
 
 ## Status
 
-A research prototype. The model is tested against published programs from four superintendents
-(Jack Bradshaw, Rau Dog Shows, MB-F and Jack Onofrio), the only ones with parsers so far. The planner works end to end on
+A research prototype. The model is tested against published programs from five superintendents
+(Jack Bradshaw, Rau Dog Shows, MB-F, Jack Onofrio and Baray Dog Shows), the only ones with parsers
+so far. The planner works end to end on
 real inputs, but planning a real show would need its actual group and Best in Show durations
 and ring layout, and real exhibitor sign-ups.

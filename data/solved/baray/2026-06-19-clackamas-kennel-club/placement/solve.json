@@ -1,0 +1,23 @@
+{
+ "finish": 1072.6,
+ "bound": 1072.6,
+ "costs": {
+  "ring_changes": 21.0,
+  "ring_changes_off_lunch": 23.0,
+  "short_block_dogs": 0.0,
+  "short_blocks": 0.0,
+  "lunch_splits": 1.0,
+  "blocks": 43.0,
+  "equipment_switches": 84.0,
+  "judge_idle_units": 770.0
+ },
+ "phases": [
+  {
+   "name": "finish",
+   "status": "OPTIMAL",
+   "objective": 1072.6,
+   "bound": 1072.6,
+   "seconds": 0.09096470000804402
+  }
+ ]
+}
