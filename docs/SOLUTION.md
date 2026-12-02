@@ -288,9 +288,9 @@ counts any wait beyond a lunch's length as idle, so they understate it.
 seed-0 synthetic exhibitors, then `check` and `solve`) passes every input check, breaks no hard
 rule, keeps the same breed events and reaches the saved 3c finish on every day, in 23 seconds to
 10 minutes a day. 29 days end proven optimal; Palm Springs 1/5 and Coeur d'Alene 5/25 end
-unproven as before, and both Sir Francis Drake days end unproven though the saved runs proved them (same finish, which on 9/12
-equals the bound). Exhibitor conflicts total 10,284 minutes against the saved 10,194, within the
-conflict phase's run-to-run noise.
+unproven as before, and both Sir Francis Drake days end unproven though the saved runs proved
+them (same finish, which on 9/12 equals the bound). Exhibitor conflicts total 10,284 minutes
+against the saved 10,194, within the conflict phase's run-to-run noise.
 
 **Tests.** All 454 pass, in about 7 minutes. The solver tests use short time limits, so they
 should run with nothing else competing for CPU.
