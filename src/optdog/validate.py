@@ -8,17 +8,21 @@ Hard constraints checked here:
     H1  blocks of about one hour (single breed > 30 entries exempt)
     H3  no overlap within a ring
     H4  a judge is never in two places at once (+ travel margin between rings)
+    H5  the blocks partition the show's events, each judged once, and start on the time grid
     H6  judges with > 5 hours of judging get a 45–60 minute break; every lunch starts in the lunch window
     H7  the first group is not scheduled before its breeds are done
     H8  group judges are free (breed assignments done) before their group
     H9  ALL group rings are free of breed judging before the first group begins
-    H12 judging ends by the posted closing time (if known)
+    H10 the group order holds each entered variety group once; groups start on the grid, in the group rings
+    H11 every pinned block is kept with its ring, start and events
+    H12 no block starts before judging begins; judging ends by the posted closing time (if known)
     H13 breeds of at least two groups are done before the first group begins
     H14 the first group begins only after every judge's lunch has ended
     V1  judge daily entry limit (input check)
-Not checkable from a program alone: H5 (published order is taken as given),
-H10 (sequencing is built into the group timeline), H11 (pinned events are not
-recorded in parsed programs). S1 (exhibitor conflicts) is scored when some dog has an
+Held by how a program is represented, so not checked: the order and contiguity of the
+events in a block (H5, ``Block.offsets``), groups one after another and BIS after the last
+(H10, ``group_timeline``), and H15 (classes inside a breed are not scheduled, so a program
+has no class order to get wrong). S1 (exhibitor conflicts) is scored when some dog has an
 exhibitor on record (``Show.exhibitors``; synthetic for now).
 
 Soft costs scored: S2 ring changes, S3 equipment switches, S4 group switches,
@@ -34,7 +38,9 @@ from collections import defaultdict
 from dataclasses import dataclass, field
 
 from optdog.domain import (
+    VARIETY_GROUPS,
     Duration,
+    Group,
     GroupTimeline,
     Judge,
     JudgingProgram,
@@ -76,6 +82,94 @@ class ValidationResult:
 
 def _label(sb: ScheduledBlock) -> str:
     return f"{sb.ring} {sb.start} ({sb.judge.name})"
+
+
+def _structure(program: JudgingProgram, p: ShowParameters) -> list[Violation]:
+    """H5, H10, H11 and H12's start: is the program the kind of schedule SPEC §3 decides?
+
+    A solver builds these in, so they catch a solver or I/O bug rather than a judgment call.
+    The order and contiguity of events inside a block, and BIS following the last group, hold
+    by how a program is represented (``Block.offsets``, ``group_timeline``); what is checked
+    is everything a program could still get wrong.
+    """
+    out: list[Violation] = []
+    show = program.show
+    pinned = {id(sb) for sb in show.pinned}
+
+    # H5 (SPEC §3.1): the blocks partition the show's units, each judged once
+    placed: dict[int, int] = defaultdict(int)
+    for sb in program.blocks:
+        for e in sb.block.events:
+            placed[id(e)] += 1
+    known = {id(e) for e in show.events}
+    for e in show.events:
+        n = placed.get(id(e), 0)
+        if n != 1:
+            what = "is not scheduled" if n == 0 else f"is scheduled {n} times"
+            out.append(Violation("H5", e.name, f"{e.name} ({e.judge.name}) {what}", float(abs(n - 1))))
+    for sb in program.blocks:
+        for e in sb.block.events:
+            if id(e) not in known:
+                out.append(Violation("H5", _label(sb), f"{e.name} is not an event of the show", 1.0))
+
+    # H5 (SPEC §3.2): a block's published "not before" time is on the grid; H12: none before T0
+    for sb in program.blocks:
+        if id(sb) in pinned:
+            continue  # its time is the show's to give (H11)
+        if not sb.start.on_grid(p.slot):
+            out.append(Violation("H5", _label(sb), f"starts off the {p.slot.minutes:g}-minute grid", 1.0))
+        if sb.start < show.start:
+            out.append(
+                Violation(
+                    "H12", _label(sb), f"starts before judging begins at {show.start}", (show.start - sb.start).minutes
+                )
+            )
+
+    # H10 (SPEC §3.4): groups in an order π of the entered variety groups, from a start on the grid, in the
+    # show's group rings
+    entered = [g for g in VARIETY_GROUPS if show.group_entrants(g) > 0]
+    plan = program.groups
+    if plan is None or plan.start is None:
+        return out + _pins(program, p)  # no groups to check, as for H7-H9, H13 and H14
+    counts: dict[Group, int] = defaultdict(int)
+    for g in plan.order:
+        counts[g] += 1
+    for g in entered:
+        if counts[g] != 1:
+            what = "is missing from the group order" if counts[g] == 0 else f"is in the group order {counts[g]} times"
+            out.append(Violation("H10", g.value, f"{g.value} {what}", float(abs(counts[g] - 1))))
+    for g in counts:
+        if g not in VARIETY_GROUPS:
+            out.append(Violation("H10", g.value, f"{g.value} has no group judging", 1.0))
+    if not plan.start.on_grid(p.slot):
+        out.append(Violation("H10", "groups", f"start {plan.start} is off the {p.slot.minutes:g}-minute grid", 1.0))
+    if show.group_rings and set(plan.rings) != set(show.group_rings):
+        out.append(
+            Violation(
+                "H10",
+                "groups",
+                f"in {', '.join(map(str, plan.rings))}; the show's group rings are "
+                f"{', '.join(map(str, show.group_rings))}",
+                1.0,
+            )
+        )
+    return out + _pins(program, p)
+
+
+def _pins(program: JudgingProgram, p: ShowParameters) -> list[Violation]:
+    """H11: every pinned block is in the program with its ring, start and events."""
+    out: list[Violation] = []
+    for pin in program.show.pinned:
+        want = tuple(id(e) for e in pin.block.events)
+        kept = any(
+            sb.ring.number == pin.ring.number
+            and abs((sb.start - pin.start).minutes) <= p.overlap_tolerance.minutes
+            and tuple(id(e) for e in sb.block.events) == want
+            for sb in program.blocks
+        )
+        if not kept:
+            out.append(Violation("H11", _label(pin), "pinned block is not kept as given", 1.0))
+    return out
 
 
 def lunch_fits_window(start: TimeOfDay, length: Duration, params: ShowParameters, published: bool) -> bool:
@@ -442,6 +536,9 @@ def validate(program: JudgingProgram, params: ShowParameters | None = None) -> V
             res.violations.append(
                 Violation("V1", judge.name, f"{load} entries (limit {p.judge_daily_limit})", load - p.judge_daily_limit)
             )
+
+    # ---------------------------------------------------------------- H5, H10, H11, H12 start: the program's structure
+    res.violations.extend(_structure(program, p))
 
     # ---------------------------------------------------------------- soft costs, metrics, objective
     off_grid = sum(1 for sb in blocks if not sb.start.on_grid(p.slot))

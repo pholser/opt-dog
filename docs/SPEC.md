@@ -266,7 +266,14 @@ Those before the "Group judges" entry predate the parser fix, and judge idle fig
 
 - Parse real programs → instances (§2 inputs) + human schedules.
 - An independent **validator** checks any schedule against the hard constraints and scores S1–S5 and S8.
-  H5, H10, H11 and H15 are not checked independently: they hold by construction in the solver.
+  Since 2026-12-03 it also checks the program's structure: the blocks partition the show's units,
+  each judged once, and start on the Δ grid (H5, §3.1–3.2); no block starts before `T0` (H12);
+  the group order holds each entered variety group once, from a start on the grid, in the
+  show's group rings (H10, §3.4); and every pinned block keeps its ring, start and events (H11).
+  What a program cannot get wrong is not checked: units inside a block run in order without a
+  gap and BIS follows the last group (the program's timing is computed that way), and H15
+  (classes are not scheduled, so a program has no class order). All 33 published programs and
+  every saved solver result pass the new checks.
 - Run the validator on the human schedules first, to calibrate ε and the lunch window
   and to find which "hard" rules humans actually bend.
 - Use lower bounds on finish time (critical path, ring capacity) and a greedy baseline,

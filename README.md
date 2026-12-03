@@ -142,7 +142,7 @@ tests/          pytest suite
 ## Development
 
 ```sh
-.venv/bin/python -m pytest     # about seven minutes; the solver tests dominate
+.venv/bin/python -m pytest     # about eight minutes; the solver tests dominate
 .venv/bin/mypy                 # type-check src/optdog
 .venv/bin/ruff check           # lint Python
 .venv/bin/ruff format          # format Python (120 columns)

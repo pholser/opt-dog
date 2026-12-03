@@ -265,3 +265,55 @@ def test_h12_judging_ends_by_the_closing_time():
     for closing, broken in ((finish, False), (finish - Duration(1), True)):
         prog.show.closing_time = closing
         assert ("H12" in codes(prog)) is broken
+
+
+def test_h5_every_event_is_judged_once():
+    pug, boxer = ev("Pug", A, 10), ev("Boxer", A, 10)
+    prog = program([sb(A, 1, 480, pug), sb(A, 1, 540, boxer)], [A])
+    assert codes(prog) == []
+    prog.blocks = [sb(A, 1, 480, pug)]  # Boxers dropped
+    assert codes(prog) == ["H5"]
+    prog.blocks = [sb(A, 1, 480, pug), sb(A, 1, 540, boxer), sb(A, 1, 600, boxer)]  # Boxers twice
+    assert codes(prog) == ["H5"]
+    prog.blocks = [sb(A, 1, 480, pug), sb(A, 1, 540, boxer), sb(A, 1, 600, ev("Akita", A, 5))]  # not in the show
+    assert codes(prog) == ["H5"]
+
+
+def test_h5_blocks_start_on_the_grid_and_h12_not_before_judging_begins():
+    prog = program([sb(A, 1, 480, ev("Pug", A, 10)), sb(A, 1, 542, ev("Boxer", A, 10))], [A])
+    assert codes(prog) == ["H5"]  # 9:02 AM
+    prog.blocks[1] = sb(A, 1, 540, prog.blocks[1].block.events[0])
+    prog.show.start = TimeOfDay(500)
+    assert codes(prog) == ["H12"]  # 8:00 AM, before 8:20
+
+
+def test_h10_the_group_order_holds_each_entered_group_once_from_a_start_on_the_grid():
+    g = Judge("Dr. G")
+    judges = {Group.TOY: g, Group.WORKING: g}
+    blocks = [sb(A, 1, 480, ev("Pug", A, 10), ev("Boxer", A, 10))]
+
+    def check(rings, start, order):
+        plan = groups(rings, start, order, judges, g)
+        prog = program(blocks, [A], plan=plan, group_judges=judges, bis=g)
+        prog.show.group_rings = (Ring(2),)
+        return [c for c in codes(prog) if c == "H10"]
+
+    assert check((2,), 600, (Group.TOY, Group.WORKING)) == []
+    assert check((2,), 600, (Group.TOY,)) == ["H10"]  # Working is entered but never judged
+    assert check((2,), 600, (Group.TOY, Group.WORKING, Group.TOY)) == ["H10"]
+    assert check((2,), 600, (Group.TOY, Group.WORKING, Group.MISCELLANEOUS)) == ["H10"]
+    assert check((2,), 603, (Group.TOY, Group.WORKING)) == ["H10"]
+    assert check((3,), 600, (Group.TOY, Group.WORKING)) == ["H10"]  # not the show's group ring
+
+
+def test_h11_a_pinned_block_keeps_its_ring_start_and_events():
+    pug, boxer = ev("Pug", A, 10), ev("Boxer", A, 10)
+    pin = sb(A, 1, 480, pug)
+    prog = program([pin, sb(A, 1, 540, boxer)], [A])
+    prog.show.pinned = [pin]
+    assert codes(prog) == []
+    for moved in (sb(A, 2, 480, pug), sb(A, 1, 485, pug)):
+        prog.blocks = [moved, sb(A, 1, 540, boxer)]
+        assert codes(prog) == ["H11"]
+    prog.blocks = [sb(A, 1, 480, pug, boxer)]  # the pinned block absorbed another event
+    assert codes(prog) == ["H11"]
