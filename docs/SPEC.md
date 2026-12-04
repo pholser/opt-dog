@@ -392,3 +392,14 @@ Those before the "Group judges" entry predate the parser fix, and judge idle fig
   ~50 s on SFD 9/13). It raises the bound by 0–80 min (GSV 11/16: 1079 → 1159.4, which 3b
   meets, so 3b is optimal there and the earlier "80 min gap" was all bound weakness).
   Against it, 3b's best runs are within 0–10 min on every day (mean 7), and 3c's mean is 4.
+- **Repeatable runs** (2026-12-03). By default each phase stops after its limit in seconds, and
+  CP-SAT's 8 workers share solutions as their timing allows, so a rerun can differ wherever a
+  phase is not proven. On Del Sur 4/30 three runs with the same seed gave 52.8, 79.6 and 45.0
+  conflict minutes. Fixing the seed with a work-unit limit (`max_deterministic_time`) did not
+  help with 8 workers (49.8 and 37.2). With interleaved search as well (`deterministic`), runs
+  repeated, even two at once on one machine, but not across Python processes with different
+  string-hash seeds (40.0 against 17.2). Two loops in `solve/cpsat.py` added constraints in set
+  order. In insertion order, three concurrent runs with three hash seeds give one schedule.
+  `PlacementOptions.seed` and `deterministic` (`--solver-seed`, `--deterministic` in
+  `solve_all`, `plan solve` and `render`) expose both; `test_repeatable.py` guards it. The
+  default stays wall-clock, so saved results are unchanged.

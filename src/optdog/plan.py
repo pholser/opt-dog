@@ -136,8 +136,14 @@ def check_problem(show: Show, params: ShowParameters | None = None) -> list[Issu
     return out
 
 
-def solve(show: Show, params: ShowParameters | None = None, time_limit: float = 60.0) -> PlacementResult:
-    return solve_packing(show, params, PlacementOptions(time_limit=time_limit))
+def solve(
+    show: Show,
+    params: ShowParameters | None = None,
+    time_limit: float = 60.0,
+    seed: int = 0,
+    deterministic: bool = False,
+) -> PlacementResult:
+    return solve_packing(show, params, PlacementOptions(time_limit=time_limit, seed=seed, deterministic=deterministic))
 
 
 def _report(issues: list[Issue]) -> bool:
@@ -156,6 +162,12 @@ def main(argv: list[str] | None = None) -> int:
     s.add_argument("--out", type=Path, help="write the program here as CSV")
     s.add_argument("--html", type=Path, help="write a chart of the program")
     s.add_argument("--time-limit", type=float, default=60.0, help="CP-SAT seconds per phase")
+    s.add_argument("--solver-seed", type=int, default=0, help="CP-SAT random seed (default 0)")
+    s.add_argument(
+        "--deterministic",
+        action="store_true",
+        help="repeatable runs: interleaved search, with each limit in CP-SAT work units instead of seconds",
+    )
     e = sub.add_parser("extract", help="write a published program's inputs as a problem")
     e.add_argument("program", type=Path)
     e.add_argument("problem", type=Path)
@@ -187,7 +199,7 @@ def main(argv: list[str] | None = None) -> int:
         file=sys.stderr,
     )
     try:
-        res = solve(show, params, a.time_limit)
+        res = solve(show, params, a.time_limit, a.solver_seed, a.deterministic)
     except NoSchedule as err:
         if show.closing_time is not None and err.phases and err.phases[0].status == "INFEASIBLE":
             print(f"no schedule finishes by the closing time {show.closing_time} (H12)", file=sys.stderr)

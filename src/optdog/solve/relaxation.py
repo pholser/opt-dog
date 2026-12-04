@@ -59,8 +59,14 @@ class RelaxedBound:
 
 
 def relaxed_lower_bound(
-    show: Show, params: ShowParameters | None = None, time_limit: float = 60.0, workers: int = 8
+    show: Show,
+    params: ShowParameters | None = None,
+    time_limit: float = 60.0,
+    workers: int = 8,
+    seed: int = 0,
+    deterministic: bool = False,
 ) -> RelaxedBound:
+    """``seed`` and ``deterministic`` as in ``PlacementOptions``."""
     p = (params or ShowParameters()).for_show(show)
     md = cp_model.CpModel()
     t0 = show.start.units(SCALE)
@@ -183,8 +189,13 @@ def relaxed_lower_bound(
     md.minimize(finish)
 
     solver = cp_model.CpSolver()
-    solver.parameters.max_time_in_seconds = time_limit
     solver.parameters.num_workers = workers
+    solver.parameters.random_seed = seed
+    solver.parameters.interleave_search = deterministic
+    if deterministic:
+        solver.parameters.max_deterministic_time = time_limit
+    else:
+        solver.parameters.max_time_in_seconds = time_limit
     began = time.perf_counter()
     status = solver.solve(md)
     secs = time.perf_counter() - began

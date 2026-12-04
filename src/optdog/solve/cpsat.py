@@ -116,6 +116,13 @@ class PlacementOptions:
     # None: 3 × time_limit.
     conflict_time_limit: float | None = None
     workers: int = 8
+    seed: int = 0  # CP-SAT's random seed: a different seed is a different search, and so a different sample
+    # Repeatable runs: CP-SAT interleaves its workers' search and stops each phase after a fixed amount of
+    # work (``max_deterministic_time``, set to the phase's limit) instead of wall-clock seconds, so the same
+    # inputs, seed, limits and OR-Tools version give the same schedule however loaded the machine is. A unit
+    # of work is not a second (about two on Del Sur 4/30). Off: limits are wall-clock seconds, and a run
+    # depends on how fast the machine gets through the search.
+    deterministic: bool = False
     hint: bool = True  # start from a known schedule (greedy, or step 1 for formation)
     tidy: bool = True  # phases 3-6: at that finish, lower soft costs, then earlier blocks
     log: bool = False
@@ -307,8 +314,17 @@ def _solve(m: _Model, o: PlacementOptions, hint_prog: JudgingProgram | None) -> 
     idle_min: Duration | None = None
     solver = cp_model.CpSolver()
     solver.parameters.num_workers = o.workers
-    solver.parameters.max_time_in_seconds = o.time_limit
+    solver.parameters.random_seed = o.seed
+    solver.parameters.interleave_search = o.deterministic
     solver.parameters.log_search_progress = o.log
+
+    def limit_to(seconds: float) -> None:
+        if o.deterministic:
+            solver.parameters.max_deterministic_time = seconds
+        else:
+            solver.parameters.max_time_in_seconds = seconds
+
+    limit_to(o.time_limit)
     ok = (cp_model.OPTIMAL, cp_model.FEASIBLE)
 
     if o.hint and hint_prog is not None:
@@ -322,7 +338,7 @@ def _solve(m: _Model, o: PlacementOptions, hint_prog: JudgingProgram | None) -> 
 
     def run(name: str, objective, scale: float, limit: float | None = None) -> bool:
         m.model.minimize(objective)
-        solver.parameters.max_time_in_seconds = o.time_limit if limit is None else limit
+        limit_to(o.time_limit if limit is None else limit)
         t = time.perf_counter()
         status = solver.solve(m.model)
         good = status in ok
@@ -440,7 +456,7 @@ class _Model:
                 }
                 md.add_circuit([(a, b, lit) for (a, b), lit in arcs.items()])
                 # each group class is entered once: its segments are contiguous
-                for cls in {s.cls for s in segs}:
+                for cls in dict.fromkeys(s.cls for s in segs):  # in running order, not set order: repeatable
                     inside = {q for q in range(1, n + 1) if segs[q - 1].cls == cls}
                     md.add(sum(lit for (a, b), lit in arcs.items() if b in inside and a not in inside) == 1)
             self.arcs[j] = arcs
@@ -1023,7 +1039,7 @@ class _Model:
                     diff = 1
                 else:
                     diff = md.new_bool_var(f"eqdiff_{n}")  # the two breeds' equipment differ
-                    for kind in set(kd) | set(ka):
+                    for kind in dict.fromkeys([*kd, *ka]):  # not set order: a run must not depend on hashing
                         md.add(diff >= kd.get(kind, 0) - ka.get(kind, 0))
                 # free across a lunch: the leaving or the arriving judge lunches in the ring's idle time
                 lunches = []

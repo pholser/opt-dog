@@ -61,6 +61,12 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--html", type=Path, help="write an HTML chart to this file")
     ap.add_argument("--text", action="store_true", help="print the text program (default without --html)")
     ap.add_argument("--seed", type=int, default=0, help="synthetic-exhibitor seed for conflict scoring")
+    ap.add_argument("--solver-seed", type=int, default=0, help="CP-SAT random seed (default 0)")
+    ap.add_argument(
+        "--deterministic",
+        action="store_true",
+        help="repeatable runs: interleaved search, with each limit in CP-SAT work units instead of seconds",
+    )
     a = ap.parse_args(argv)
 
     data = CsvDataset(a.show_dir.resolve().parents[2])
@@ -100,7 +106,8 @@ def main(argv: list[str] | None = None) -> int:
         solve, name = steps[step]
         print(f"solving ({name}, up to {a.time_limit:.0f} s per phase)...", file=sys.stderr)
         try:
-            res = solve(instance, params, options=PlacementOptions(time_limit=a.time_limit))
+            search = PlacementOptions(time_limit=a.time_limit, seed=a.solver_seed, deterministic=a.deterministic)
+            res = solve(instance, params, options=search)
             programs.append((f"{name} ({res.status.lower()})", res.program))
         except NoSchedule as err:
             print(f"CP-SAT: {err}", file=sys.stderr)

@@ -44,6 +44,7 @@ described in [SOLUTION.md §3](SOLUTION.md#3-using-it) and `src/optdog/io/proble
 ```sh
 python -m optdog.plan check   <problem dir>
 python -m optdog.plan solve   <problem dir> [--out <dir>] [--html chart.html] [--time-limit 60]
+                              [--solver-seed 0] [--deterministic]
 python -m optdog.plan extract <parsed program dir> <problem dir> [--entries <dir>]
 ```
 
@@ -58,7 +59,8 @@ python -m optdog.plan extract <parsed program dir> <problem dir> [--entries <dir
   parsed one, so `optdog.render` and the validator can read it; `--html` writes a chart; with
   neither, the program is printed as text. `--time-limit` is CP-SAT's limit per phase in
   seconds (the idle and conflict phases get three times as long), so lower it for a quick
-  answer and raise it for a better one. It reports the finish and whether it was proven optimal,
+  answer and raise it for a better one. `--solver-seed` and `--deterministic` are described
+  under step 4. It reports the finish and whether it was proven optimal,
   and, when some exhibitors are signed up for conflict resolution, their conflict minutes. If the
   schedule breaks a hard rule it is not written and the exit status is 1, as it is when no
   schedule can finish by the show's closing time.
@@ -97,6 +99,7 @@ python -m optdog.render <parsed program dir> [options]
 | `--text` | print the text programs (the default without `--html`) |
 | `--out <file>` | write the text to a file instead of stdout |
 | `--width`, `--time-limit`, `--seed` | column width for `--compare`; CP-SAT seconds per phase; synthetic-exhibitor seed |
+| `--solver-seed`, `--deterministic` | CP-SAT's random seed (default 0); repeatable runs (step 4) |
 
 Exhibitor conflicts are scored when the show has synthetic entries for `--seed` (default 0).
 
@@ -195,10 +198,21 @@ python -m optdog.analysis.solve_all                    # every day, every step
 python -m optdog.analysis.solve_all --only 2026-01     # days whose name contains this
 python -m optdog.analysis.solve_all --step packing     # one step; keep the saved bound and other steps
 python -m optdog.analysis.solve_all --time-limit 120   # CP-SAT seconds per phase (default 60)
+python -m optdog.analysis.solve_all --deterministic    # repeatable: the same inputs give the same results
+python -m optdog.analysis.solve_all --solver-seed 3    # another CP-SAT seed (default 0): another sample
 ```
 
-Results depend on the time limit and the machine: CP-SAT stops at the limit with the best
-schedule found, so a rerun can differ where a phase was not proven optimal.
+By default, results depend on the time limit and the machine: CP-SAT stops at the limit in
+seconds with the best schedule found, its 8 workers share solutions as their timing allows, and
+so a rerun can differ wherever a phase was not proven optimal. Most often the conflict phase does.
+
+`--deterministic` makes a run repeatable. CP-SAT interleaves its workers' search, and each limit
+is counted in CP-SAT's units of work (`max_deterministic_time`) instead of seconds. The same
+inputs, seed, limits and OR-Tools version then give the same schedules, however loaded the machine
+is. A unit of work is not a second, so the same `--time-limit` takes a different amount of real
+time: about twice as long on Del Sur 4/30. `--solver-seed` picks CP-SAT's random seed. With
+`--deterministic`, each seed is one repeatable sample, so a few seeds show how much a result depends
+on the search. Without it, the seed only changes where an unrepeatable search starts.
 
 ### 5. Compare humans and solvers: `optdog.analysis.baseline`
 

@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import sys
 import time
+from dataclasses import replace
 
 from optdog.io.csv_dataset import CsvDataset
 from optdog.params import ShowParameters
@@ -34,8 +35,15 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--only", help="only days whose directory name contains this")
     ap.add_argument("--step", choices=STEPS, help="solve only this step and keep the saved bound and other steps")
     ap.add_argument("--time-limit", type=float, default=60.0, help="CP-SAT seconds per phase")
+    ap.add_argument("--solver-seed", type=int, default=0, help="CP-SAT random seed (default 0)")
+    ap.add_argument(
+        "--deterministic",
+        action="store_true",
+        help="repeatable runs: interleaved search, with each limit in CP-SAT work units instead of seconds",
+    )
     a = ap.parse_args(argv)
     params = ShowParameters()
+    search = PlacementOptions(time_limit=a.time_limit, seed=a.solver_seed, deterministic=a.deterministic)
     data = CsvDataset()
     bad = 0
     for key in data.program_keys():
@@ -45,14 +53,16 @@ def main(argv: list[str] | None = None) -> int:
         t = time.perf_counter()
         line = [key.slug + ":"]
         if not a.step:
-            bound = relaxed_lower_bound(show, params, time_limit=a.time_limit)
+            bound = relaxed_lower_bound(
+                show, params, time_limit=a.time_limit, seed=a.solver_seed, deterministic=a.deterministic
+            )
             data.put_bound(key, bound)
             line.append(f"bound {bound.value.minutes:.1f} ({bound.status.lower()})")
         for step, solve, options in (
-            ("placement", solve_placement, PlacementOptions(time_limit=30, tidy=False)),
-            ("formation", solve_formation, PlacementOptions(time_limit=a.time_limit)),
-            ("ordering", solve_ordering, PlacementOptions(time_limit=a.time_limit)),
-            ("packing", solve_packing, PlacementOptions(time_limit=a.time_limit)),
+            ("placement", solve_placement, replace(search, time_limit=30, tidy=False)),
+            ("formation", solve_formation, search),
+            ("ordering", solve_ordering, search),
+            ("packing", solve_packing, search),
         ):
             if a.step and step != a.step:
                 continue

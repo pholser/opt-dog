@@ -292,7 +292,7 @@ unproven as before, and both Sir Francis Drake days end unproven though the save
 them (same finish, which on 9/12 equals the bound). Exhibitor conflicts total 10,284 minutes
 against the saved 10,194, within the conflict phase's run-to-run noise.
 
-**Tests.** All 459 pass, in about 8 minutes. The solver tests use short time limits, so they
+**Tests.** All 460 pass, in about 8 minutes. The solver tests use short time limits, so they
 should run with nothing else competing for CPU.
 
 **Type checking.** `mypy` (a dev extra) checks `src/optdog` clean. `solve/cpsat.py` is exempt
@@ -337,7 +337,7 @@ literals use, which OR-Tools' type stubs cannot express.
 | Lower bound ignores ring size | Still valid, but weaker when ring sizes bind |
 | One unexplained solver failure | A test once ended with no solution after 3.5 seconds, under a 20-second limit. It did not recur, but the cause was never found |
 | Idle budget rests on an unproven minimum | The idle phase still times out, so the budget can be wider than 2 × the true least idle. At 180 seconds, the phase was within 1 minute of what 300 seconds found on Palm Springs 1/5. A cap in minutes would remove the dependence |
-| Conflict phase is noisy | Its lower bound stays at 0, so it is never proven. Per-day conflict minutes vary by up to a factor of three between runs, even at 180 seconds |
+| Conflict phase is noisy | Its lower bound stays at 0, so it is never proven. Per-day conflict minutes vary by up to a factor of three between runs, even at 180 seconds. `--deterministic` (2026-12-03) makes a run repeatable and `--solver-seed` picks the sample; the saved results predate both, so each is one unrepeatable sample |
 
 ### Evidence gaps
 
