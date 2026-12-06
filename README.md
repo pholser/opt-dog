@@ -143,6 +143,7 @@ tests/          pytest suite
 
 ```sh
 .venv/bin/python -m pytest     # about eight minutes; the solver tests dominate
+OPTDOG_SLOW=1 .venv/bin/python -m pytest   # plus a 15-minute determinism check
 .venv/bin/mypy                 # type-check src/optdog
 .venv/bin/ruff check           # lint Python
 .venv/bin/ruff format          # format Python (120 columns)

@@ -293,7 +293,9 @@ them (same finish, which on 9/12 equals the bound). Exhibitor conflicts total 10
 against the saved 10,194, within the conflict phase's run-to-run noise.
 
 **Tests.** All 460 pass, in about 8 minutes. The solver tests use short time limits, so they
-should run with nothing else competing for CPU.
+should run with nothing else competing for CPU. One more, which checks that a deterministic run on
+Mt. Bachelor 8/23 does not depend on the timing of CP-SAT's workers, takes about 15 minutes and is
+skipped unless `OPTDOG_SLOW=1` is set.
 
 **Type checking.** `mypy` (a dev extra) checks `src/optdog` clean. `solve/cpsat.py` is exempt
 (`pyproject.toml`): its model keeps decided cuts and arcs as Python constants in the slots CP-SAT

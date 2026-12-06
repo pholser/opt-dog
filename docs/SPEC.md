@@ -403,3 +403,11 @@ Those before the "Group judges" entry predate the parser fix, and judge idle fig
   `PlacementOptions.seed` and `deterministic` (`--solver-seed`, `--deterministic` in
   `solve_all`, `plan solve` and `render`) expose both; `test_repeatable.py` guards it. The
   default stays wall-clock, so saved results are unchanged.
+  Correction (2026-12-05): that was not enough on Mt. Bachelor 8/23. Two runs with the same
+  model, hint, seed and hash seed ended the time-limited structure phase at the same objective
+  (785) and bound (475) with different solutions, and every later phase drifted apart. The
+  workers' learned-clause sharing is asynchronous. With it off (`share_binary_clauses`,
+  `share_glue_clauses`), runs match. Run to the end of the structure phase, four at once, twice:
+  with sharing, eight different results; without, eight identical ones. `new_solver` now turns
+  sharing off in deterministic mode. The failure needs a 60-unit limit to show (at 20 the old
+  code repeated), so its test in `test_repeatable.py` runs only with `OPTDOG_SLOW=1`.

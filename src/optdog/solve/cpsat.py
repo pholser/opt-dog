@@ -106,6 +106,24 @@ def _u(t: Duration | TimeOfDay) -> int:
     return math.ceil(t.minutes * SCALE - 1e-6)
 
 
+def new_solver(workers: int, seed: int, deterministic: bool) -> cp_model.CpSolver:
+    """A CP-SAT solver with ``workers`` workers and random seed ``seed``.
+
+    Deterministic: the workers' search is interleaved, and they share no learned clauses. Interleaving alone
+    is not enough: clause sharing is asynchronous, so on Mt. Bachelor 8/23 two runs with the same model,
+    hint and seed ended a time-limited phase at the same objective with different solutions, and every
+    later phase drifted apart. With sharing off, three concurrent runs matched in every phase.
+    """
+    solver = cp_model.CpSolver()
+    solver.parameters.num_workers = workers
+    solver.parameters.random_seed = seed
+    solver.parameters.interleave_search = deterministic
+    if deterministic:
+        solver.parameters.share_binary_clauses = False
+        solver.parameters.share_glue_clauses = False
+    return solver
+
+
 @dataclass(frozen=True)
 class PlacementOptions:
     time_limit: float = 60.0  # seconds per phase
@@ -117,11 +135,11 @@ class PlacementOptions:
     conflict_time_limit: float | None = None
     workers: int = 8
     seed: int = 0  # CP-SAT's random seed: a different seed is a different search, and so a different sample
-    # Repeatable runs: CP-SAT interleaves its workers' search and stops each phase after a fixed amount of
-    # work (``max_deterministic_time``, set to the phase's limit) instead of wall-clock seconds, so the same
-    # inputs, seed, limits and OR-Tools version give the same schedule however loaded the machine is. A unit
-    # of work is not a second (about two on Del Sur 4/30). Off: limits are wall-clock seconds, and a run
-    # depends on how fast the machine gets through the search.
+    # Repeatable runs (see ``new_solver``): each phase stops after a fixed amount of work
+    # (``max_deterministic_time``, set to the phase's limit) instead of wall-clock seconds, so the same inputs,
+    # seed, limits and OR-Tools version give the same schedule however loaded the machine is. A unit of work
+    # is not a second (about two on Del Sur 4/30). Off: limits are wall-clock seconds, and a run depends on
+    # how fast the machine gets through the search.
     deterministic: bool = False
     hint: bool = True  # start from a known schedule (greedy, or step 1 for formation)
     tidy: bool = True  # phases 3-6: at that finish, lower soft costs, then earlier blocks
@@ -312,10 +330,7 @@ def _solve(m: _Model, o: PlacementOptions, hint_prog: JudgingProgram | None) -> 
         m.hint(hint_prog)
     phases: list[PhaseStats] = []
     idle_min: Duration | None = None
-    solver = cp_model.CpSolver()
-    solver.parameters.num_workers = o.workers
-    solver.parameters.random_seed = o.seed
-    solver.parameters.interleave_search = o.deterministic
+    solver = new_solver(o.workers, o.seed, o.deterministic)
     solver.parameters.log_search_progress = o.log
 
     def limit_to(seconds: float) -> None:

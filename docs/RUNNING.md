@@ -206,8 +206,9 @@ By default, results depend on the time limit and the machine: CP-SAT stops at th
 seconds with the best schedule found, its 8 workers share solutions as their timing allows, and
 so a rerun can differ wherever a phase was not proven optimal. Most often the conflict phase does.
 
-`--deterministic` makes a run repeatable. CP-SAT interleaves its workers' search, and each limit
-is counted in CP-SAT's units of work (`max_deterministic_time`) instead of seconds. The same
+`--deterministic` makes a run repeatable. CP-SAT interleaves its workers' search, they share no
+learned clauses, and each limit is counted in CP-SAT's units of work (`max_deterministic_time`)
+instead of seconds. The same
 inputs, seed, limits and OR-Tools version then give the same schedules, however loaded the machine
 is. A unit of work is not a second, so the same `--time-limit` takes a different amount of real
 time: about twice as long on Del Sur 4/30. `--solver-seed` picks CP-SAT's random seed. With
@@ -231,7 +232,8 @@ table under each figure, so it opens offline. Writes `docs/figures.html`. Needs 
 ## Checking the code
 
 ```sh
-.venv/bin/python -m pytest      # the test suite (about six minutes; the solver tests dominate)
+.venv/bin/python -m pytest      # the test suite (about eight minutes; the solver tests dominate)
+OPTDOG_SLOW=1 .venv/bin/python -m pytest    # plus a 15-minute determinism check
 .venv/bin/mypy                  # type-check src/optdog
 .venv/bin/ruff check            # lint src and tests (rules in pyproject.toml)
 .venv/bin/ruff format           # format src and tests (120 columns); --check to only report

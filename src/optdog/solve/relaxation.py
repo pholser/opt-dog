@@ -35,6 +35,7 @@ from ortools.sat.python import cp_model
 from optdog.domain import VARIETY_GROUPS, Duration, Judge, Show, TimeOfDay
 from optdog.params import ShowParameters
 from optdog.solve.bounds import finish_lower_bound
+from optdog.solve.cpsat import new_solver
 
 SCALE = 10
 
@@ -188,10 +189,7 @@ def relaxed_lower_bound(
     md.add(finish >= _f(combinatorial))  # a valid cut: helps the search prove
     md.minimize(finish)
 
-    solver = cp_model.CpSolver()
-    solver.parameters.num_workers = workers
-    solver.parameters.random_seed = seed
-    solver.parameters.interleave_search = deterministic
+    solver = new_solver(workers, seed, deterministic)
     if deterministic:
         solver.parameters.max_deterministic_time = time_limit
     else:
