@@ -200,6 +200,8 @@ python -m optdog.analysis.solve_all --step packing     # one step; keep the save
 python -m optdog.analysis.solve_all --time-limit 120   # CP-SAT seconds per phase (default 60)
 python -m optdog.analysis.solve_all --deterministic    # repeatable: the same inputs give the same results
 python -m optdog.analysis.solve_all --solver-seed 3    # another CP-SAT seed (default 0): another sample
+python -m optdog.analysis.solve_all --conflict-time-limit 600   # conflict phase limit (default 3 x --time-limit)
+python -m optdog.analysis.solve_all --data /tmp/try    # another copy of data/: compare before replacing
 ```
 
 By default, results depend on the time limit and the machine: CP-SAT stops at the limit in
@@ -208,12 +210,18 @@ so a rerun can differ wherever a phase was not proven optimal. Most often the co
 
 `--deterministic` makes a run repeatable. CP-SAT interleaves its workers' search, they share no
 learned clauses, and each limit is counted in CP-SAT's units of work (`max_deterministic_time`)
-instead of seconds. The same
-inputs, seed, limits and OR-Tools version then give the same schedules, however loaded the machine
-is. A unit of work is not a second, so the same `--time-limit` takes a different amount of real
-time: about twice as long on Del Sur 4/30. `--solver-seed` picks CP-SAT's random seed. With
+instead of seconds. The same inputs, seed, limits and OR-Tools version then give the same
+schedules, however loaded the machine is. A unit of work is not a second: in the conflict phase it
+took 2–6 seconds with two solves running at once, so a 600-unit conflict phase takes about 20–60
+minutes. `--solver-seed` picks CP-SAT's random seed. With
 `--deterministic`, each seed is one repeatable sample, so a few seeds show how much a result depends
 on the search. Without it, the seed only changes where an unrepeatable search starts.
+
+`--conflict-time-limit` sets the conflict phase's limit in formation, ordering and packing. It is
+the phase most worth more time: on four days, going from 60 to 600 units cut mean conflict minutes
+by 41–92% on three and left the fourth unchanged (SPEC §9, 2026-12-06). `--data` reads and writes
+another copy of `data/`. It needs `parsed/` and `synthetic/`; copy `solved/` too, to keep the
+results that `--step` leaves alone.
 
 ### 5. Compare humans and solvers: `optdog.analysis.baseline`
 

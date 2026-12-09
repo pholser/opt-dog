@@ -411,3 +411,14 @@ Those before the "Group judges" entry predate the parser fix, and judge idle fig
   with sharing, eight different results; without, eight identical ones. `new_solver` now turns
   sharing off in deterministic mode. The failure needs a 60-unit limit to show (at 20 the old
   code repeated), so its test in `test_repeatable.py` runs only with `OPTDOG_SLOW=1`.
+- **Conflict-phase budget** (2026-12-06). Step 3c, deterministic, 60-unit limits elsewhere, on
+  four days with seeds 0–2 and a conflict phase of 60, 180 or 600 units. Every phase before it
+  matched across budgets for each seed, so the differences are the conflict phase's alone. Mean
+  conflict minutes at 60 / 180 / 600 units: Conroe 11/28 356 / 286 / 209 (saved 3c: 558); Del Sur
+  4/30 20.7 / 19.4 / 1.6 (saved 16.6); Sir Francis Drake 9/12 14.3 / 5.8 / 5.7 (saved 4.8; seed 2
+  proved 0 at 180); Mt. Bachelor 8/23 57.9 at all three (saved 60.4), where seed 1's 35.4 came with
+  a worse structure phase (79.0 against 78.5), not from more search. At 600 units the seeds nearly
+  agree on Conroe and Del Sur. The bound stays 0 except when a schedule reaches 0. With clause
+  sharing off, Del Sur's means were no worse than with it on (27.2 / 18.1 / 6.6), so determinism
+  costs no visible quality there. A unit took 2–6 s in this phase, with two solves at once.
+  `solve_all --conflict-time-limit` sets the budget.

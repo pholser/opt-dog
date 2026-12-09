@@ -262,7 +262,7 @@ free (U, after seeing it do so).
 
 $$\mathrm{short}(\mathcal{B}) = \max(0,\; N_{\text{short}} - N_{\mathcal{B}}), \qquad
 S_9 = \sum_{\mathcal{B}} \mathrm{short}(\mathcal{B}), \qquad
-S_9^{\#} = \bigl\lvert \{ \mathcal{B} : \mathrm{short}(\mathcal{B}) > 0 \} \bigr\rvert,$$
+S_9^{\mathrm{n}} = \bigl\lvert \{ \mathcal{B} : \mathrm{short}(\mathcal{B}) > 0 \} \bigr\rvert,$$
 
 over the blocks of judges with at least $N_{\text{short}}$ dogs in all: a judge with fewer cannot
 avoid a short block.
@@ -320,9 +320,10 @@ ring's final segment over 50 dogs) is scored by the validator only.
 The solver minimizes **lexicographically**: each phase optimizes one objective while holding what
 the earlier phases achieved.
 
-1. **Finish:** minimize $\Phi$. Call the result $\Phi_1$ and its short-block count $S_9^{\#}(1)$.
-2. **Trade finish for short blocks:** minimize $\Phi + \theta \, S_9^{\#}$, subject to
-   $\Phi \le \Phi_1 + \theta\, S_9^{\#}(1)$. Then fix $\Phi$ and $S_9^{\#}$ at no more than this phase's values.
+1. **Finish:** minimize $\Phi$. Call the result $\Phi_1$ and its short-block count $S_9^{\mathrm{n}}(1)$.
+2. **Trade finish for short blocks:** minimize $\Phi + \theta \, S_9^{\mathrm{n}}$, subject to
+   $\Phi \le \Phi_1 + \theta\, S_9^{\mathrm{n}}(1)$. Then fix $\Phi$ and $S_9^{\mathrm{n}}$ at no more than this
+   phase's values.
 3. **Structure:** minimize
    $$2\, S_2^{\text{all}} + 8\, S_2^{\text{off}} + 2\, S_9 + 2\, S_{10} + 5\, S_3 + 0.5 \cdot \text{blocks},$$
    then fix it. (A ring change costs 10 off lunch, 2 at lunch.)
